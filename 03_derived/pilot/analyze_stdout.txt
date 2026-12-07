@@ -1,0 +1,13 @@
+{'cell': 'c1_sqlb-0198-457edffc5a_NoREC', 'n': 10, 'events': 10, 'has_rediscovery': True}
+{'cell': 'c2_sqlb-0309-0963392c57_TLP-WHERE', 'n': 10, 'events': 1, 'has_rediscovery': True}
+{'cell': 'c3_sqlb-0257-3fad4d5efb_TLP-WHERE', 'n': 10, 'events': 9, 'has_rediscovery': True}
+pilot_c1_sqlb-0198-457edffc5a_NoREC_runs_with_event 10
+pilot_c1_sqlb-0198-457edffc5a_NoREC_rmst_s 30.7
+pilot_c2_sqlb-0309-0963392c57_TLP-WHERE_runs_with_event 1
+pilot_c2_sqlb-0309-0963392c57_TLP-WHERE_rmst_s 1725.6
+pilot_c3_sqlb-0257-3fad4d5efb_TLP-WHERE_runs_with_event 9
+pilot_c3_sqlb-0257-3fad4d5efb_TLP-WHERE_rmst_s 192.2
+pilot_cells_with_rediscovery_share 1.0
+pilot_step1_sqlite_bug_versions 19
+pilot_go GO
+pilot_wall_clock_h 2.566

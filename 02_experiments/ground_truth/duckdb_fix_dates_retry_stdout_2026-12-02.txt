@@ -1,0 +1,6 @@
+rows to retry: ['sqlb-0464-2bb5b7330d', 'sqlb-0466-161b300670']
+rate_limit core: {'limit': 60, 'remaining': 0, 'reset': 1796173382, 'used': 60}
+waiting 765 s for the quota reset
+sqlb-0464-2bb5b7330d 200 2020-04-30T06:53:03Z a382ba05a7d6c0abb0c8f8f50b2bdf3a4e480704
+sqlb-0466-161b300670 200 2020-05-02T17:05:51Z 7cf32b2983e6b579e4e3ec17cc62673a13eae9ee
+missing after retry: 0

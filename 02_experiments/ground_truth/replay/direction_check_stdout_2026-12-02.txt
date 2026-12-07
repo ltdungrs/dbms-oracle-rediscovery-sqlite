@@ -1,0 +1,68 @@
+sqlb-0006-637e03b371 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+sqlb-0012-31018f0629 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+sqlb-0017-c0b36b471b SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0020-174843c318 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [1]
+sqlb-0023-f401e29d54 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+sqlb-0025-c8093d401a SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [6]
+sqlb-0029-3f2d7725a7 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0031-3223f6a132 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [1]
+sqlb-0032-4c79279e1b SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [1]
+sqlb-0035-6932c0d513 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0041-efbb43bdaf SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [1]
+sqlb-0043-bbae28700b SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [1, 2, 3]
+sqlb-0044-146e6567aa SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [1, 2, 3]
+sqlb-0045-e30dd98590 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [1]
+sqlb-0047-d2dae04bfd SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0048-7ab61600f6 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0050-2ab6efd076 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0103-eb451666dd SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [7]
+sqlb-0104-b5ce492f18 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [7]
+sqlb-0105-846b67b05d SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0107-5fd29a0cea SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+sqlb-0109-1c9b62b4fd SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+sqlb-0114-e3e1fc47d5 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+sqlb-0118-fe10ba1491 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0119-1fe06666d5 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0120-bb7e0313b9 SQLite PQS              3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0121-7b4df1360d SQLite NoREC            3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0127-7bdbdf0834 SQLite NoREC            3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+sqlb-0128-8c6746e922 SQLite NoREC            3.28.0->3.30.1 REVERSED        fixed-candidate jar shows the reported wrong result on stmt(s) [3]
+sqlb-0130-4e406cc64f SQLite NoREC            3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+sqlb-0135-e98ffcc629 SQLite NoREC            3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+sqlb-0137-ffd1c34207 SQLite NoREC            3.28.0->3.30.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+sqlb-0155-ba0c5943ee SQLite NoREC            3.30.1->3.31.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3] [identical test: sqlb-0156-730fa09a91]
+sqlb-0156-730fa09a91 SQLite NoREC            3.30.1->3.31.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3] [identical test: sqlb-0155-ba0c5943ee]
+sqlb-0158-96d889e356 SQLite NoREC            3.30.1->3.31.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0170-711e95e19a SQLite NoREC            3.30.1->3.31.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [7]
+sqlb-0171-40d756c75c SQLite NoREC            3.30.1->3.31.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [6]
+sqlb-0173-ad31a2970d SQLite NoREC            3.30.1->3.31.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [5]
+sqlb-0176-eca32591c0 SQLite NoREC            3.30.1->3.31.1 DIFFERENT-CAUSE error on differing stmt(s) [1, 2, 3] (error outcome differs between the jars, e.g. unsupported syntax or changed message; not the reported result)
+sqlb-0180-eed2390e52 SQLite NoREC            3.30.1->3.31.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [6]
+sqlb-0196-2a1cc18ea5 SQLite NoREC            3.30.1->3.31.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [6]
+sqlb-0198-457edffc5a SQLite NoREC            3.30.1->3.31.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0199-561d007d13 SQLite NoREC            3.30.1->3.31.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0201-7431c82230 SQLite NoREC            3.30.1->3.31.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [5]
+sqlb-0213-4a13ecf562 SQLite NoREC            3.30.1->3.31.1 DIFFERENT-CAUSE error on differing stmt(s) [2, 4] (error outcome differs between the jars, e.g. unsupported syntax or changed message; not the reported result)
+sqlb-0216-d2be460904 SQLite NoREC            3.30.1->3.31.1 DIFFERENT-CAUSE error on differing stmt(s) [1, 2, 3] (error outcome differs between the jars, e.g. unsupported syntax or changed message; not the reported result)
+sqlb-0257-3fad4d5efb SQLite NoREC            3.30.1->3.31.1 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+sqlb-0308-9a57403507 SQLite TLP (aggregate)  3.31.1->3.32.3.2 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+sqlb-0309-0963392c57 SQLite TLP (aggregate)  3.31.1->3.32.3.2 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+sqlb-0386-9e21ca036d DuckDB TLP (WHERE)      0.1.8->0.2.3 DIFFERENT-CAUSE differing stmt(s) [4]: neither jar shows the reported wrong result (or mixed/unannotated diff [])
+sqlb-0392-56911ffdef DuckDB TLP (WHERE)      0.1.8->0.2.3 DIFFERENT-CAUSE error on differing stmt(s) [1] (error outcome differs between the jars, e.g. unsupported syntax or changed message; not the reported result)
+sqlb-0393-4889214fc2 DuckDB TLP (WHERE)      0.1.8->0.2.3 DIFFERENT-CAUSE error on differing stmt(s) [1] (error outcome differs between the jars, e.g. unsupported syntax or changed message; not the reported result)
+sqlb-0401-ba310b743d DuckDB TLP (HAVING)     0.1.8->0.2.3 UNDETERMINED    no checkable result annotation on any differing statement
+sqlb-0407-1da53fb3ec DuckDB TLP (aggregate)  0.1.8->0.2.3 DIFFERENT-CAUSE differing stmt(s) [4]: neither jar shows the reported wrong result (or mixed/unannotated diff [])
+sqlb-0427-835206458b DuckDB TLP (aggregate)  0.1.8->0.2.3 DIFFERENT-CAUSE differing stmt(s) [3]: neither jar shows the reported wrong result (or mixed/unannotated diff [])
+sqlb-0450-5dee0a6ed7 DuckDB TLP (DISTINCT)   0.1.8->0.2.3 DIFFERENT-CAUSE differing stmt(s) [3]: neither jar shows the reported wrong result (or mixed/unannotated diff [])
+sqlb-0451-2885acec01 SQLite TLP (DISTINCT)   3.31.1->3.32.3.2 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+sqlb-0496-2ad8958e98 SQLite PQS              3.32.3.2->3.34.0 CONFIRMED       buggy jar shows the reported result and fixed jar the correct one on stmt(s) [1]
+rows: Counter({'SQLite': 51, 'DuckDB': 7})
+verdict by dbms:
+  DuckDB  DIFFERENT-CAUSE  6
+  DuckDB  UNDETERMINED     1
+  SQLite  CONFIRMED        47
+  SQLite  DIFFERENT-CAUSE  3
+  SQLite  REVERSED         1
+CONFIRMED by dbms x oracle: {('SQLite', 'NoREC'): 17, ('SQLite', 'PQS'): 27, ('SQLite', 'TLP (DISTINCT)'): 1, ('SQLite', 'TLP (aggregate)'): 2}
+SQLite CONFIRMED non-PQS: 20 {'NoREC': 17, 'TLP (aggregate)': 2, 'TLP (DISTINCT)': 1}
+SQLite CONFIRMED non-PQS distinct tests: 19

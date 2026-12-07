@@ -1,0 +1,17 @@
+matcher validation on the 16 committed SMOKE bug logs (02_experiments/smoke/SMOKE_20261202_sqlite3-3.28.0_NoREC_s1, buggy jar 3.28.0, fixing jar 3.30.1 for this check only); not pilot data
+database0.log NOT_FIXED
+database1.log NOT_FIXED
+database10.log MATCHED
+database11.log OTHER_NONLOGIC
+database12.log NOT_FIXED
+database13.log NOT_FIXED
+database14.log OTHER_NONLOGIC
+database15.log NOT_FIXED
+database2.log MATCHED
+database3.log MATCHED
+database4.log NOT_FIXED
+database5.log MATCHED
+database6.log NOT_FIXED
+database7.log NOT_FIXED
+database8.log NOT_FIXED
+database9.log NOT_FIXED

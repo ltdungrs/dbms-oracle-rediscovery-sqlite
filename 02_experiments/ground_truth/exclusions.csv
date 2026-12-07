@@ -1,0 +1,156 @@
+id,dbms,oracle,status,date,title,reason,source_index
+sqlb-0000-344bad4cc7,SQLite,error,closed (not a bug),28/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,0
+sqlb-0002-3e5f8cc935,SQLite,error,fixed,28/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,2
+sqlb-0003-2c50c9af18,SQLite,error,fixed,30/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,3
+sqlb-0004-3c21a142e5,SQLite,error,closed (duplicate),28/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,4
+sqlb-0005-84aa6324f0,SQLite,error,fixed,1/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,5
+sqlb-0007-167715be31,SQLite,error,fixed (in documentation),2/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,7
+sqlb-0008-d9998674c5,SQLite,error,fixed,2/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,8
+sqlb-0009-4447c81f10,SQLite,error,closed (duplicate),2/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,9
+sqlb-0010-d32a3006d8,SQLite,error,fixed,3/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,10
+sqlb-0011-5894c3b1d9,SQLite,error,closed (duplicate),3/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,11
+sqlb-0013-8f91db4b23,SQLite,PQS,closed (duplicate),5/5/2019,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': closed (duplicate),13
+sqlb-0014-8ac8229dc7,SQLite,error,fixed,6/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,14
+sqlb-0019-fe0f47f619,SQLite,error,fixed,9/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,19
+sqlb-0022-63f3f9359f,SQLite,error,closed (not a bug),13/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,22
+sqlb-0026-5b64669558,SQLite,error,fixed (in documentation),16/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,26
+sqlb-0027-422450ccc6,SQLite,crash,fixed,18/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,27
+sqlb-0030-ba21025f42,SQLite,error,fixed,21/5/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,30
+sqlb-0034-74d25551a9,SQLite,error,fixed,10/06/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,34
+sqlb-0036-32e337d4f9,SQLite,error,fixed,10/06/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,36
+sqlb-0038-302392cd79,SQLite,PQS,fixed (in documentation),10/06/2019,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': fixed (in documentation),38
+sqlb-0039-7446d937f3,SQLite,error,fixed,10/06/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,39
+sqlb-0040-9a046142c5,SQLite,PQS,fixed (in documentation),11/06/2019,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': fixed (in documentation),40
+sqlb-0042-631771ab84,SQLite,PQS,fixed (in documentation),11/06/2019,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': fixed (in documentation),42
+sqlb-0046-ab5a054fae,SQLite,PQS,fixed (in documentation),12/06/2019,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': fixed (in documentation),46
+sqlb-0101-53c4312823,SQLite,PQS,closed (not a bug),29/07/2019,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': closed (not a bug),101
+sqlb-0102-e27cb5404a,SQLite,error,fixed,29/07/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,102
+sqlb-0112-f445f98a99,SQLite,error,closed (not a bug),14/08/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,112
+sqlb-0113-defd628e0a,SQLite,crash,fixed,15/08/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,113
+sqlb-0122-8f05b45b1e,SQLite,NoREC,closed (not a bug),28/08/2019,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': closed (not a bug),122
+sqlb-0126-fca6fbf05a,SQLite,error,fixed,30/08/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,126
+sqlb-0132-8565c39c6b,SQLite,NoREC,closed (not a bug),10/09/2019,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': closed (not a bug),132
+sqlb-0138-79a47df06c,SQLite,error,fixed,07/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,138
+sqlb-0139-4765411f59,SQLite,error,fixed,07/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,139
+sqlb-0140-ced5f67b18,SQLite,error,fixed,07/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,140
+sqlb-0145-854d80ed6f,SQLite,error,fixed,09/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,145
+sqlb-0146-1ae1afb3c2,SQLite,error,fixed,09/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,146
+sqlb-0149-3859f95b18,SQLite,error,fixed,11/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,149
+sqlb-0150-527adffde1,SQLite,error,fixed,11/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,150
+sqlb-0151-45414d207b,SQLite,error,fixed,11/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,151
+sqlb-0152-28bff4b2b2,SQLite,error,fixed,16/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,152
+sqlb-0153-330d29a1d4,SQLite,hang,fixed,17/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: hang,153
+sqlb-0154-f5f6e4d21d,SQLite,hang,closed (not a bug),21/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: hang,154
+sqlb-0159-1e016de67a,SQLite,crash,fixed,24/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,159
+sqlb-0160-de407ff0c8,SQLite,error,fixed,24/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,160
+sqlb-0162-05ce993e05,SQLite,error,fixed,26/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,162
+sqlb-0163-fb3ca2c2d8,SQLite,crash,fixed,27/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,163
+sqlb-0164-de621aa2a6,SQLite,crash,fixed,29/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,164
+sqlb-0165-ff6e363546,SQLite,error,fixed,29/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,165
+sqlb-0166-f161b3a19e,SQLite,error,fixed,29/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,166
+sqlb-0167-37d68348e6,SQLite,error,fixed,31/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,167
+sqlb-0168-6f07e1f3ed,SQLite,crash,fixed,31/10/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,168
+sqlb-0169-ca89828fb1,SQLite,crash,fixed,1/11/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,169
+sqlb-0172-f8b8d6153c,SQLite,error,fixed,3/11/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,172
+sqlb-0174-703e45af2d,SQLite,NoREC,closed (not a bug),5/11/2019,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': closed (not a bug),174
+sqlb-0175-1b9276439c,SQLite,crash,fixed,6/11/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,175
+sqlb-0177-1fae2437da,SQLite,crash,fixed,6/11/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,177
+sqlb-0178-969008c003,SQLite,crash,fixed,7/11/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,178
+sqlb-0179-dd3651fd07,SQLite,error,fixed,7/11/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,179
+sqlb-0204-4f3950469e,SQLite,NoREC,fixed (in documentation),06/12/2019,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': fixed (in documentation),204
+sqlb-0205-179a1fc826,SQLite,crash,fixed,06/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,205
+sqlb-0206-863e2c00a8,SQLite,crash,fixed,06/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,206
+sqlb-0207-8c2d96b1fc,SQLite,error,fixed,08/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,207
+sqlb-0208-48093c28e5,SQLite,hang,fixed,09/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: hang,208
+sqlb-0209-49bdddee7a,SQLite,crash,fixed,11/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,209
+sqlb-0210-3d74987d8a,SQLite,error,fixed,10/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,210
+sqlb-0211-6c2754b228,SQLite,error,fixed,11/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,211
+sqlb-0212-8c44cca47b,SQLite,crash,fixed,14/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,212
+sqlb-0214-0af2bfcf52,SQLite,error,fixed,19/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,214
+sqlb-0215-1db7e7b721,SQLite,crash,fixed,20/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,215
+sqlb-0217-792b526bf9,SQLite,error,fixed,20/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,217
+sqlb-0218-d38ec6c249,SQLite,error,fixed,21/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,218
+sqlb-0219-35fce48dd9,SQLite,crash,fixed,22/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,219
+sqlb-0220-2ab757ca06,SQLite,crash,fixed,22/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,220
+sqlb-0221-6ab6e22bd6,SQLite,crash,fixed,22/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,221
+sqlb-0222-cb620a1e62,SQLite,crash,fixed,22/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,222
+sqlb-0223-6d64db583a,SQLite,crash,fixed,22/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,223
+sqlb-0224-66c8d0e5d6,SQLite,crash,fixed,22/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,224
+sqlb-0225-0a1b430ce8,SQLite,crash,fixed,22/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,225
+sqlb-0226-ef77b232b8,SQLite,crash,fixed,22/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,226
+sqlb-0227-a05bbf0866,SQLite,crash,fixed,23/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,227
+sqlb-0228-f7c526bade,SQLite,crash,fixed,23/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,228
+sqlb-0229-525020b4eb,SQLite,crash,fixed,23/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,229
+sqlb-0230-9a8397b60d,SQLite,crash,fixed,23/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,230
+sqlb-0231-a04fedc8e7,SQLite,crash,fixed,23/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,231
+sqlb-0232-cfae161ad6,SQLite,crash,fixed,23/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,232
+sqlb-0233-9905f045ee,SQLite,error,fixed,23/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,233
+sqlb-0234-bc6b20566b,SQLite,crash,fixed,23/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,234
+sqlb-0235-d1f3c56966,SQLite,error,fixed (in documentation),23/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,235
+sqlb-0236-8aceaee823,SQLite,crash,fixed,24/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,236
+sqlb-0237-8efe324f09,SQLite,error,fixed,24/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,237
+sqlb-0238-e41620236e,SQLite,crash,fixed,25/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,238
+sqlb-0239-e28e531081,SQLite,crash,fixed,25/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,239
+sqlb-0240-6e66bed75b,SQLite,crash,fixed,26/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,240
+sqlb-0241-96a26699b3,SQLite,crash,fixed,26/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,241
+sqlb-0242-5b1af5dc81,SQLite,crash,fixed,27/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,242
+sqlb-0243-a4d9e25a7d,SQLite,error,fixed (in documentation),27/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,243
+sqlb-0244-cec744d42c,SQLite,crash,fixed,28/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,244
+sqlb-0245-7fadbe7bb0,SQLite,crash,fixed,28/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,245
+sqlb-0246-633fb4f886,SQLite,crash,fixed,28/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,246
+sqlb-0247-7dd20a3dc8,SQLite,crash,fixed,28/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,247
+sqlb-0248-788571800c,SQLite,error,fixed,29/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,248
+sqlb-0249-4139ceb33b,SQLite,error,fixed,30/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,249
+sqlb-0250-176dff6145,SQLite,crash,fixed,30/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,250
+sqlb-0251-a3d0700a3e,SQLite,error,closed (not a bug),30/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,251
+sqlb-0252-2f4354a0c3,SQLite,crash,fixed,31/12/2019,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,252
+sqlb-0253-9092c6f176,SQLite,error,fixed,02/01/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,253
+sqlb-0256-feaa0b8b47,SQLite,NoREC,closed (not a bug),04/01/2020,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': closed (not a bug),256
+sqlb-0310-867e5d13c0,SQLite,TLP (aggregate),fixed (in documentation),05/03/2020,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': fixed (in documentation),310
+sqlb-0372-45c9cffee4,DuckDB,error,fixed,08/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,372
+sqlb-0374-330a8d0353,DuckDB,crash,fixed,08/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,374
+sqlb-0375-cf6d6f95d7,DuckDB,error,fixed,08/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,375
+sqlb-0376-bd78860d8b,DuckDB,crash,fixed,09/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,376
+sqlb-0378-6a72b103c6,DuckDB,error,fixed,10/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,378
+sqlb-0379-b1d4f18253,DuckDB,error,fixed,10/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,379
+sqlb-0381-6fc511df6c,DuckDB,error,fixed,10/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,381
+sqlb-0382-d84b83c8a5,DuckDB,crash,fixed,10/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,382
+sqlb-0383-aac220e785,DuckDB,crash,fixed,10/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,383
+sqlb-0385-d4db1d533b,DuckDB,error,fixed,11/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,385
+sqlb-0388-f7e7fa5b99,DuckDB,error,fixed,11/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,388
+sqlb-0390-d1b23e3a24,DuckDB,crash,fixed,11/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,390
+sqlb-0395-f7ade65cb7,DuckDB,crash,fixed,12/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,395
+sqlb-0396-a230416c19,DuckDB,TLP (WHERE),closed (duplicate),12/04/2020,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': closed (duplicate),396
+sqlb-0398-f4ae5acd9c,DuckDB,crash,fixed,12/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,398
+sqlb-0399-28f641c695,DuckDB,error,fixed,12/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,399
+sqlb-0400-c7c64bcb54,DuckDB,crash,fixed,12/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,400
+sqlb-0403-610a29c4d8,DuckDB,crash,fixed,12/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,403
+sqlb-0405-48ff11c66a,DuckDB,crash,fixed,13/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,405
+sqlb-0408-478530b788,DuckDB,crash,fixed,13/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,408
+sqlb-0409-797a81cac1,DuckDB,crash,fixed,13/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,409
+sqlb-0410-2b4f4f0c51,DuckDB,crash,fixed,13/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,410
+sqlb-0411-facade4def,DuckDB,crash,fixed,14/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,411
+sqlb-0428-6a8873357e,DuckDB,crash,fixed,15/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,428
+sqlb-0429-e622ddf2c7,DuckDB,crash,fixed,16/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,429
+sqlb-0431-43c31bcd75,DuckDB,error,fixed,19/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,431
+sqlb-0449-5f27f4faeb,DuckDB,crash,fixed,24/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,449
+sqlb-0455-f526a244ef,DuckDB,crash,fixed,25/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,455
+sqlb-0456-e12ee8bbb0,DuckDB,crash,fixed,25/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,456
+sqlb-0458-77f54164dd,DuckDB,error,fixed,25/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,458
+sqlb-0460-2d9e482711,DuckDB,crash,closed (duplicate),25/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,460
+sqlb-0461-2c9d202795,DuckDB,crash,fixed,26/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,461
+sqlb-0462-b2adbeddb8,DuckDB,crash,fixed,27/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,462
+sqlb-0463-970c7cc390,DuckDB,crash,fixed,28/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,463
+sqlb-0465-11b6d81d2f,DuckDB,crash,fixed,29/04/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,465
+sqlb-0467-1d8f41e265,DuckDB,error,fixed,01/05/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,467
+sqlb-0468-4a860941b6,DuckDB,error,fixed,04/05/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,468
+sqlb-0469-704d07d26e,DuckDB,crash,fixed,04/05/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,469
+sqlb-0470-3c84874d1c,DuckDB,error,fixed,05/05/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: error,470
+sqlb-0471-151194f488,DuckDB,crash,fixed,05/05/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,471
+sqlb-0472-8688033717,DuckDB,crash,fixed,05/05/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,472
+sqlb-0473-5bb0966c32,DuckDB,crash,fixed,05/05/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,473
+sqlb-0474-781eb57349,DuckDB,crash,fixed,05/05/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,474
+sqlb-0475-b6de99ab7a,DuckDB,crash,fixed,06/05/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,475
+sqlb-0476-fb328b1000,DuckDB,crash,fixed,07/05/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,476
+sqlb-0497-d5729533b9,SQLite,PQS,fixed (in documentation),27/08/2020,<THIRD_PARTY_TITLE_OMITTED>,status not exactly 'fixed': fixed (in documentation),497
+sqlb-0498-9a806d0f8f,DuckDB,crash,open,24/09/2020,<THIRD_PARTY_TITLE_OMITTED>,oracle not a logic oracle: crash,498

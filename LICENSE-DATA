@@ -1,0 +1,11 @@
+Data licence
+
+All files in this repository that are not source code (run logs and run records under 02_experiments/raw/ and
+02_experiments/smoke.tar.xz, ground-truth tables, protocol and deviation documents, derived metrics, tables and figures under
+03_derived/, 04_manuscript/derived_metrics.json) are released under the Creative Commons Attribution 4.0 International
+licence (CC BY 4.0): https://creativecommons.org/licenses/by/4.0/legalcode
+
+Copyright (c) 2026 Dung Le Trung, Dat Lam Quoc, Truong Nguyen Xuan, Quang Le Nhut Thanh, Trung Lam Van, Loi Truong Nguyen Thang
+
+Source code (*.py, *.java, *.sh, *.ps1) is released under the MIT licence (file LICENSE).
+Third-party material is not covered by either licence and is not redistributed here; see README.md, "Third-party material".

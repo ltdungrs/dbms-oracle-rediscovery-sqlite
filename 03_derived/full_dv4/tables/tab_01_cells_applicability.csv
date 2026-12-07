@@ -1,0 +1,82 @@
+dataset,unit,oracle,status,n,events,rmst_s,se_s,km_median_s,reruns_used,note,label
+primary,sqlb-0127-7bdbdf0834,NoREC,APPLICABLE,20,0,1800.0,0.0,,7,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0127-7bdbdf0834,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,7,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0127-7bdbdf0834,TLP-WHERE,APPLICABLE,20,1,1781.0,18.5,,7,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0135-e98ffcc629,NoREC,APPLICABLE,20,0,1800.0,0.0,,8,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0135-e98ffcc629,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,7,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0135-e98ffcc629,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,6,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0137-ffd1c34207,NoREC,APPLICABLE,20,0,1800.0,0.0,,7,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0137-ffd1c34207,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,8,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0137-ffd1c34207,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,7,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0158-96d889e356,NoREC,APPLICABLE,20,0,1800.0,0.0,,4,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0158-96d889e356,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,5,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0158-96d889e356,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,6,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0170-711e95e19a,NoREC,APPLICABLE,20,0,1800.0,0.0,,4,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0170-711e95e19a,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,6,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0170-711e95e19a,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,7,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0201-7431c82230,NoREC,APPLICABLE,20,7,1473.3,116.5,,7,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0201-7431c82230,TLP-AGGREGATE,APPLICABLE,20,1,1719.9,78.1,,7,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0201-7431c82230,TLP-WHERE,APPLICABLE,20,9,1442.4,107.4,,9,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0308-9a57403507,NoREC,NOT-APPLICABLE (F1 s3.4),20,0,1800.0,0.0,,7,NOT-APPLICABLE: never an order/flip/reference (DV4 1c),"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0308-9a57403507,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,8,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0308-9a57403507,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,13,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0309-0963392c57,NoREC,NOT-APPLICABLE (F1 s3.4),20,0,1800.0,0.0,,6,NOT-APPLICABLE: never an order/flip/reference (DV4 1c),"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0309-0963392c57,TLP-AGGREGATE,APPLICABLE,20,12,1134.0,153.5,1054.3815178871155,6,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0309-0963392c57,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,11,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0451-2885acec01,NoREC,NOT-APPLICABLE (F1 s3.4),20,0,1800.0,0.0,,6,NOT-APPLICABLE: never an order/flip/reference (DV4 1c),"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0451-2885acec01,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,9,"applicable, not rediscovered at tau","CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,sqlb-0451-2885acec01,TLP-WHERE,APPLICABLE,20,1,1741.1,57.4,,11,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+sens_orig,sqlb-0127-7bdbdf0834,NoREC,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0127-7bdbdf0834,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0127-7bdbdf0834,TLP-WHERE,APPLICABLE,20,1,1781.0,18.5,,0,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0135-e98ffcc629,NoREC,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0135-e98ffcc629,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0135-e98ffcc629,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0137-ffd1c34207,NoREC,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0137-ffd1c34207,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0137-ffd1c34207,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0158-96d889e356,NoREC,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0158-96d889e356,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0158-96d889e356,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0170-711e95e19a,NoREC,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0170-711e95e19a,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0170-711e95e19a,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0201-7431c82230,NoREC,APPLICABLE,20,7,1473.3,116.5,,0,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0201-7431c82230,TLP-AGGREGATE,APPLICABLE,20,1,1719.9,78.1,,0,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0201-7431c82230,TLP-WHERE,APPLICABLE,20,8,1452.0,108.1,,0,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0308-9a57403507,NoREC,NOT-APPLICABLE (F1 s3.4),20,0,1800.0,0.0,,0,NOT-APPLICABLE: never an order/flip/reference (DV4 1c),"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0308-9a57403507,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0308-9a57403507,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0309-0963392c57,NoREC,NOT-APPLICABLE (F1 s3.4),20,0,1800.0,0.0,,0,NOT-APPLICABLE: never an order/flip/reference (DV4 1c),"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0309-0963392c57,TLP-AGGREGATE,APPLICABLE,20,12,1134.0,153.5,1054.3815178871155,0,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0309-0963392c57,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0451-2885acec01,NoREC,NOT-APPLICABLE (F1 s3.4),20,0,1800.0,0.0,,0,NOT-APPLICABLE: never an order/flip/reference (DV4 1c),"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0451-2885acec01,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau","SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,sqlb-0451-2885acec01,TLP-WHERE,APPLICABLE,20,1,1741.1,57.4,,0,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+expl_nohang,sqlb-0127-7bdbdf0834,NoREC,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0127-7bdbdf0834,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,5,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0127-7bdbdf0834,TLP-WHERE,APPLICABLE,20,1,1781.0,18.5,,3,,EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0135-e98ffcc629,NoREC,APPLICABLE,20,0,1800.0,0.0,,1,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0135-e98ffcc629,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,6,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0135-e98ffcc629,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,2,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0137-ffd1c34207,NoREC,APPLICABLE,20,0,1800.0,0.0,,0,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0137-ffd1c34207,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,6,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0137-ffd1c34207,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,3,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0158-96d889e356,NoREC,APPLICABLE,20,0,1800.0,0.0,,4,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0158-96d889e356,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,5,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0158-96d889e356,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,6,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0170-711e95e19a,NoREC,APPLICABLE,20,0,1800.0,0.0,,4,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0170-711e95e19a,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,6,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0170-711e95e19a,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,7,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0201-7431c82230,NoREC,APPLICABLE,20,7,1473.3,116.5,,7,,EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0201-7431c82230,TLP-AGGREGATE,APPLICABLE,20,1,1719.9,78.1,,7,,EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0201-7431c82230,TLP-WHERE,APPLICABLE,20,9,1442.4,107.4,,9,,EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0308-9a57403507,NoREC,NOT-APPLICABLE (F1 s3.4),20,0,1800.0,0.0,,7,NOT-APPLICABLE: never an order/flip/reference (DV4 1c),EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0308-9a57403507,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,8,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0308-9a57403507,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,13,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0309-0963392c57,NoREC,NOT-APPLICABLE (F1 s3.4),20,0,1800.0,0.0,,6,NOT-APPLICABLE: never an order/flip/reference (DV4 1c),EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0309-0963392c57,TLP-AGGREGATE,APPLICABLE,20,12,1134.0,153.5,1054.3815178871155,6,,EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0309-0963392c57,TLP-WHERE,APPLICABLE,20,0,1800.0,0.0,,11,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0451-2885acec01,NoREC,NOT-APPLICABLE (F1 s3.4),20,0,1800.0,0.0,,6,NOT-APPLICABLE: never an order/flip/reference (DV4 1c),EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0451-2885acec01,TLP-AGGREGATE,APPLICABLE,20,0,1800.0,0.0,,9,"applicable, not rediscovered at tau",EXPLORATORY (not pre-registered)
+expl_nohang,sqlb-0451-2885acec01,TLP-WHERE,APPLICABLE,20,1,1741.1,57.4,,11,,EXPLORATORY (not pre-registered)

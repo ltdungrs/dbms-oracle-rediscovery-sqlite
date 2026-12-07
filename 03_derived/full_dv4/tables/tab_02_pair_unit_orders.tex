@@ -1,0 +1,33 @@
+\begin{table*}[t]
+\centering\small
+\caption{Oracle order per pair and unit (primary analysis, applicable pairs): RMST difference (first minus second, s) with 95\,\% paired bootstrap CI (10,000 resamples), significantly faster oracle, log-rank $p$ (raw and Holm across units), and $P_{\mathrm{disagree}}(1)$.}
+\label{tab:orders}
+\begin{tabular}{llcrrlrrr}
+\toprule
+Pair & Unit & Comparable & $\Delta$RMST & 95\,\% CI & Faster & $p$ & $p_{\mathrm{Holm}}$ & $P_{\mathrm{dis}}(1)$ \\
+\midrule
+NoREC vs TLP-A & \texttt{sqlb-0127} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+NoREC vs TLP-A & \texttt{sqlb-0135} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+NoREC vs TLP-A & \texttt{sqlb-0137} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+NoREC vs TLP-A & \texttt{sqlb-0158} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+NoREC vs TLP-A & \texttt{sqlb-0170} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+NoREC vs TLP-A & \texttt{sqlb-0201} & yes & -246 & [-504, -22] & NoREC & 0.0219 & 0.0219 & 0.1425 \\
+NoREC vs TLP-W & \texttt{sqlb-0127} & no & 19 & [0, 57] & n.s. & 0.3173 & 0.6346 & -- \\
+NoREC vs TLP-W & \texttt{sqlb-0135} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+NoREC vs TLP-W & \texttt{sqlb-0137} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+NoREC vs TLP-W & \texttt{sqlb-0158} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+NoREC vs TLP-W & \texttt{sqlb-0170} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+NoREC vs TLP-W & \texttt{sqlb-0201} & yes & 31 & [-304, 345] & n.s. & 0.5685 & 0.6346 & -- \\
+TLP-W vs TLP-A & \texttt{sqlb-0127} & no & -19 & [-57, 0] & n.s. & 0.3173 & 0.6346 & -- \\
+TLP-W vs TLP-A & \texttt{sqlb-0135} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+TLP-W vs TLP-A & \texttt{sqlb-0137} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+TLP-W vs TLP-A & \texttt{sqlb-0158} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+TLP-W vs TLP-A & \texttt{sqlb-0170} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+TLP-W vs TLP-A & \texttt{sqlb-0201} & yes & -278 & [-537, -32] & TLP-W & 0.004958 & 0.01487 & 0.1134 \\
+TLP-W vs TLP-A & \texttt{sqlb-0308} & no & 0 & [0, 0] & n.s. & -- & -- & -- \\
+TLP-W vs TLP-A & \texttt{sqlb-0309} & no & 666 & [369, 968] & TLP-A & 3.35e-05 & 0.000134 & 0.0 \\
+TLP-W vs TLP-A & \texttt{sqlb-0451} & no & -59 & [-177, 0] & n.s. & 0.3173 & 0.6346 & -- \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Comparable: both cells applicable and $\geq$ 1 event each (only comparable units carry an order for H-R1). n.s.: CI includes 0. $P_{\mathrm{dis}}(1)$ only where the reference order is significant; ties excluded.
+\end{table*}

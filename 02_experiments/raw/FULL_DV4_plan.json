@@ -1,0 +1,689 @@
+{
+ "rule": "06_reviews/full_study_runbook.md s1; DEVIATIONS.md DV4 items 2, 3, 6",
+ "seeds": [
+  272451034,
+  811612006,
+  1533971507,
+  342842432,
+  1960627063,
+  164152500,
+  1094673918,
+  1751407374,
+  348866114,
+  791589506,
+  1926129943,
+  982537750,
+  1469747191,
+  6981687,
+  1832759994,
+  1568107517,
+  604413400,
+  1148200433,
+  372107943,
+  1025870353
+ ],
+ "seeds_source": "dv4/full_study_seeds_dv4.json",
+ "n_cells": 27,
+ "n_runs": 540,
+ "tau_s": 1800,
+ "cell_order_rule": "sorted by (unit, oracle), then random.Random(41).shuffle",
+ "asserts": {
+  "seeds_distinct": 20,
+  "overlap_forbidden": 0,
+  "overlap_cmd_json_seeds": 0,
+  "distinct_unit_oracle": 27,
+  "duplicated_sut_oracle_seed": 0,
+  "minipilot_cells_crosschecked": 3,
+  "cmd_json_seeds_scanned": 11
+ },
+ "cells": [
+  {
+   "bug_id": "sqlb-0127-7bdbdf0834",
+   "unit": "sqlb-0127",
+   "oracle": "TLP-AGGREGATE",
+   "buggy_jar": "3.28.0",
+   "fixed_jar": "3.28.0",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "parent_build": "f6d8956cf8b5993a_3.28.0",
+   "fix_build": "0658c16e311393c8_3.28.0",
+   "pair": "sqlb-0127-7bdbdf0834",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/f6d8956cf8b5993a_3.28.0",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/f6d8956cf8b5993a_3.28.0",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/0658c16e311393c8_3.28.0"
+   ],
+   "order": 1,
+   "cell_id": "FULL_DV4_sqlb-0127_TLP-AGGREGATE"
+  },
+  {
+   "bug_id": "sqlb-0137-ffd1c34207",
+   "unit": "sqlb-0137",
+   "oracle": "NoREC",
+   "buggy_jar": "3.28.0",
+   "fixed_jar": "3.28.0",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "parent_build": "0b73a09270dfafb2_3.28.0",
+   "fix_build": "3cde82c86b963fa7_3.28.0",
+   "pair": "sqlb-0137-ffd1c34207",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/0b73a09270dfafb2_3.28.0",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/0b73a09270dfafb2_3.28.0",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/3cde82c86b963fa7_3.28.0"
+   ],
+   "order": 2,
+   "cell_id": "FULL_DV4_sqlb-0137_NoREC"
+  },
+  {
+   "bug_id": "sqlb-0135-e98ffcc629",
+   "unit": "sqlb-0135",
+   "oracle": "NoREC",
+   "buggy_jar": "3.28.0",
+   "fixed_jar": "3.28.0",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "parent_build": "ee83d8e30d6f9ca8_3.28.0",
+   "fix_build": "3fb40f518086c1e8_3.28.0",
+   "pair": "sqlb-0135-e98ffcc629",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/ee83d8e30d6f9ca8_3.28.0",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/ee83d8e30d6f9ca8_3.28.0",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/3fb40f518086c1e8_3.28.0"
+   ],
+   "order": 3,
+   "cell_id": "FULL_DV4_sqlb-0135_NoREC"
+  },
+  {
+   "bug_id": "sqlb-0308-9a57403507",
+   "unit": "sqlb-0308",
+   "oracle": "TLP-AGGREGATE",
+   "buggy_jar": "3.31.1",
+   "fixed_jar": "3.31.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "parent_build": "a2d6f108c5d07559_3.31.1",
+   "fix_build": "101f7dea75a203f1_3.31.1",
+   "pair": "sqlb-0308-9a57403507",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/a2d6f108c5d07559_3.31.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/a2d6f108c5d07559_3.31.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/101f7dea75a203f1_3.31.1"
+   ],
+   "order": 4,
+   "cell_id": "FULL_DV4_sqlb-0308_TLP-AGGREGATE"
+  },
+  {
+   "bug_id": "sqlb-0135-e98ffcc629",
+   "unit": "sqlb-0135",
+   "oracle": "TLP-AGGREGATE",
+   "buggy_jar": "3.28.0",
+   "fixed_jar": "3.28.0",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "parent_build": "ee83d8e30d6f9ca8_3.28.0",
+   "fix_build": "3fb40f518086c1e8_3.28.0",
+   "pair": "sqlb-0135-e98ffcc629",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/ee83d8e30d6f9ca8_3.28.0",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/ee83d8e30d6f9ca8_3.28.0",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/3fb40f518086c1e8_3.28.0"
+   ],
+   "order": 5,
+   "cell_id": "FULL_DV4_sqlb-0135_TLP-AGGREGATE"
+  },
+  {
+   "bug_id": "sqlb-0309-0963392c57",
+   "unit": "sqlb-0309",
+   "oracle": "NoREC",
+   "buggy_jar": "3.31.1",
+   "fixed_jar": "3.31.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "parent_build": "eb5c1b77d1c55fc2_3.31.1",
+   "fix_build": "4a5851893c3d71cc_3.31.1",
+   "pair": "sqlb-0309-0963392c57",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/eb5c1b77d1c55fc2_3.31.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/eb5c1b77d1c55fc2_3.31.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/4a5851893c3d71cc_3.31.1"
+   ],
+   "order": 6,
+   "cell_id": "FULL_DV4_sqlb-0309_NoREC"
+  },
+  {
+   "bug_id": "sqlb-0158-96d889e356",
+   "unit": "sqlb-0158",
+   "oracle": "TLP-WHERE",
+   "buggy_jar": "3.30.1",
+   "fixed_jar": "3.30.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "parent_build": "5c118617cf08e17a_3.30.1",
+   "fix_build": "978b2d20cf95d0b7_3.30.1",
+   "pair": "sqlb-0158-96d889e356",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/5c118617cf08e17a_3.30.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/5c118617cf08e17a_3.30.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/978b2d20cf95d0b7_3.30.1"
+   ],
+   "order": 7,
+   "cell_id": "FULL_DV4_sqlb-0158_TLP-WHERE"
+  },
+  {
+   "bug_id": "sqlb-0308-9a57403507",
+   "unit": "sqlb-0308",
+   "oracle": "TLP-WHERE",
+   "buggy_jar": "3.31.1",
+   "fixed_jar": "3.31.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "parent_build": "a2d6f108c5d07559_3.31.1",
+   "fix_build": "101f7dea75a203f1_3.31.1",
+   "pair": "sqlb-0308-9a57403507",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/a2d6f108c5d07559_3.31.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/a2d6f108c5d07559_3.31.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/101f7dea75a203f1_3.31.1"
+   ],
+   "order": 8,
+   "cell_id": "FULL_DV4_sqlb-0308_TLP-WHERE"
+  },
+  {
+   "bug_id": "sqlb-0309-0963392c57",
+   "unit": "sqlb-0309",
+   "oracle": "TLP-WHERE",
+   "buggy_jar": "3.31.1",
+   "fixed_jar": "3.31.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "parent_build": "eb5c1b77d1c55fc2_3.31.1",
+   "fix_build": "4a5851893c3d71cc_3.31.1",
+   "pair": "sqlb-0309-0963392c57",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/eb5c1b77d1c55fc2_3.31.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/eb5c1b77d1c55fc2_3.31.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/4a5851893c3d71cc_3.31.1"
+   ],
+   "order": 9,
+   "cell_id": "FULL_DV4_sqlb-0309_TLP-WHERE"
+  },
+  {
+   "bug_id": "sqlb-0170-711e95e19a",
+   "unit": "sqlb-0170",
+   "oracle": "TLP-WHERE",
+   "buggy_jar": "3.30.1",
+   "fixed_jar": "3.30.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "parent_build": "28b8f1036d569bcc_3.30.1",
+   "fix_build": "17e9f65814264de9_3.30.1",
+   "pair": "sqlb-0170-711e95e19a",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/28b8f1036d569bcc_3.30.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/28b8f1036d569bcc_3.30.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/17e9f65814264de9_3.30.1"
+   ],
+   "order": 10,
+   "cell_id": "FULL_DV4_sqlb-0170_TLP-WHERE"
+  },
+  {
+   "bug_id": "sqlb-0127-7bdbdf0834",
+   "unit": "sqlb-0127",
+   "oracle": "TLP-WHERE",
+   "buggy_jar": "3.28.0",
+   "fixed_jar": "3.28.0",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "parent_build": "f6d8956cf8b5993a_3.28.0",
+   "fix_build": "0658c16e311393c8_3.28.0",
+   "pair": "sqlb-0127-7bdbdf0834",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/f6d8956cf8b5993a_3.28.0",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/f6d8956cf8b5993a_3.28.0",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/0658c16e311393c8_3.28.0"
+   ],
+   "order": 11,
+   "cell_id": "FULL_DV4_sqlb-0127_TLP-WHERE"
+  },
+  {
+   "bug_id": "sqlb-0201-7431c82230",
+   "unit": "sqlb-0201",
+   "oracle": "NoREC",
+   "buggy_jar": "3.30.1",
+   "fixed_jar": "3.30.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "parent_build": "7d3e3f6e7e55da41_3.30.1",
+   "fix_build": "b7810062ec2489e1_3.30.1",
+   "pair": "sqlb-0201-7431c82230",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/7d3e3f6e7e55da41_3.30.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/7d3e3f6e7e55da41_3.30.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/b7810062ec2489e1_3.30.1"
+   ],
+   "order": 12,
+   "cell_id": "FULL_DV4_sqlb-0201_NoREC"
+  },
+  {
+   "bug_id": "sqlb-0201-7431c82230",
+   "unit": "sqlb-0201",
+   "oracle": "TLP-AGGREGATE",
+   "buggy_jar": "3.30.1",
+   "fixed_jar": "3.30.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "parent_build": "7d3e3f6e7e55da41_3.30.1",
+   "fix_build": "b7810062ec2489e1_3.30.1",
+   "pair": "sqlb-0201-7431c82230",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/7d3e3f6e7e55da41_3.30.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/7d3e3f6e7e55da41_3.30.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/b7810062ec2489e1_3.30.1"
+   ],
+   "order": 13,
+   "cell_id": "FULL_DV4_sqlb-0201_TLP-AGGREGATE"
+  },
+  {
+   "bug_id": "sqlb-0170-711e95e19a",
+   "unit": "sqlb-0170",
+   "oracle": "TLP-AGGREGATE",
+   "buggy_jar": "3.30.1",
+   "fixed_jar": "3.30.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "parent_build": "28b8f1036d569bcc_3.30.1",
+   "fix_build": "17e9f65814264de9_3.30.1",
+   "pair": "sqlb-0170-711e95e19a",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/28b8f1036d569bcc_3.30.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/28b8f1036d569bcc_3.30.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/17e9f65814264de9_3.30.1"
+   ],
+   "order": 14,
+   "cell_id": "FULL_DV4_sqlb-0170_TLP-AGGREGATE"
+  },
+  {
+   "bug_id": "sqlb-0451-2885acec01",
+   "unit": "sqlb-0451",
+   "oracle": "TLP-AGGREGATE",
+   "buggy_jar": "3.31.1",
+   "fixed_jar": "3.31.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "parent_build": "b4987a5ced0c0f2c_3.31.1",
+   "fix_build": "ac31edd3eeafcef4_3.31.1",
+   "pair": "sqlb-0451-2885acec01",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/b4987a5ced0c0f2c_3.31.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/b4987a5ced0c0f2c_3.31.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/ac31edd3eeafcef4_3.31.1"
+   ],
+   "order": 15,
+   "cell_id": "FULL_DV4_sqlb-0451_TLP-AGGREGATE"
+  },
+  {
+   "bug_id": "sqlb-0451-2885acec01",
+   "unit": "sqlb-0451",
+   "oracle": "NoREC",
+   "buggy_jar": "3.31.1",
+   "fixed_jar": "3.31.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "parent_build": "b4987a5ced0c0f2c_3.31.1",
+   "fix_build": "ac31edd3eeafcef4_3.31.1",
+   "pair": "sqlb-0451-2885acec01",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/b4987a5ced0c0f2c_3.31.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/b4987a5ced0c0f2c_3.31.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/ac31edd3eeafcef4_3.31.1"
+   ],
+   "order": 16,
+   "cell_id": "FULL_DV4_sqlb-0451_NoREC"
+  },
+  {
+   "bug_id": "sqlb-0127-7bdbdf0834",
+   "unit": "sqlb-0127",
+   "oracle": "NoREC",
+   "buggy_jar": "3.28.0",
+   "fixed_jar": "3.28.0",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "parent_build": "f6d8956cf8b5993a_3.28.0",
+   "fix_build": "0658c16e311393c8_3.28.0",
+   "pair": "sqlb-0127-7bdbdf0834",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/f6d8956cf8b5993a_3.28.0",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/f6d8956cf8b5993a_3.28.0",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/0658c16e311393c8_3.28.0"
+   ],
+   "order": 17,
+   "cell_id": "FULL_DV4_sqlb-0127_NoREC"
+  },
+  {
+   "bug_id": "sqlb-0309-0963392c57",
+   "unit": "sqlb-0309",
+   "oracle": "TLP-AGGREGATE",
+   "buggy_jar": "3.31.1",
+   "fixed_jar": "3.31.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "parent_build": "eb5c1b77d1c55fc2_3.31.1",
+   "fix_build": "4a5851893c3d71cc_3.31.1",
+   "pair": "sqlb-0309-0963392c57",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/eb5c1b77d1c55fc2_3.31.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/eb5c1b77d1c55fc2_3.31.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/4a5851893c3d71cc_3.31.1"
+   ],
+   "order": 18,
+   "cell_id": "FULL_DV4_sqlb-0309_TLP-AGGREGATE"
+  },
+  {
+   "bug_id": "sqlb-0137-ffd1c34207",
+   "unit": "sqlb-0137",
+   "oracle": "TLP-WHERE",
+   "buggy_jar": "3.28.0",
+   "fixed_jar": "3.28.0",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "parent_build": "0b73a09270dfafb2_3.28.0",
+   "fix_build": "3cde82c86b963fa7_3.28.0",
+   "pair": "sqlb-0137-ffd1c34207",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/0b73a09270dfafb2_3.28.0",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/0b73a09270dfafb2_3.28.0",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/3cde82c86b963fa7_3.28.0"
+   ],
+   "order": 19,
+   "cell_id": "FULL_DV4_sqlb-0137_TLP-WHERE"
+  },
+  {
+   "bug_id": "sqlb-0201-7431c82230",
+   "unit": "sqlb-0201",
+   "oracle": "TLP-WHERE",
+   "buggy_jar": "3.30.1",
+   "fixed_jar": "3.30.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "parent_build": "7d3e3f6e7e55da41_3.30.1",
+   "fix_build": "b7810062ec2489e1_3.30.1",
+   "pair": "sqlb-0201-7431c82230",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/7d3e3f6e7e55da41_3.30.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/7d3e3f6e7e55da41_3.30.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/b7810062ec2489e1_3.30.1"
+   ],
+   "order": 20,
+   "cell_id": "FULL_DV4_sqlb-0201_TLP-WHERE"
+  },
+  {
+   "bug_id": "sqlb-0158-96d889e356",
+   "unit": "sqlb-0158",
+   "oracle": "NoREC",
+   "buggy_jar": "3.30.1",
+   "fixed_jar": "3.30.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "parent_build": "5c118617cf08e17a_3.30.1",
+   "fix_build": "978b2d20cf95d0b7_3.30.1",
+   "pair": "sqlb-0158-96d889e356",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/5c118617cf08e17a_3.30.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/5c118617cf08e17a_3.30.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/978b2d20cf95d0b7_3.30.1"
+   ],
+   "order": 21,
+   "cell_id": "FULL_DV4_sqlb-0158_NoREC"
+  },
+  {
+   "bug_id": "sqlb-0308-9a57403507",
+   "unit": "sqlb-0308",
+   "oracle": "NoREC",
+   "buggy_jar": "3.31.1",
+   "fixed_jar": "3.31.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "parent_build": "a2d6f108c5d07559_3.31.1",
+   "fix_build": "101f7dea75a203f1_3.31.1",
+   "pair": "sqlb-0308-9a57403507",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/a2d6f108c5d07559_3.31.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/a2d6f108c5d07559_3.31.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/101f7dea75a203f1_3.31.1"
+   ],
+   "order": 22,
+   "cell_id": "FULL_DV4_sqlb-0308_NoREC"
+  },
+  {
+   "bug_id": "sqlb-0451-2885acec01",
+   "unit": "sqlb-0451",
+   "oracle": "TLP-WHERE",
+   "buggy_jar": "3.31.1",
+   "fixed_jar": "3.31.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.31.1-nonative.jar",
+   "parent_build": "b4987a5ced0c0f2c_3.31.1",
+   "fix_build": "ac31edd3eeafcef4_3.31.1",
+   "pair": "sqlb-0451-2885acec01",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/b4987a5ced0c0f2c_3.31.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/b4987a5ced0c0f2c_3.31.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/ac31edd3eeafcef4_3.31.1"
+   ],
+   "order": 23,
+   "cell_id": "FULL_DV4_sqlb-0451_TLP-WHERE"
+  },
+  {
+   "bug_id": "sqlb-0135-e98ffcc629",
+   "unit": "sqlb-0135",
+   "oracle": "TLP-WHERE",
+   "buggy_jar": "3.28.0",
+   "fixed_jar": "3.28.0",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "parent_build": "ee83d8e30d6f9ca8_3.28.0",
+   "fix_build": "3fb40f518086c1e8_3.28.0",
+   "pair": "sqlb-0135-e98ffcc629",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/ee83d8e30d6f9ca8_3.28.0",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/ee83d8e30d6f9ca8_3.28.0",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/3fb40f518086c1e8_3.28.0"
+   ],
+   "order": 24,
+   "cell_id": "FULL_DV4_sqlb-0135_TLP-WHERE"
+  },
+  {
+   "bug_id": "sqlb-0137-ffd1c34207",
+   "unit": "sqlb-0137",
+   "oracle": "TLP-AGGREGATE",
+   "buggy_jar": "3.28.0",
+   "fixed_jar": "3.28.0",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.28.0-nonative.jar",
+   "parent_build": "0b73a09270dfafb2_3.28.0",
+   "fix_build": "3cde82c86b963fa7_3.28.0",
+   "pair": "sqlb-0137-ffd1c34207",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/0b73a09270dfafb2_3.28.0",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/0b73a09270dfafb2_3.28.0",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/3cde82c86b963fa7_3.28.0"
+   ],
+   "order": 25,
+   "cell_id": "FULL_DV4_sqlb-0137_TLP-AGGREGATE"
+  },
+  {
+   "bug_id": "sqlb-0158-96d889e356",
+   "unit": "sqlb-0158",
+   "oracle": "TLP-AGGREGATE",
+   "buggy_jar": "3.30.1",
+   "fixed_jar": "3.30.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "parent_build": "5c118617cf08e17a_3.30.1",
+   "fix_build": "978b2d20cf95d0b7_3.30.1",
+   "pair": "sqlb-0158-96d889e356",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/5c118617cf08e17a_3.30.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/5c118617cf08e17a_3.30.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/978b2d20cf95d0b7_3.30.1"
+   ],
+   "order": 26,
+   "cell_id": "FULL_DV4_sqlb-0158_TLP-AGGREGATE"
+  },
+  {
+   "bug_id": "sqlb-0170-711e95e19a",
+   "unit": "sqlb-0170",
+   "oracle": "NoREC",
+   "buggy_jar": "3.30.1",
+   "fixed_jar": "3.30.1",
+   "sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "fixed_sut_jar": "<F41_ROOT>\\tools\\jdbc_nonative\\sqlite-jdbc-3.30.1-nonative.jar",
+   "parent_build": "28b8f1036d569bcc_3.30.1",
+   "fix_build": "17e9f65814264de9_3.30.1",
+   "pair": "sqlb-0170-711e95e19a",
+   "jvm_props": [
+    "-Dorg.sqlite.lib.path=<F41_ROOT>/tools/builds/28b8f1036d569bcc_3.30.1",
+    "-Dorg.sqlite.lib.name=sqlitejdbc.dll"
+   ],
+   "matcher_extra": [
+    "--buggy-lib",
+    "<F41_ROOT>/tools/builds/28b8f1036d569bcc_3.30.1",
+    "--fixed-lib",
+    "<F41_ROOT>/tools/builds/17e9f65814264de9_3.30.1"
+   ],
+   "order": 27,
+   "cell_id": "FULL_DV4_sqlb-0170_NoREC"
+  }
+ ]
+}

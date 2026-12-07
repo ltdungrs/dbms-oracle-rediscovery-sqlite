@@ -1,0 +1,26 @@
+input ../tools/bugs/bugs.json
+input sha256 a8f9782de51909ce89f0ff5ae5a80f65a073bc7e24ea1ec932d553bd280e6e53 bytes 375914
+entries 499; candidates 113; sqlite/duckdb exclusions 155
+  DuckDB  TLP (DISTINCT)       1
+  DuckDB  TLP (GROUP BY)       1
+  DuckDB  TLP (HAVING)         2
+  DuckDB  TLP (WHERE)          21
+  DuckDB  TLP (aggregate)      4
+  SQLite  NoREC                38
+  SQLite  PQS                  43
+  SQLite  TLP (DISTINCT)       1
+  SQLite  TLP (aggregate)      2
+by dbms x oracle_family:
+  DuckDB  TLP    29
+  SQLite  NoREC  38
+  SQLite  PQS    43
+  SQLite  TLP    3
+with parseable fix_reference: 113
+with candidate_release: 84
+exclusion reasons:
+    74 oracle not a logic oracle: crash
+    64 oracle not a logic oracle: error
+     7 status not exactly 'fixed': fixed (in documentation)
+     5 status not exactly 'fixed': closed (not a bug)
+     3 oracle not a logic oracle: hang
+     2 status not exactly 'fixed': closed (duplicate)

@@ -1,0 +1,4 @@
+unit,oracle,status,n,events,rmst_s,se_s,reruns,flagged,label
+sqlb-0201-7431c82230,TLP-WHERE,APPLICABLE,10,6,1270.0,174.5,0,0,"DRY-RUN (mini-pilot data, not citable)"
+sqlb-0309-0963392c57,TLP-AGGREGATE,APPLICABLE,10,8,1004.0,204.9,0,0,"DRY-RUN (mini-pilot data, not citable)"
+sqlb-0451-2885acec01,NoREC,NOT-APPLICABLE (F1 s3.4),10,0,1800.0,0.0,0,0,"DRY-RUN (mini-pilot data, not citable)"

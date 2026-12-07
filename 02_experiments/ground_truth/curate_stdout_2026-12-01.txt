@@ -1,0 +1,5 @@
+input ../../../experiment_data/feature_043_sql_equivalence/external_data/real_bugs/bugs_fetched_2026-11-11.json
+input sha256 011646c515517708a7bdcd7c4e7e039c9168e2dcbb185027b37d1e931f3fb9c9 bytes 3594
+SCHEMA MISMATCH: top-level is dict, expected list (keys: ['bugs', 'counts', 'note'])
+This file is not the sqlancer/bugs bugs.json list; no candidates.csv written.
+exit=2

@@ -1,0 +1,69 @@
+{
+ "universe_n": 57,
+ "kept_bug_versions": [
+  "sqlb-0121-7b4df1360d",
+  "sqlb-0127-7bdbdf0834",
+  "sqlb-0130-4e406cc64f",
+  "sqlb-0135-e98ffcc629",
+  "sqlb-0137-ffd1c34207",
+  "sqlb-0155-ba0c5943ee",
+  "sqlb-0158-96d889e356",
+  "sqlb-0170-711e95e19a",
+  "sqlb-0171-40d756c75c",
+  "sqlb-0173-ad31a2970d",
+  "sqlb-0180-eed2390e52",
+  "sqlb-0196-2a1cc18ea5",
+  "sqlb-0198-457edffc5a",
+  "sqlb-0199-561d007d13",
+  "sqlb-0201-7431c82230",
+  "sqlb-0257-3fad4d5efb",
+  "sqlb-0308-9a57403507",
+  "sqlb-0309-0963392c57",
+  "sqlb-0451-2885acec01"
+ ],
+ "collapsed": [
+  [
+   "sqlb-0156-730fa09a91",
+   "sqlb-0155-ba0c5943ee"
+  ]
+ ],
+ "drawn": [
+  {
+   "bug_id": "sqlb-0198-457edffc5a",
+   "reporting_oracle": "NoREC",
+   "buggy_jar": "3.30.1",
+   "fixed_jar": "3.31.1",
+   "oracle": "NoREC",
+   "cell_index": 36
+  },
+  {
+   "bug_id": "sqlb-0309-0963392c57",
+   "reporting_oracle": "TLP (aggregate)",
+   "buggy_jar": "3.31.1",
+   "fixed_jar": "3.32.3.2",
+   "oracle": "TLP-WHERE",
+   "cell_index": 53
+  },
+  {
+   "bug_id": "sqlb-0257-3fad4d5efb",
+   "reporting_oracle": "NoREC",
+   "buggy_jar": "3.30.1",
+   "fixed_jar": "3.31.1",
+   "oracle": "TLP-WHERE",
+   "cell_index": 47
+  }
+ ],
+ "seeds": [
+  1426227163,
+  2049023890,
+  1779849301,
+  1649121606,
+  1520472979,
+  270520119,
+  545861647,
+  1775943390,
+  717035210,
+  1823368392
+ ],
+ "numpy": "2.4.6"
+}

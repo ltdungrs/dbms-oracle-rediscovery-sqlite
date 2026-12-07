@@ -1,0 +1,43 @@
+{
+ "label": "RE-ANALYSIS ONLY: instrument validation of existing pilot logs; not campaign data; never pooled",
+ "per_cell": {
+  "c1": {
+   "own_unit": "sqlb-0198-457edffc5a",
+   "own_admitted": true,
+   "judged_logs": 21,
+   "labels": {
+    "other": 5,
+    "sqlb-0173-ad31a2970d": 4,
+    "sqlb-0198-457edffc5a": 12
+   },
+   "first_events": 10,
+   "first_events_own_unit": 8
+  },
+  "c2": {
+   "own_unit": "sqlb-0309-0963392c57",
+   "own_admitted": true,
+   "judged_logs": 4,
+   "labels": {
+    "other": 3,
+    "sqlb-0451-2885acec01": 1
+   },
+   "first_events": 1,
+   "first_events_own_unit": 0
+  },
+  "c3": {
+   "own_unit": "sqlb-0257-3fad4d5efb",
+   "own_admitted": true,
+   "judged_logs": 16,
+   "labels": {
+    "sqlb-0173-ad31a2970d": 1,
+    "sqlb-0198-457edffc5a": 14,
+    "sqlb-0199-561d007d13": 1
+   },
+   "first_events": 9,
+   "first_events_own_unit": 0
+  }
+ },
+ "total_judged": 41,
+ "first_events": 20,
+ "first_events_own": 8
+}

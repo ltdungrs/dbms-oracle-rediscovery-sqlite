@@ -1,0 +1,46 @@
+c1 1426227163 logs\sqlite3\database1.log MATCHED first -> sqlb-0198-457edffc5a
+c1 1426227163 logs\sqlite3\database2.log MATCHED  -> sqlb-0198-457edffc5a
+c1 1426227163 logs\sqlite3\database3.log NOT_FIXED  -> other
+c1 1520472979 logs\sqlite3\database0.log NOT_FIXED  -> other
+c1 1520472979 logs\sqlite3\database1.log MATCHED first -> sqlb-0198-457edffc5a
+c1 1649121606 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c1 1775943390 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c1 1775943390 logs\sqlite3\database1.log MATCHED  -> sqlb-0198-457edffc5a
+c1 1779849301 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c1 1779849301 logs\sqlite3\database1.log NOT_FIXED  -> other
+c1 1823368392 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c1 2049023890 logs\sqlite3\database0.log NOT_FIXED  -> other
+c1 2049023890 logs\sqlite3\database1.log MATCHED first -> sqlb-0173-ad31a2970d
+c1 2049023890 logs\sqlite3\database2.log MATCHED  -> sqlb-0173-ad31a2970d
+c1 2049023890 logs\sqlite3\database3.log MATCHED  -> sqlb-0173-ad31a2970d
+c1 270520119 logs\sqlite3\database0.log MATCHED first -> sqlb-0173-ad31a2970d
+c1 270520119 logs\sqlite3\database1.log NOT_FIXED  -> other
+c1 545861647 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c1 717035210 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c1 717035210 logs\sqlite3\database1.log MATCHED  -> sqlb-0198-457edffc5a
+c1 717035210 logs\sqlite3\database2.log MATCHED  -> sqlb-0198-457edffc5a
+c2 1520472979 logs\sqlite3\database0.log NOT_FIXED  -> other
+c2 1775943390 logs\sqlite3\database1.log NOT_FIXED  -> other
+c2 1779849301 logs\sqlite3\database1.log NOT_FIXED  -> other
+c2 2049023890 logs\sqlite3\database3.log MATCHED first -> sqlb-0451-2885acec01
+c3 1426227163 logs\sqlite3\database1.log MATCHED first -> sqlb-0198-457edffc5a
+c3 1426227163 logs\sqlite3\database2.log MATCHED  -> sqlb-0198-457edffc5a
+c3 1520472979 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c3 1649121606 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c3 1775943390 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c3 1775943390 logs\sqlite3\database1.log MATCHED  -> sqlb-0198-457edffc5a
+c3 1775943390 logs\sqlite3\database2.log MATCHED  -> sqlb-0198-457edffc5a
+c3 1779849301 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c3 1779849301 logs\sqlite3\database1.log MATCHED  -> sqlb-0199-561d007d13
+c3 1823368392 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c3 2049023890 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c3 270520119 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c3 270520119 logs\sqlite3\database1.log MATCHED  -> sqlb-0198-457edffc5a
+c3 270520119 logs\sqlite3\database2.log MATCHED  -> sqlb-0173-ad31a2970d
+c3 717035210 logs\sqlite3\database0.log MATCHED first -> sqlb-0198-457edffc5a
+c3 717035210 logs\sqlite3\database1.log MATCHED  -> sqlb-0198-457edffc5a
+c1 own sqlb-0198-457edffc5a (admitted=True): judged logs 21, labels {'other': 5, 'sqlb-0173-ad31a2970d': 4, 'sqlb-0198-457edffc5a': 12}, first events 10, attributed to own unit 8/10
+c2 own sqlb-0309-0963392c57 (admitted=True): judged logs 4, labels {'other': 3, 'sqlb-0451-2885acec01': 1}, first events 1, attributed to own unit 0/1
+c3 own sqlb-0257-3fad4d5efb (admitted=True): judged logs 16, labels {'sqlb-0173-ad31a2970d': 1, 'sqlb-0198-457edffc5a': 14, 'sqlb-0199-561d007d13': 1}, first events 9, attributed to own unit 0/9
+total judged logs 41; first events 20; attributed to own unit 8/20 = 0.400
+relabel wall_s 157

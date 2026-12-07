@@ -1,0 +1,19 @@
+{
+ "sqlancer_jar": "<F41_ROOT>\\tools\\sqlancer\\target\\sqlancer-2.0.0.jar",
+ "lib_dir": "<F41_ROOT>\\tools\\sqlancer\\target\\lib",
+ "java": "<F41_ROOT>\\tools\\jdk\\jdk-21.0.13.1+2\\bin\\java.exe",
+ "python": "<F41_ROOT>\\tools\\venv\\Scripts\\python.exe",
+ "matcher_classes": "<F41_ROOT>\\tools\\matcher_classes",
+ "timeout_s": 1800,
+ "jdbc_jars": {
+  "3.30.1": "<F41_ROOT>\\tools\\jdbc\\sqlite-jdbc-3.30.1.jar",
+  "3.31.1": "<F41_ROOT>\\tools\\jdbc\\sqlite-jdbc-3.31.1.jar",
+  "3.32.3.2": "<F41_ROOT>\\tools\\jdbc\\sqlite-jdbc-3.32.3.2.jar"
+ },
+ "jar_sha256": {
+  "sqlancer": "bdd95bdebc0aebcac4799cec380be556f0a8f7f9bd2a1d23782317d335f098d3",
+  "3.30.1": "280034a8993000104c5b36bc5e1139b0e82df1de9cfd951f529bdadeaf6f456d",
+  "3.31.1": "e15e75d49d2939a3c4c2146397c2d45f914f89d4abf5207465832afcfb1035e0",
+  "3.32.3.2": "ec22f4ee8a44b5c962011c68ece72ee537a88ebbe7cad70d3f87c816aea53357"
+ }
+}

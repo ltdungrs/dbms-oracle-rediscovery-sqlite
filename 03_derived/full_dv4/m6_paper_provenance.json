@@ -1,0 +1,23 @@
+{
+ "paper": "Madadi, Lee, Aschermann, Boehme. In Bugs We Trust? On Measuring the Randomness of a Fuzzer Benchmarking Outcome. Proc. ACM Softw. Eng. 3, FSE, Article FSE084, 2026. doi 10.1145/3797112",
+ "source_url": "https://mboehme.github.io/paper/FSE26-concordance.pdf",
+ "fetched": "2026-12-07 (research-worker, WebFetch; PDF NOT committed - third-party file)",
+ "pdf_sha256": "38aff3ca675226ee62ae8a5080b1d08ea1d6a03ae8bfe9a583ebf05b8ddbe4e2",
+ "pages_read": "FSE084:3-FSE084:10 (rendered pages, read by the worker)",
+ "transcribed": {
+  "Eq2_agreement": "agreement(R1, R2) = 1 - 6 * sum_{t in T} (r1^t - r2^t)^2 / (n_T (n_T^2 - 1)), n_T = |T|  (Spearman rank correlation, unique rankings)",
+  "Eq3_gamma": "gamma(P, T) = (1 / |S_B|) * sum_{<B1,B2> in S_B} agreement(outcome(<B1,m>, T), outcome(<B2,m>, T))",
+  "Eq4_S_B": "S_B = { <B1,B2> | B1, B2 subset of B, B1 and B2 disjoint, |B1| = |B2| = floor(|B| / 2) }",
+  "Eq6_R_b": "R_b = Rank( < sum_{trials} m(t,b,l) / #trials >_{t in T} ); Rank gives rank 1 to the best performance; ties broken by random assignment",
+  "Eq7_outcome": "outcome(P, T) = Rank( < -(1/|B|) * sum_{b in B} r_t^b >_{t in T} )",
+  "estimation": "sec. 3.4: mean correlation over a random sample of unique disjoint subset pairs (paper: up to 10,000); F41 prereg s3 fixes 2,000 splits, numpy default_rng(41)",
+  "Table1_interpretation": "|value| 0.00-0.09 negligible, 0.10-0.39 weak, 0.40-0.69 moderate, 0.70-0.89 strong, 0.90-1.00 very strong (agreement if positive, disagreement if negative)"
+ },
+ "mapping_to_F41": "tool = oracle (3), benchmark = bug-version unit, trials = 20 runs, performance m = -RMST(tau 1800 s) of the N = 20 runs (prereg s3: 'oracle ranking by N=20 RMST')",
+ "open_readings_for_producer": [
+  "TIMING: prereg s3 says the formula was 'transcribed and fixed in the analysis script committed before lock'; it was not (03_derived/full_dv4_DRYRUN/m6_formula_scan_stdout.txt). This transcription is POST-DATA. M6 carries no hypothesis or threshold.",
+  "SCOPE: DV4 1(e) 'APPLICABLE cells only' for a 3-oracle ranking is read as 'units where all 3 oracles are APPLICABLE' (6 units, halves of 3). The alternative (rank 2 oracles on the 3 C units and average ranks of unequal length) is not defined by the paper and was NOT computed.",
+  "ODD |B|: the all-cells computation has 9 units; the paper's Eq. 4 gives halves of floor(9/2) = 4 with one unit left out per split.",
+  "TIES: tie-breaks (Eq. 6-7) are redrawn at every split from the same generator; tie counts are reported next to each value. With 3 tools rho can only be -1, -0.5, 0.5 or 1."
+ ]
+}

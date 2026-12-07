@@ -1,0 +1,29 @@
+bugs.json entries 499; SQLite+DuckDB 268
+producer-style filter (status startswith 'fixed', any oracle): 251
+  DuckDB  TLP (DISTINCT)       fixed                        1
+  DuckDB  TLP (GROUP BY)       fixed                        1
+  DuckDB  TLP (HAVING)         fixed                        2
+  DuckDB  TLP (WHERE)          fixed                        21
+  DuckDB  TLP (aggregate)      fixed                        4
+  DuckDB  crash                fixed                        30
+  DuckDB  error                fixed                        13
+  SQLite  NoREC                fixed                        38
+  SQLite  NoREC                fixed (in documentation)     1
+  SQLite  PQS                  fixed                        43
+  SQLite  PQS                  fixed (in documentation)     5
+  SQLite  TLP (DISTINCT)       fixed                        1
+  SQLite  TLP (aggregate)      fixed                        2
+  SQLite  TLP (aggregate)      fixed (in documentation)     1
+  SQLite  crash                fixed                        42
+  SQLite  error                fixed                        40
+  SQLite  error                fixed (in documentation)     4
+  SQLite  hang                 fixed                        2
+  of which logic oracles (TLP*/NoREC/PQS): 120; non-logic: 131
+exact status 'fixed' + logic oracle (= candidates.csv rows): 113
+  difference producer-filter logic vs exact: 7 (Counter({'fixed (in documentation)': 7}))
+PQS rows 43; non-PQS candidates (prereg excludes PQS) 70
+non-PQS by dbms x oracle: {('SQLite', 'NoREC'): 38, ('SQLite', 'TLP (aggregate)'): 2, ('DuckDB', 'TLP (WHERE)'): 21, ('DuckDB', 'TLP (HAVING)'): 2, ('DuckDB', 'TLP (aggregate)'): 4, ('DuckDB', 'TLP (DISTINCT)'): 1, ('SQLite', 'TLP (DISTINCT)'): 1, ('DuckDB', 'TLP (GROUP BY)'): 1}
+rows with candidate_release (latest non-prerelease <= report date): 84
+  SQLite: 84 rows, 84 with candidate release; fix_reference kinds {'sqlite_checkin': 77, 'sqlite_ticket': 7}
+  DuckDB: 29 rows, 0 with candidate release; fix_reference kinds {'github_commit': 25, 'github_pull': 4}
+verdict: earlier upper bound 114 (exact 'fixed') vs actual 113 ; earlier non-PQS 72 vs actual 70

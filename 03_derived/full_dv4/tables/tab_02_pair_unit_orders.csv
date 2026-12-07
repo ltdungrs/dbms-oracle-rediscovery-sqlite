@@ -1,0 +1,82 @@
+dataset,pair,unit,both_applicable,both_events,comparable,rmst_diff_s,lo95,hi95,significant_sign,faster_oracle,logrank_chi2,logrank_p,logrank_p_holm,p_disagree_1,p_disagree_1_ties_as_disagree,tie_share_k1,label
+primary,NoREC vs TLP-WHERE,sqlb-0127-7bdbdf0834,True,False,False,19.0,0.0,56.9,0,,1.0,0.3173,0.6346,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-WHERE,sqlb-0135-e98ffcc629,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-WHERE,sqlb-0137-ffd1c34207,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-WHERE,sqlb-0158-96d889e356,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-WHERE,sqlb-0170-711e95e19a,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-WHERE,sqlb-0201-7431c82230,True,True,True,30.9,-303.6,345.3,0,,0.325,0.5685,0.6346,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-WHERE,sqlb-0308-9a57403507,False,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-WHERE,sqlb-0309-0963392c57,False,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-WHERE,sqlb-0451-2885acec01,False,False,False,58.9,0.0,176.6,0,,1.0,0.3173,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-AGGREGATE,sqlb-0127-7bdbdf0834,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-AGGREGATE,sqlb-0135-e98ffcc629,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-AGGREGATE,sqlb-0137-ffd1c34207,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-AGGREGATE,sqlb-0158-96d889e356,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-AGGREGATE,sqlb-0170-711e95e19a,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-AGGREGATE,sqlb-0201-7431c82230,True,True,True,-246.5,-503.7,-21.5,-1,NoREC,5.253,0.0219,0.0219,0.1425,0.684,0.6315,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-AGGREGATE,sqlb-0308-9a57403507,False,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-AGGREGATE,sqlb-0309-0963392c57,False,False,False,666.0,369.3,968.2,1,TLP-AGGREGATE,17.208,3.35e-05,,0.0,0.399,0.399,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,NoREC vs TLP-AGGREGATE,sqlb-0451-2885acec01,False,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,TLP-WHERE vs TLP-AGGREGATE,sqlb-0127-7bdbdf0834,True,False,False,-19.0,-56.9,0.0,0,,1.0,0.3173,0.6346,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,TLP-WHERE vs TLP-AGGREGATE,sqlb-0135-e98ffcc629,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,TLP-WHERE vs TLP-AGGREGATE,sqlb-0137-ffd1c34207,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,TLP-WHERE vs TLP-AGGREGATE,sqlb-0158-96d889e356,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,TLP-WHERE vs TLP-AGGREGATE,sqlb-0170-711e95e19a,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,TLP-WHERE vs TLP-AGGREGATE,sqlb-0201-7431c82230,True,True,True,-277.5,-536.7,-31.6,-1,TLP-WHERE,7.895,0.004958,0.01487,0.1134,0.574,0.5195,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,TLP-WHERE vs TLP-AGGREGATE,sqlb-0308-9a57403507,True,False,False,0.0,0.0,0.0,0,,,,,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,TLP-WHERE vs TLP-AGGREGATE,sqlb-0309-0963392c57,True,False,False,666.0,369.3,968.2,1,TLP-AGGREGATE,17.208,3.35e-05,0.000134,0.0,0.399,0.399,"CONFIRMATORY (frozen primary, DV4 item 3)"
+primary,TLP-WHERE vs TLP-AGGREGATE,sqlb-0451-2885acec01,True,False,False,-58.9,-176.6,0.0,0,,1.0,0.3173,0.6346,,,,"CONFIRMATORY (frozen primary, DV4 item 3)"
+sens_orig,NoREC vs TLP-WHERE,sqlb-0127-7bdbdf0834,True,False,False,19.0,0.0,56.9,0,,1.0,0.3173,0.6346,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-WHERE,sqlb-0135-e98ffcc629,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-WHERE,sqlb-0137-ffd1c34207,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-WHERE,sqlb-0158-96d889e356,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-WHERE,sqlb-0170-711e95e19a,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-WHERE,sqlb-0201-7431c82230,True,True,True,21.3,-312.5,336.6,0,,0.093,0.7607,0.7607,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-WHERE,sqlb-0308-9a57403507,False,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-WHERE,sqlb-0309-0963392c57,False,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-WHERE,sqlb-0451-2885acec01,False,False,False,58.9,0.0,176.6,0,,1.0,0.3173,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-AGGREGATE,sqlb-0127-7bdbdf0834,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-AGGREGATE,sqlb-0135-e98ffcc629,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-AGGREGATE,sqlb-0137-ffd1c34207,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-AGGREGATE,sqlb-0158-96d889e356,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-AGGREGATE,sqlb-0170-711e95e19a,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-AGGREGATE,sqlb-0201-7431c82230,True,True,True,-246.5,-503.7,-21.5,-1,NoREC,5.253,0.0219,0.0219,0.1425,0.684,0.6315,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-AGGREGATE,sqlb-0308-9a57403507,False,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-AGGREGATE,sqlb-0309-0963392c57,False,False,False,666.0,369.3,968.2,1,TLP-AGGREGATE,17.208,3.35e-05,,0.0,0.399,0.399,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,NoREC vs TLP-AGGREGATE,sqlb-0451-2885acec01,False,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,TLP-WHERE vs TLP-AGGREGATE,sqlb-0127-7bdbdf0834,True,False,False,-19.0,-56.9,0.0,0,,1.0,0.3173,0.6346,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,TLP-WHERE vs TLP-AGGREGATE,sqlb-0135-e98ffcc629,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,TLP-WHERE vs TLP-AGGREGATE,sqlb-0137-ffd1c34207,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,TLP-WHERE vs TLP-AGGREGATE,sqlb-0158-96d889e356,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,TLP-WHERE vs TLP-AGGREGATE,sqlb-0170-711e95e19a,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,TLP-WHERE vs TLP-AGGREGATE,sqlb-0201-7431c82230,True,True,True,-267.9,-528.6,-19.9,-1,TLP-WHERE,6.477,0.01093,0.03279,0.1257,0.621,0.5665,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,TLP-WHERE vs TLP-AGGREGATE,sqlb-0308-9a57403507,True,False,False,0.0,0.0,0.0,0,,,,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,TLP-WHERE vs TLP-AGGREGATE,sqlb-0309-0963392c57,True,False,False,666.0,369.3,968.2,1,TLP-AGGREGATE,17.208,3.35e-05,0.000134,0.0,0.399,0.399,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+sens_orig,TLP-WHERE vs TLP-AGGREGATE,sqlb-0451-2885acec01,True,False,False,-58.9,-176.6,0.0,0,,1.0,0.3173,0.6346,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)"
+expl_nohang,NoREC vs TLP-WHERE,sqlb-0127-7bdbdf0834,True,False,False,19.0,0.0,56.9,0,,1.0,0.3173,0.6346,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-WHERE,sqlb-0135-e98ffcc629,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-WHERE,sqlb-0137-ffd1c34207,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-WHERE,sqlb-0158-96d889e356,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-WHERE,sqlb-0170-711e95e19a,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-WHERE,sqlb-0201-7431c82230,True,True,True,30.9,-303.6,345.3,0,,0.325,0.5685,0.6346,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-WHERE,sqlb-0308-9a57403507,False,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-WHERE,sqlb-0309-0963392c57,False,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-WHERE,sqlb-0451-2885acec01,False,False,False,58.9,0.0,176.6,0,,1.0,0.3173,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-AGGREGATE,sqlb-0127-7bdbdf0834,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-AGGREGATE,sqlb-0135-e98ffcc629,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-AGGREGATE,sqlb-0137-ffd1c34207,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-AGGREGATE,sqlb-0158-96d889e356,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-AGGREGATE,sqlb-0170-711e95e19a,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-AGGREGATE,sqlb-0201-7431c82230,True,True,True,-246.5,-503.7,-21.5,-1,NoREC,5.253,0.0219,0.0219,0.1425,0.684,0.6315,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-AGGREGATE,sqlb-0308-9a57403507,False,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-AGGREGATE,sqlb-0309-0963392c57,False,False,False,666.0,369.3,968.2,1,TLP-AGGREGATE,17.208,3.35e-05,,0.0,0.399,0.399,EXPLORATORY (not pre-registered)
+expl_nohang,NoREC vs TLP-AGGREGATE,sqlb-0451-2885acec01,False,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,TLP-WHERE vs TLP-AGGREGATE,sqlb-0127-7bdbdf0834,True,False,False,-19.0,-56.9,0.0,0,,1.0,0.3173,0.6346,,,,EXPLORATORY (not pre-registered)
+expl_nohang,TLP-WHERE vs TLP-AGGREGATE,sqlb-0135-e98ffcc629,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,TLP-WHERE vs TLP-AGGREGATE,sqlb-0137-ffd1c34207,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,TLP-WHERE vs TLP-AGGREGATE,sqlb-0158-96d889e356,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,TLP-WHERE vs TLP-AGGREGATE,sqlb-0170-711e95e19a,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,TLP-WHERE vs TLP-AGGREGATE,sqlb-0201-7431c82230,True,True,True,-277.5,-536.7,-31.6,-1,TLP-WHERE,7.895,0.004958,0.01487,0.1134,0.574,0.5195,EXPLORATORY (not pre-registered)
+expl_nohang,TLP-WHERE vs TLP-AGGREGATE,sqlb-0308-9a57403507,True,False,False,0.0,0.0,0.0,0,,,,,,,,EXPLORATORY (not pre-registered)
+expl_nohang,TLP-WHERE vs TLP-AGGREGATE,sqlb-0309-0963392c57,True,False,False,666.0,369.3,968.2,1,TLP-AGGREGATE,17.208,3.35e-05,0.000134,0.0,0.399,0.399,EXPLORATORY (not pre-registered)
+expl_nohang,TLP-WHERE vs TLP-AGGREGATE,sqlb-0451-2885acec01,True,False,False,-58.9,-176.6,0.0,0,,1.0,0.3173,0.6346,,,,EXPLORATORY (not pre-registered)

@@ -1,0 +1,2 @@
+6f664129412f2a2401037535efbe5c8da59d6268139c0f9f48f07760d9caf2fe *sqlite-jdbc-maven-metadata.xml https://repo1.maven.org/maven2/org/xerial/sqlite-jdbc/maven-metadata.xml fetched 2026-12-02T00:13:33Z
+9a7b2786589760da543aec153470265a8800c6e0043f97dd067660a4f2997c05 *duckdb_jdbc-maven-metadata.xml https://repo1.maven.org/maven2/org/duckdb/duckdb_jdbc/maven-metadata.xml fetched 2026-12-02T00:13:34Z

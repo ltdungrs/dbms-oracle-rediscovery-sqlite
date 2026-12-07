@@ -1,0 +1,43 @@
+python 3.11.9 numpy 2.2.6 scipy 1.16.3 pandas 2.3.3 pytest 9.1.1 statsmodels: not installed
+============================= test session starts =============================
+platform win32 -- Python 3.11.9, pytest-9.1.1, pluggy-1.6.0 -- <USER_HOME>\AppData\Local\Programs\Python\Python311\python.exe
+rootdir: <F41_ROOT>\02_experiments\scripts
+plugins: anyio-4.12.1, typeguard-4.4.4
+collecting ... collected 14 items
+
+test_survival.py::test_km_matches_exact_and_published PASSED             [  7%]
+test_survival.py::test_greenwood_exact PASSED                            [ 14%]
+test_survival.py::test_loglog_ci_brackets_and_plain_ci PASSED            [ 21%]
+test_survival.py::test_logrank_two_groups_published PASSED               [ 28%]
+test_survival.py::test_logrank_k_groups_reduced_equals_pseudoinverse PASSED [ 35%]
+test_survival.py::test_logrank_null_calibration PASSED                   [ 42%]
+test_survival.py::test_rmst_exact_6mp_and_uncensored_identity PASSED     [ 50%]
+test_survival.py::test_rmst_se_close_to_bootstrap PASSED                 [ 57%]
+test_survival.py::test_bootstrap_rmst_diff_contains_point PASSED         [ 64%]
+test_survival.py::test_flip_probability_hand_example PASSED              [ 71%]
+test_survival.py::test_flip_probability_dominance_and_censoring PASSED   [ 78%]
+test_survival.py::test_km_quantile PASSED                                [ 85%]
+test_curate_ground_truth.py::test_curate_filters_and_parses PASSED       [ 92%]
+test_curate_ground_truth.py::test_schema_mismatch_returns_2 PASSED       [100%]
+
+============================= 14 passed in 9.54s ==============================
+exit=0
+    time  n_risk  n_event  n_censor    surv      se      lo      hi
+0    6.0      21        3         1  0.8571  0.0764  0.6197  0.9516
+1    7.0      17        1         0  0.8067  0.0869  0.5631  0.9228
+2    9.0      16        0         1  0.8067  0.0869  0.5631  0.9228
+3   10.0      15        1         1  0.7529  0.0963  0.5032  0.8894
+4   11.0      13        0         1  0.7529  0.0963  0.5032  0.8894
+5   13.0      12        1         0  0.6902  0.1068  0.4316  0.8491
+6   16.0      11        1         0  0.6275  0.1141  0.3675  0.8049
+7   17.0      10        0         1  0.6275  0.1141  0.3675  0.8049
+8   19.0       9        0         1  0.6275  0.1141  0.3675  0.8049
+9   20.0       8        0         1  0.6275  0.1141  0.3675  0.8049
+10  22.0       7        1         0  0.5378  0.1282  0.2678  0.7468
+11  23.0       6        1         0  0.4482  0.1346  0.1881  0.6801
+12  25.0       5        0         1  0.4482  0.1346  0.1881  0.6801
+13  32.0       4        0         2  0.4482  0.1346  0.1881  0.6801
+14  34.0       2        0         1  0.4482  0.1346  0.1881  0.6801
+15  35.0       1        0         1  0.4482  0.1346  0.1881  0.6801
+logrank 6MP vs placebo 16.792940989216536
+RMST tau=23 6MP {'rmst': 17.909243697478995, 'se': 1.5531899782483802, 'tau': 23.0}  placebo {'rmst': 8.666666666666668, 'se': 1.3773900412645486, 'tau': 23.0}

@@ -1,0 +1,23 @@
+SQLite jar 3.27.2.1: engine 3.27.2, bugs replayed 84
+SQLite jar 3.28.0: engine 3.28.0, bugs replayed 84
+SQLite jar 3.30.1: engine 3.30.1, bugs replayed 84
+SQLite jar 3.31.1: engine 3.31.1, bugs replayed 84
+SQLite jar 3.32.3.2: engine 3.32.3, bugs replayed 84
+SQLite jar 3.34.0: engine 3.34.0, bugs replayed 84
+DuckDB jar 0.1.8: engine 42, bugs replayed 29
+DuckDB jar 0.1.9: engine 42, bugs replayed 29
+DuckDB jar 0.2.0: engine 42, bugs replayed 29
+DuckDB jar 0.2.1: engine 42, bugs replayed 29
+DuckDB jar 0.2.2: engine DuckDB, bugs replayed 29
+DuckDB jar 0.2.3: engine 0.2.4-dev0, bugs replayed 29
+verdicts:
+  DuckDB  NOT_TESTABLE_NO_BUGGY_JAR_ON_CENTRAL                    29
+  SQLite  NOT_TESTABLE_FIX_DATE_BEFORE_REPORT                     4
+  SQLite  NOT_TESTABLE_NO_FIX_DATE                                7
+  SQLite  NO_DIFFERENTIAL                                         22
+  SQLite  REPLAY_DIFFERENTIAL                                     51
+REPLAY_DIFFERENTIAL by oracle: {'PQS': 27, 'NoREC': 21, 'TLP (aggregate)': 2, 'TLP (DISTINCT)': 1}
+REPLAY_DIFFERENTIAL non-PQS: 24
+REPLAY_DIFFERENTIAL by buggy jar: {'3.28.0': 32, '3.30.1': 15, '3.31.1': 3, '3.32.3.2': 1}
+of which with >=1 error on the buggy jar (version-mismatch risk): 3
+any outcome change across the 6 jars (all rows): {('SQLite', True): 62, ('SQLite', False): 22, ('DuckDB', False): 22, ('DuckDB', True): 7}

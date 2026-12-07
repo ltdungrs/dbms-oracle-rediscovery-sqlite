@@ -1,0 +1,7 @@
+Fetched 2026-12-01 ~22:36 (UTC+7) with curl (python urllib refused sqlite.org: CERTIFICATE_VERIFY_FAILED, certificate has expired; verification was NOT disabled).
+sha256 of the raw responses:
+3d76b1e09663491300896d5ac07c46c262e1198aecb586003c1a89831cda1489  sqlite_chronology.html   92941 bytes  https://www.sqlite.org/chronology.html
+4b2bf76573cb99da0b875f2b26487262cc52c2e81ee20d594d219b0ebfb0fd00  duckdb_releases_p1.json  3013949 bytes https://api.github.com/repos/duckdb/duckdb/releases?per_page=100&page=1
+4f53cda18c2baa0c0354bb5f9a3ecbe5ed12ab4d8e11ba873c2f11161202b945  duckdb_releases_p2.json  2 bytes       ...&page=2 (empty list)
+duckdb_releases_p*.json are NOT committed (3 MB of release-note bodies); duckdb_releases.csv keeps tag/date/prerelease only.
+Derived tables: scripts/build_release_tables.py -> sqlite_releases.csv, duckdb_releases.csv (stdout: build_release_tables_stdout.txt).

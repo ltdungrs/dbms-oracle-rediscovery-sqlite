@@ -1,0 +1,117 @@
+{
+ "label": "DRY-RUN (mini-pilot data, not citable)",
+ "note": "DRY-RUN outputs are NOT citable",
+ "metrics": {
+  "cell_sqlb-0451_NoREC_events": {
+   "value": 0,
+   "formula": "runs with bug-level event <= 1800 s",
+   "numerator": 0,
+   "denominator": 10,
+   "source_file": "raw/MINIPILOT_R6_20261202_c1_sqlb-0451_NoREC",
+   "ddof": null,
+   "label": "DRY-RUN (mini-pilot data, not citable)"
+  },
+  "cell_sqlb-0451_NoREC_rmst_s": {
+   "value": 1800.0,
+   "formula": "RMST(KM, tau=1800 s)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/MINIPILOT_R6_20261202_c1_sqlb-0451_NoREC",
+   "ddof": null,
+   "se": 0.0,
+   "applicability": "NOT-APPLICABLE (F1 s3.4)",
+   "reruns": 0,
+   "flagged": 0,
+   "label": "DRY-RUN (mini-pilot data, not citable)"
+  },
+  "cell_sqlb-0201_TLP-WHERE_events": {
+   "value": 6,
+   "formula": "runs with bug-level event <= 1800 s",
+   "numerator": 6,
+   "denominator": 10,
+   "source_file": "raw/MINIPILOT_R6_20261202_c2_sqlb-0201_TLP-WHERE",
+   "ddof": null,
+   "label": "DRY-RUN (mini-pilot data, not citable)"
+  },
+  "cell_sqlb-0201_TLP-WHERE_rmst_s": {
+   "value": 1270.0,
+   "formula": "RMST(KM, tau=1800 s)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/MINIPILOT_R6_20261202_c2_sqlb-0201_TLP-WHERE",
+   "ddof": null,
+   "se": 174.5,
+   "applicability": "APPLICABLE",
+   "reruns": 0,
+   "flagged": 0,
+   "label": "DRY-RUN (mini-pilot data, not citable)"
+  },
+  "cell_sqlb-0309_TLP-AGGREGATE_events": {
+   "value": 8,
+   "formula": "runs with bug-level event <= 1800 s",
+   "numerator": 8,
+   "denominator": 10,
+   "source_file": "raw/MINIPILOT_R6_20261202_c3_sqlb-0309_TLP-AGGREGATE",
+   "ddof": null,
+   "label": "DRY-RUN (mini-pilot data, not citable)"
+  },
+  "cell_sqlb-0309_TLP-AGGREGATE_rmst_s": {
+   "value": 1004.0,
+   "formula": "RMST(KM, tau=1800 s)",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "raw/MINIPILOT_R6_20261202_c3_sqlb-0309_TLP-AGGREGATE",
+   "ddof": null,
+   "se": 204.9,
+   "applicability": "APPLICABLE",
+   "reruns": 0,
+   "flagged": 0,
+   "label": "DRY-RUN (mini-pilot data, not citable)"
+  },
+  "hr1_evaluable_pairs": {
+   "value": 0,
+   "formula": ">= 2 comparable units (DV4 1(a))",
+   "numerator": 0,
+   "denominator": 3,
+   "source_file": "",
+   "ddof": null,
+   "label": "DRY-RUN (mini-pilot data, not citable)"
+  },
+  "hr1_M5": {
+   "value": "not testable",
+   "formula": "DV4 1(d): < 2 of 3 pairs evaluable",
+   "numerator": 0,
+   "denominator": 0,
+   "source_file": "",
+   "ddof": null,
+   "label": "DRY-RUN (mini-pilot data, not citable)"
+  },
+  "hr2_applicable": {
+   "value": "not computable",
+   "formula": "no (pair, unit) with a significant reference order",
+   "numerator": 0,
+   "denominator": 0,
+   "source_file": "",
+   "ddof": null,
+   "label": "DRY-RUN (mini-pilot data, not citable)"
+  },
+  "hr2_all": {
+   "value": "not computable",
+   "formula": "no (pair, unit) with a significant reference order",
+   "numerator": 0,
+   "denominator": 0,
+   "source_file": "",
+   "ddof": null,
+   "label": "DRY-RUN (mini-pilot data, not citable)"
+  },
+  "m6": {
+   "value": "NOT IMPLEMENTED",
+   "formula": "Madadi et al. FSE 2026 agreement formula not found in repo scripts",
+   "numerator": null,
+   "denominator": null,
+   "source_file": "",
+   "ddof": null,
+   "label": "DRY-RUN (mini-pilot data, not citable)"
+  }
+ }
+}

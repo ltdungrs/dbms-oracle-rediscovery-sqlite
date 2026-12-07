@@ -1,0 +1,212 @@
+[
+ {
+  "url": "https://www.sqlite.org/src/info/7f5168a76a400fc2",
+  "size": 32010,
+  "sha256": "2b358ab9763c619eb5fe00a459dbf568e4fbbb798f6068eca4f6630ede2b95cc",
+  "dest": "tools\\dl\\dv3\\info\\7f5168a76a400fc2.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/0658c16e311393c8",
+  "size": 31552,
+  "sha256": "e65bafa008c8b6fd0cb350620372f9c8a31af24331fac4a9f913af74b85c99f3",
+  "dest": "tools\\dl\\dv3\\info\\0658c16e311393c8.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/5351e920f489562f",
+  "size": 31511,
+  "sha256": "e89163a913b5007c44ca43451b7f563e18b86d44a0f2dd51ea94278b74b63b37",
+  "dest": "tools\\dl\\dv3\\info\\5351e920f489562f.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/3fb40f518086c1e8",
+  "size": 32758,
+  "sha256": "10b4e7ac32f5646011d32dff783f6be0832b1eab12978ac765081b1c8c834179",
+  "dest": "tools\\dl\\dv3\\info\\3fb40f518086c1e8.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/3cde82c86b963fa7",
+  "size": 32231,
+  "sha256": "bc235646df6cbe87ae03960b7bb8bf446fdf2e1c8a4759c298755efb458e4f08",
+  "dest": "tools\\dl\\dv3\\info\\3cde82c86b963fa7.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/90f7c477354d67d2",
+  "size": 31614,
+  "sha256": "3f6b7f7d2940126b078a4f0c38048651dc53bf308253a1b5ca292f272797af7e",
+  "dest": "tools\\dl\\dv3\\info\\90f7c477354d67d2.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/c7da1c01f1f239e6",
+  "size": 31744,
+  "sha256": "8aaee86bb6415bd046ad0444bba0a84d5071b404323ca543148ba4bde358de79",
+  "dest": "tools\\dl\\dv3\\info\\c7da1c01f1f239e6.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/978b2d20cf95d0b7",
+  "size": 31400,
+  "sha256": "51fdc90aee937c66134e9a335fde2ead75a8a193775863254b89095944dbd10e",
+  "dest": "tools\\dl\\dv3\\info\\978b2d20cf95d0b7.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/17e9f65814264de9",
+  "size": 31372,
+  "sha256": "b949a74630ac058b5e387a5940df03b313b678eed45ef9bc45e1730c5aa555a1",
+  "dest": "tools\\dl\\dv3\\info\\17e9f65814264de9.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/3be19e1151af1850",
+  "size": 31553,
+  "sha256": "ec820d4f08be39b8be9eab437f35ef986622f74d6de97ccc56da2a3ababdfab9",
+  "dest": "tools\\dl\\dv3\\info\\3be19e1151af1850.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/ea20068e6d97c934",
+  "size": 31353,
+  "sha256": "47d7d46878b3228a0459a055bbcd1ba10ef4bdb3c58e96a6a717afa467cf5ac7",
+  "dest": "tools\\dl\\dv3\\info\\ea20068e6d97c934.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/b59f94e4da9b1653",
+  "size": 31281,
+  "sha256": "980bef93609ba0641cc4041eb2c2652f494c050918101de68f9b739da39f97fc",
+  "dest": "tools\\dl\\dv3\\info\\b59f94e4da9b1653.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/4066a34da7bcdcec",
+  "size": 31171,
+  "sha256": "1df699400aee8d57fd2438d8f0dd2d99d081079e639cce18f79dd8e3ad4f77bb",
+  "dest": "tools\\dl\\dv3\\info\\4066a34da7bcdcec.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/f898d04cf272ef01",
+  "size": 32604,
+  "sha256": "bab5fd9a5ebc81f795b1dbdfdfdc737f54f7026c5c1aebfb91543e7a25817c00",
+  "dest": "tools\\dl\\dv3\\info\\f898d04cf272ef01.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/d43e0efb9642037d",
+  "size": 31106,
+  "sha256": "5b06ef464e2b3bba410ff0450a19cb2beaf5def5dda37227856fc1878487d406",
+  "dest": "tools\\dl\\dv3\\info\\d43e0efb9642037d.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/b7810062ec2489e1",
+  "size": 32988,
+  "sha256": "9bad7dbfdb3f4d3b5e4248f399d8473f8d4cdd085e3b95a87c36cf49b2e2cef1",
+  "dest": "tools\\dl\\dv3\\info\\b7810062ec2489e1.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/6db1c3498f6bfa01",
+  "size": 30853,
+  "sha256": "c775d54cbbcc43c0c822403a251c0c8a55b7331b3d0626e111a0330bea660c79",
+  "dest": "tools\\dl\\dv3\\info\\6db1c3498f6bfa01.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/101f7dea75a203f1",
+  "size": 31006,
+  "sha256": "65ce410eb50122b19404592d9f60f9b0e225a643c1b0b4670acc38e8dd0917a9",
+  "dest": "tools\\dl\\dv3\\info\\101f7dea75a203f1.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/4a5851893c3d71cc",
+  "size": 32409,
+  "sha256": "b4bd390ae2212477140911105b083d0b29c3346d9d31fb2b6ce7593c7896953b",
+  "dest": "tools\\dl\\dv3\\info\\4a5851893c3d71cc.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/ac31edd3eeafcef4",
+  "size": 33732,
+  "sha256": "7eb74bbefe2ec4d477c15743583a6dd5d14f27f0a2b062cf3bd3f5c6f64ea316",
+  "dest": "tools\\dl\\dv3\\info\\ac31edd3eeafcef4.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/version-3.28.0",
+  "size": 31388,
+  "sha256": "6b62ba5963e57571592c6815f57af8aa152a03874d88b330b84bfe1af57b6294",
+  "dest": "tools\\dl\\dv3\\info\\version-3.28.0.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/version-3.30.1",
+  "size": 32406,
+  "sha256": "75bd8f3e9849e77cedb3cbf27f3ad7381b0f726b4fc6ff66c430f3ee2f910b39",
+  "dest": "tools\\dl\\dv3\\info\\version-3.30.1.html"
+ },
+ {
+  "url": "https://www.sqlite.org/src/info/version-3.31.1",
+  "size": 32023,
+  "sha256": "0b54bc7f2ba402f8423fdc1195d8e7bc3f94e72feffd86ef5a2106165ff572ee",
+  "dest": "tools\\dl\\dv3\\info\\version-3.31.1.html"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/3.28.0/Makefile",
+  "size": 7037,
+  "sha256": "efe172b2c079f4429a140ec3a595c913ba67dc74f9a69682298a2ce5f27a38aa",
+  "dest": "tools\\dl\\dv3\\sqlite-jdbc-src\\3.28.0\\Makefile"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/3.28.0/Makefile.common",
+  "size": 6983,
+  "sha256": "741be0e827ceb6e778bd08c847d3ab371ed92d96d57daf39999e3279b81d3d00",
+  "dest": "tools\\dl\\dv3\\sqlite-jdbc-src\\3.28.0\\Makefile.common"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/3.28.0/src/main/java/org/sqlite/core/NativeDB.c",
+  "size": 42913,
+  "sha256": "85eff09ae697d7aa924663c1388f3322e828c21b5594389507e60b720b540f99",
+  "dest": "tools\\dl\\dv3\\sqlite-jdbc-src\\3.28.0\\src_main_java_org_sqlite_core_NativeDB.c"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/3.28.0/src/main/java/org/sqlite/core/NativeDB.java",
+  "size": 14789,
+  "sha256": "e9f82f215f6d09abb29ea16eb3867052a1ac5f149fbe6c5c874ac16883f0816b",
+  "dest": "tools\\dl\\dv3\\sqlite-jdbc-src\\3.28.0\\src_main_java_org_sqlite_core_NativeDB.java"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/3.30.1/Makefile",
+  "size": 7657,
+  "sha256": "06660de85594bce8b008e1c6851b0556e1000ab11ad579e9ef43b927ce4fd967",
+  "dest": "tools\\dl\\dv3\\sqlite-jdbc-src\\3.30.1\\Makefile"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/3.30.1/Makefile.common",
+  "size": 6983,
+  "sha256": "741be0e827ceb6e778bd08c847d3ab371ed92d96d57daf39999e3279b81d3d00",
+  "dest": "tools\\dl\\dv3\\sqlite-jdbc-src\\3.30.1\\Makefile.common"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/3.30.1/src/main/java/org/sqlite/core/NativeDB.c",
+  "size": 43485,
+  "sha256": "96fe6cc401d9d4b7a0ba2d4fd213a54cb22ad56b9ecc93cce79d5d84da76f703",
+  "dest": "tools\\dl\\dv3\\sqlite-jdbc-src\\3.30.1\\src_main_java_org_sqlite_core_NativeDB.c"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/3.30.1/src/main/java/org/sqlite/core/NativeDB.java",
+  "size": 14857,
+  "sha256": "9e6a9a3c5bef0602a1e1747d4a56e2de7066f6570ce6c5284e129d9ea8363c16",
+  "dest": "tools\\dl\\dv3\\sqlite-jdbc-src\\3.30.1\\src_main_java_org_sqlite_core_NativeDB.java"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/3.31.1/Makefile",
+  "size": 7679,
+  "sha256": "92b665a39df3c0673451a3ab93c6310cf48880027b9975ae563953fc5e1f9b2b",
+  "dest": "tools\\dl\\dv3\\sqlite-jdbc-src\\3.31.1\\Makefile"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/3.31.1/Makefile.common",
+  "size": 7543,
+  "sha256": "f5582e4439f41613282cf4ecc0a2f1dc65f1add205318f490f0b4c56a44c7a13",
+  "dest": "tools\\dl\\dv3\\sqlite-jdbc-src\\3.31.1\\Makefile.common"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/3.31.1/src/main/java/org/sqlite/core/NativeDB.c",
+  "size": 46312,
+  "sha256": "e1de3bea9366f8ba27c3b9c5913e3371c954405c1c81509fa79c317c9edcc5eb",
+  "dest": "tools\\dl\\dv3\\sqlite-jdbc-src\\3.31.1\\src_main_java_org_sqlite_core_NativeDB.c"
+ },
+ {
+  "url": "https://raw.githubusercontent.com/xerial/sqlite-jdbc/3.31.1/src/main/java/org/sqlite/core/NativeDB.java",
+  "size": 15021,
+  "sha256": "550b86bde8c30109f6931ee0df797647c57652211f281165e8474394d652f404",
+  "dest": "tools\\dl\\dv3\\sqlite-jdbc-src\\3.31.1\\src_main_java_org_sqlite_core_NativeDB.java"
+ }
+]

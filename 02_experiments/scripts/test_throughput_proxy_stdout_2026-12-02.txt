@@ -1,0 +1,8 @@
+PASS test_constant
+PASS test_drop_flagged
+PASS test_drop_four_not_flagged
+PASS test_empty
+PASS test_half_exact_not_flagged
+PASS test_summary_fields
+PASS test_too_short
+7 tests passed

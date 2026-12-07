@@ -1,0 +1,10 @@
+{
+ "launched_utc": "2026-12-02T10:45:14.998Z",
+ "driver_pid": 27952,
+ "driver_started_utc": "2026-12-02T10:45:15.889474+00:00",
+ "launcher": "scripts/launch_full_detached.ps1 (Win32_Process.Create; cmd pid 20748, parent of driver)",
+ "first_runs": "4 x FULL_DV4_sqlb-0127_TLP-AGGREGATE (cell 1/27) started 2026-12-02T10:45:20Z; stdout progress lines present; JVMs BelowNormal, affinity 0xF00 (CPUs 8-11)",
+ "pre_launch_check": "no java/llama/vmmem process; free RAM 17.39 GB; AC (battery status 2); D: free 515.4 GiB",
+ "eta_ESTIMATE_not_measurement": "central 63.8 h (~2026-12-05 02:30 UTC), optimistic 45.4 h, worst 74.9 h, bound 84.6 h (06_reviews/full_study_eta_stdout.txt)",
+ "monitor": "python -I scripts/full_study_status.py [--json]"
+}

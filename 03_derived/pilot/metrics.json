@@ -1,0 +1,87 @@
+{
+ "pilot_c1_sqlb-0198-457edffc5a_NoREC_runs_with_event": {
+  "value": 10,
+  "formula": "count(event=1)",
+  "numerator": 10,
+  "denominator": 10,
+  "source_file": "raw/PILOT_20261202_c1_sqlb-0198_NoREC",
+  "ddof": null
+ },
+ "pilot_c1_sqlb-0198-457edffc5a_NoREC_rmst_s": {
+  "value": 30.7,
+  "formula": "RMST(KM, tau=1800 s)",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "raw/PILOT_20261202_c1_sqlb-0198_NoREC",
+  "ddof": null,
+  "se": 9.0
+ },
+ "pilot_c2_sqlb-0309-0963392c57_TLP-WHERE_runs_with_event": {
+  "value": 1,
+  "formula": "count(event=1)",
+  "numerator": 1,
+  "denominator": 10,
+  "source_file": "raw/PILOT_20261202_c2_sqlb-0309_TLP-WHERE",
+  "ddof": null
+ },
+ "pilot_c2_sqlb-0309-0963392c57_TLP-WHERE_rmst_s": {
+  "value": 1725.6,
+  "formula": "RMST(KM, tau=1800 s)",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "raw/PILOT_20261202_c2_sqlb-0309_TLP-WHERE",
+  "ddof": null,
+  "se": 70.6
+ },
+ "pilot_c3_sqlb-0257-3fad4d5efb_TLP-WHERE_runs_with_event": {
+  "value": 9,
+  "formula": "count(event=1)",
+  "numerator": 9,
+  "denominator": 10,
+  "source_file": "raw/PILOT_20261202_c3_sqlb-0257_TLP-WHERE",
+  "ddof": null
+ },
+ "pilot_c3_sqlb-0257-3fad4d5efb_TLP-WHERE_rmst_s": {
+  "value": 192.2,
+  "formula": "RMST(KM, tau=1800 s)",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "raw/PILOT_20261202_c3_sqlb-0257_TLP-WHERE",
+  "ddof": null,
+  "se": 169.5
+ },
+ "pilot_cells_with_rediscovery_share": {
+  "value": 1.0,
+  "formula": "cells with >=1 run event<=1800 s / cells",
+  "numerator": 3,
+  "denominator": 3,
+  "source_file": "03_derived/pilot/pilot_events.csv",
+  "ddof": null
+ },
+ "pilot_step1_sqlite_bug_versions": {
+  "value": 19,
+  "formula": "distinct CONFIRMED non-PQS SQLite tests (DV1 item 2)",
+  "numerator": 19,
+  "denominator": null,
+  "source_file": "02_experiments/pilot/pilot_select_cells_stdout_2026-12-02.txt",
+  "ddof": null
+ },
+ "pilot_go": {
+  "value": "GO",
+  "formula": "(step1 SQLite bug-versions >= 6) AND (share >= 0.50)",
+  "numerator": null,
+  "denominator": null,
+  "source_file": "03_derived/pilot/metrics.json",
+  "ddof": null,
+  "clause1": true,
+  "clause2": true
+ },
+ "pilot_wall_clock_h": {
+  "value": 2.566,
+  "formula": "(last run end - first run start) / 3600 s",
+  "numerator": null,
+  "denominator": 3600,
+  "source_file": "raw/*/seed_*/cmd.json",
+  "ddof": null
+ }
+}

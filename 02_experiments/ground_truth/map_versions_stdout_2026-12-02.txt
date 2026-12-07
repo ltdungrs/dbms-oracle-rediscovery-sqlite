@@ -1,0 +1,15 @@
+rows 113 (all verified=False until replay)
+  DuckDB  NO_BUGGY_JAR_ON_CENTRAL (first jar released after the report date)     29
+  SQLite  CANDIDATE_PAIR_UNVERIFIED                                              73
+  SQLite  FIX_DATE_BEFORE_REPORT (check reference)                               4
+  SQLite  NO_FIX_DATE                                                            7
+candidate pairs (buggy -> fixed jar):
+  SQLite 3.28.0 -> 3.30.1: 45
+  SQLite 3.30.1 -> 3.30.1: 1
+  SQLite 3.30.1 -> 3.31.1: 23
+  SQLite 3.31.1 -> 3.32.3: 3
+  SQLite 3.32.3.3 -> 3.34.0: 1
+pairs with both jars downloaded: 69
+non-PQS pairs with both jars downloaded: 36
+fixed on trunk before the next release (bug must pre-date the buggy release to be replayable): 72 of 73
+DuckDB: earliest duckdb_jdbc on Central ('2020-05-29', '0.1.8'); latest DuckDB report 2020-05-01; latest known fix 2020-04-26; fix dates missing 2

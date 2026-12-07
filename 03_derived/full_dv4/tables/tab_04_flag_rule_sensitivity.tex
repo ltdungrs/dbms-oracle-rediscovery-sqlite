@@ -1,0 +1,15 @@
+\begin{table*}[t]
+\centering\small
+\caption{Sensitivity of the outcomes to the throughput-flag re-run rule.}
+\label{tab:flagsens}
+\begin{tabular}{lrrcrrrcrrcrr}
+\toprule
+Dataset & Events & Re-runs & Eval. & M5 & $P_{\mathrm{dis}}(1)$ & ties & $k^{*}_{0.9}$ & $P_{\mathrm{dis}}(1)$ all & $P_{\mathrm{dis}}(1)$ filt. & $k^{*}$ filt. & M6 & M6 all \\
+\midrule
+Primary (re-run replaces flagged original) & 31 & 196 & 0/3 & not testable & 0.064 & 0.514 & 1 & 0.064 & 0.1279 & 7 & 0.1108 & 0.0452 \\
+Sensitivity (flagged originals) & 30 & 0 & 0/3 & not testable & 0.067 & 0.5258 & 1 & 0.067 & 0.1341 & 8 & 0.1108 & 0.0452 \\
+EXPLORATORY (re-run only for non-hang flags) & 31 & 158 & 0/3 & not testable & 0.064 & 0.514 & 1 & 0.064 & 0.1279 & 7 & 0.1108 & 0.0452 \\
+\bottomrule
+\end{tabular}
+\par\smallskip\footnotesize Events: bug-level events over 540 runs. Eval.: evaluable oracle pairs. $P_{\mathrm{dis}}(1)$, ties, $k^{*}_{0.9}$: registered primary scope (frozen text, DV5 item 2); all: locked all-cells sensitivity; filt.: sensitivity with the pre-data script filter ($\geq$ 1 event each). M6: secondary, post-data implementation (DV5 item 1). The EXPLORATORY row is not pre-registered.
+\end{table*}

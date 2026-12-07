@@ -1,0 +1,7 @@
+confirmed non-PQS SQLite pairs: 20; distinct bug-versions kept: 19; collapsed: [('sqlb-0156-730fa09a91', 'sqlb-0155-ba0c5943ee')]
+kept by reporting oracle: {'NoREC': 16, 'TLP (aggregate)': 2, 'TLP (DISTINCT)': 1}
+cells in universe: 57; drawn indices: [36, 53, 47]
+   {"bug_id": "sqlb-0198-457edffc5a", "reporting_oracle": "NoREC", "buggy_jar": "3.30.1", "fixed_jar": "3.31.1", "oracle": "NoREC", "cell_index": 36}
+   {"bug_id": "sqlb-0309-0963392c57", "reporting_oracle": "TLP (aggregate)", "buggy_jar": "3.31.1", "fixed_jar": "3.32.3.2", "oracle": "TLP-WHERE", "cell_index": 53}
+   {"bug_id": "sqlb-0257-3fad4d5efb", "reporting_oracle": "NoREC", "buggy_jar": "3.30.1", "fixed_jar": "3.31.1", "oracle": "TLP-WHERE", "cell_index": 47}
+seeds: [1426227163, 2049023890, 1779849301, 1649121606, 1520472979, 270520119, 545861647, 1775943390, 717035210, 1823368392]

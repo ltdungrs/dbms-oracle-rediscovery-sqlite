@@ -1,0 +1,4 @@
+dataset,label,total_events,cells_with_events,reruns_used,hr1_evaluable_pairs,hr1_M5,hr1_decision,hr2_P1_primary_text,hr2_decision_primary_text,hr2_P1_ties_primary_text,kstar_primary_text,hr2_P1_all_text,kstar_all_text,hr2_P1_script_filter,hr2_decision_script_filter,hr2_P1_ties_script_filter,kstar_script_filter,hr2_P1_all_script_filter,m6_applicable_postdata,m6_all_postdata
+primary,"CONFIRMATORY (frozen primary, DV4 item 3)",31,6,196,0,not testable,H-R1 NOT TESTABLE,0.064,H-R2 NOT SUPPORTED,0.514,1,0.064,1,0.1279,H-R2 NOT SUPPORTED,0.629,7,0.1279,0.1108,0.0452
+sens_orig,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals)",30,6,0,0,not testable,H-R1 NOT TESTABLE,0.067,H-R2 NOT SUPPORTED,0.5258,1,0.067,1,0.1341,H-R2 NOT SUPPORTED,0.6525,8,0.1341,0.1108,0.0452
+expl_nohang,EXPLORATORY (not pre-registered),31,6,158,0,not testable,H-R1 NOT TESTABLE,0.064,H-R2 NOT SUPPORTED,0.514,1,0.064,1,0.1279,H-R2 NOT SUPPORTED,0.629,7,0.1279,0.1108,0.0452

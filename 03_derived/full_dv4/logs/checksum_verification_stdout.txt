@@ -1,0 +1,30 @@
+FULL_DV4_sqlb-0127_TLP-AGGREGATE: listed 2102 ok 2102 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0137_NoREC: listed 6242 ok 6242 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0135_NoREC: listed 6627 ok 6627 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0308_TLP-AGGREGATE: listed 431 ok 431 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0135_TLP-AGGREGATE: listed 2074 ok 2074 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0309_NoREC: listed 459 ok 459 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0158_TLP-WHERE: listed 4867 ok 4867 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0308_TLP-WHERE: listed 398 ok 398 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0309_TLP-WHERE: listed 376 ok 376 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0170_TLP-WHERE: listed 5138 ok 5138 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0127_TLP-WHERE: listed 6393 ok 6393 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0201_NoREC: listed 486 ok 486 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0201_TLP-AGGREGATE: listed 522 ok 522 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0170_TLP-AGGREGATE: listed 2011 ok 2011 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0451_TLP-AGGREGATE: listed 428 ok 428 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0451_NoREC: listed 465 ok 465 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0127_NoREC: listed 5976 ok 5976 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0309_TLP-AGGREGATE: listed 341 ok 341 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0137_TLP-WHERE: listed 6578 ok 6578 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0201_TLP-WHERE: listed 404 ok 404 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0158_NoREC: listed 6263 ok 6263 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0308_NoREC: listed 498 ok 498 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0451_TLP-WHERE: listed 410 ok 410 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0135_TLP-WHERE: listed 6435 ok 6435 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0137_TLP-AGGREGATE: listed 2321 ok 2321 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0158_TLP-AGGREGATE: listed 2006 ok 2006 mismatch 0 missing 0 CELL_DONE True -> PASS
+FULL_DV4_sqlb-0170_NoREC: listed 5863 ok 5863 mismatch 0 missing 0 CELL_DONE True -> PASS
+SUMMARY cells PASS 27/27 files listed 76114 ok 76114 mismatch 0 missing 0 bytes 1453108211
+EXCLUDED (not data) folders 12: {'_aborted_20261202': 0, '_aborted_20261202b': 0, '_quarantine_20261202T135759Z': 4, '_quarantine_20261202T155923Z': 4, '_quarantine_20261203T133951Z': 4, '_quarantine_20261203T195304Z': 4, '_quarantine_20261203T222303Z': 4, '_quarantine_20261203T233304Z': 4, '_quarantine_20261204T101816Z': 4, '_quarantine_20261205T065324Z': 4, '_quarantine_20261205T104809Z': 3, '_quarantine_20261206T043731Z': 4}; quarantine log lines 39
+wall_s 2287.6 cpu_s 84.8

@@ -1,0 +1,3 @@
+M6 formula scan (git ls-files, *.py, pattern Madadi|split.half|split_half|M6) at 536051a0:
+06_reviews/r5/prob_r5.py
+exit 0

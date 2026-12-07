@@ -1,0 +1,401 @@
+{
+ "source_id_check": {
+  "f898d04cf272ef01_3.30.1": true,
+  "7f5168a76a400fc2_3.28.0": true,
+  "069c2f4c61f06211_3.28.0": true,
+  "0658c16e311393c8_3.28.0": true,
+  "f6d8956cf8b5993a_3.28.0": true,
+  "5351e920f489562f_3.28.0": true,
+  "6e7b4527d32cc1be_3.28.0": true,
+  "3fb40f518086c1e8_3.28.0": true,
+  "ee83d8e30d6f9ca8_3.28.0": true,
+  "3cde82c86b963fa7_3.28.0": true,
+  "0b73a09270dfafb2_3.28.0": true,
+  "90f7c477354d67d2_3.30.1": true,
+  "cd2317d04c1c4bcf_3.30.1": true,
+  "c7da1c01f1f239e6_3.30.1": true,
+  "9ff80a9bf8fee776_3.30.1": true,
+  "978b2d20cf95d0b7_3.30.1": true,
+  "5c118617cf08e17a_3.30.1": true,
+  "17e9f65814264de9_3.30.1": true,
+  "28b8f1036d569bcc_3.30.1": true,
+  "3be19e1151af1850_3.30.1": true,
+  "9c795c4d2b042d29_3.30.1": true,
+  "ea20068e6d97c934_3.30.1": true,
+  "b59f94e4da9b1653_3.30.1": true,
+  "34f64f11ca481996_3.30.1": true,
+  "4066a34da7bcdcec_3.30.1": true,
+  "2c4f714892327a1a_3.30.1": true,
+  "35f0b5a8c7921f74_3.30.1": true,
+  "d43e0efb9642037d_3.30.1": true,
+  "b7810062ec2489e1_3.30.1": true,
+  "7d3e3f6e7e55da41_3.30.1": true,
+  "6db1c3498f6bfa01_3.30.1": true,
+  "ee0bc7ede0fbf3e5_3.30.1": true,
+  "101f7dea75a203f1_3.31.1": true,
+  "a2d6f108c5d07559_3.31.1": true,
+  "4a5851893c3d71cc_3.31.1": true,
+  "eb5c1b77d1c55fc2_3.31.1": true,
+  "ac31edd3eeafcef4_3.31.1": true,
+  "b4987a5ced0c0f2c_3.31.1": true,
+  "884b4b7e502b4e99_3.28.0": true,
+  "18db032d058f1436_3.30.1": true,
+  "3bfa9cc97da10598_3.31.1": true
+ },
+ "V0": {
+  "3.28.0": {
+   "checkin": "884b4b7e502b4e991677b53971277adfaf0a04a284f8e483e2553d0f83156b50",
+   "tests": 19,
+   "mismatched": []
+  },
+  "3.30.1": {
+   "checkin": "18db032d058f1436ce3dea84081f4ee5a0f2259ad97301d43c426bc7f3df1b0b",
+   "tests": 19,
+   "mismatched": []
+  },
+  "3.31.1": {
+   "checkin": "3bfa9cc97da10598521b342961df8f5f68c7388fa117345eeb516eaa837bb4d6",
+   "tests": 19,
+   "mismatched": []
+  },
+  "pass": true
+ },
+ "V1": {
+  "per_pair": {
+   "sqlb-0121-7b4df1360d": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3* [rows:1 | rows:] ann='unexpected: fetches row' Pb=nonempty Pc=None confirm=True reverse=False"
+   },
+   "sqlb-0127-7bdbdf0834": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [ok | ok] || s4* [rows:1 | rows:0] ann='expected: 0, actual: 1' Pb=value='1' Pc=value='0' confirm=True reverse=False"
+   },
+   "sqlb-0130-4e406cc64f": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [ok | ok] || s4* [rows: | rows:a|B] ann='unexpected: row is not fetched' Pb=empty Pc=None confirm=True reverse=False"
+   },
+   "sqlb-0135-e98ffcc629": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [rows:1 | rows:1] ann='1' Pb=value='1' Pc=None || s4* [rows: | rows:\ufffd|null] ann='no row is fetched' Pb=empty Pc=None confirm=True reverse=False"
+   },
+   "sqlb-0137-ffd1c34207": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [ok | ok] || s4* [rows:0 | rows:1] ann='expected: 1, actual: 0' Pb=value='0' Pc=value='1' confirm=True reverse=False"
+   },
+   "sqlb-0155-ba0c5943ee": {
+    "verdict": "UNDETERMINED",
+    "reason": "no checkable result annotation on any differing statement",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [rows:a|A | rows:a|A] ann='expected: row is not fetched, actual: row is fetched' Pb=nonempty Pc=empty"
+   },
+   "sqlb-0156-730fa09a91": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3* [rows:a|A | rows:] ann='expected: row is not fetched, actual: row is fetched' Pb=nonempty Pc=empty confirm=True reverse=False"
+   },
+   "sqlb-0158-96d889e356": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3* [rows: | rows:a] ann='unexpected: row is not fetched' Pb=empty Pc=None confirm=True reverse=False"
+   },
+   "sqlb-0170-711e95e19a": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [7]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [ok | ok] || s4 [ok | ok] || s5 [ok | ok] || s6 [ok | ok] || s7* [rows:2 | rows:1] ann='expected: 1, actual: 2' Pb=value='2' Pc=value='1' confirm=True reverse=False"
+   },
+   "sqlb-0171-40d756c75c": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [6]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [ok | ok] || s4 [ok | ok] || s5 [ok | ok] || s6* [rows:1 | rows:0] ann='expected: 0, actual: 1' Pb=value='1' Pc=value='0' confirm=True reverse=False"
+   },
+   "sqlb-0173-ad31a2970d": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [5]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [ok | ok] || s4 [ok | ok] || s5* [rows: | rows:null] ann='unexpected: row is not fetched' Pb=empty Pc=None confirm=True reverse=False"
+   },
+   "sqlb-0180-eed2390e52": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [6]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [ok | ok] || s4 [ok | ok] || s5 [ok | ok] || s6* [rows:1/0/1/0 | rows:1/0] ann='unexpected: 4 rows are fetched' Pb=count=4 Pc=None confirm=True reverse=False"
+   },
+   "sqlb-0196-2a1cc18ea5": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [6]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [ok | ok] || s4 [ok | ok] || s5 [ok | ok] || s6* [rows:1|null | rows:] ann='unexpected: row is fetched' Pb=nonempty Pc=None confirm=True reverse=False"
+   },
+   "sqlb-0198-457edffc5a": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3* [rows:1|0.0|0.0 | rows:] ann='unexpected: fetches row' Pb=nonempty Pc=None confirm=True reverse=False"
+   },
+   "sqlb-0199-561d007d13": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3* [rows:0|0.0|0.0 | rows:] ann='unexpected: row is fetched' Pb=nonempty Pc=None confirm=True reverse=False"
+   },
+   "sqlb-0201-7431c82230": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [5]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [ok | ok] || s4 [ok | ok] || s5* [rows:1|0.0|0.0|0 | rows:] ann='unexpected: row is fetched' Pb=nonempty Pc=None confirm=True reverse=False"
+   },
+   "sqlb-0257-3fad4d5efb": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [ok | ok] || s4* [rows:0|0 | rows:] ann='unexpected: fetches row' Pb=nonempty Pc=None confirm=True reverse=False"
+   },
+   "sqlb-0308-9a57403507": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3* [rows:1.0|1 | rows:1.0|1.0] ann='expected: 1.0|1.0, actual: 1.0|1' Pb=value='1.0|1' Pc=value='1.0|1.0' confirm=True reverse=False || s4 [rows:1.0|1.0 | rows:1.0|1.0] ann='1.0|1.0' Pb=value='1.0|1.0' Pc=None"
+   },
+   "sqlb-0309-0963392c57": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [ok | ok] || s4* [rows:\uc706 | rows:1] ann='\uc706' Pb=value='\uc706' Pc=None confirm=True reverse=False || s5 [rows:1 | rows:1] ann='1' Pb=value='1' Pc=None"
+   },
+   "sqlb-0451-2885acec01": {
+    "verdict": "CONFIRMED",
+    "reason": "buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]",
+    "evidence": "s1 [ok | ok] || s2 [ok | ok] || s3 [ok | ok] || s4* [rows:0|null | rows:0|0] ann='expected: {0|0}, actual:{0|NULL}' Pb=value='0|NULL' Pc=value='0|0' confirm=True reverse=False"
+   }
+  },
+  "admitted": [
+   {
+    "unit": "sqlb-0121-7b4df1360d",
+    "pair": "sqlb-0121-7b4df1360d"
+   },
+   {
+    "unit": "sqlb-0127-7bdbdf0834",
+    "pair": "sqlb-0127-7bdbdf0834"
+   },
+   {
+    "unit": "sqlb-0130-4e406cc64f",
+    "pair": "sqlb-0130-4e406cc64f"
+   },
+   {
+    "unit": "sqlb-0135-e98ffcc629",
+    "pair": "sqlb-0135-e98ffcc629"
+   },
+   {
+    "unit": "sqlb-0137-ffd1c34207",
+    "pair": "sqlb-0137-ffd1c34207"
+   },
+   {
+    "unit": "sqlb-0155-ba0c5943ee",
+    "pair": "sqlb-0156-730fa09a91"
+   },
+   {
+    "unit": "sqlb-0158-96d889e356",
+    "pair": "sqlb-0158-96d889e356"
+   },
+   {
+    "unit": "sqlb-0170-711e95e19a",
+    "pair": "sqlb-0170-711e95e19a"
+   },
+   {
+    "unit": "sqlb-0171-40d756c75c",
+    "pair": "sqlb-0171-40d756c75c"
+   },
+   {
+    "unit": "sqlb-0173-ad31a2970d",
+    "pair": "sqlb-0173-ad31a2970d"
+   },
+   {
+    "unit": "sqlb-0180-eed2390e52",
+    "pair": "sqlb-0180-eed2390e52"
+   },
+   {
+    "unit": "sqlb-0196-2a1cc18ea5",
+    "pair": "sqlb-0196-2a1cc18ea5"
+   },
+   {
+    "unit": "sqlb-0198-457edffc5a",
+    "pair": "sqlb-0198-457edffc5a"
+   },
+   {
+    "unit": "sqlb-0199-561d007d13",
+    "pair": "sqlb-0199-561d007d13"
+   },
+   {
+    "unit": "sqlb-0201-7431c82230",
+    "pair": "sqlb-0201-7431c82230"
+   },
+   {
+    "unit": "sqlb-0257-3fad4d5efb",
+    "pair": "sqlb-0257-3fad4d5efb"
+   },
+   {
+    "unit": "sqlb-0308-9a57403507",
+    "pair": "sqlb-0308-9a57403507"
+   },
+   {
+    "unit": "sqlb-0309-0963392c57",
+    "pair": "sqlb-0309-0963392c57"
+   },
+   {
+    "unit": "sqlb-0451-2885acec01",
+    "pair": "sqlb-0451-2885acec01"
+   }
+  ]
+ },
+ "V2": {
+  "n_admitted": 19,
+  "off_diagonal": 342,
+  "false_matches": 0,
+  "false_match_list": [],
+  "rate": 0.0,
+  "wilson95": [
+   0.0,
+   0.011107571757860812
+  ],
+  "threshold": 0.05,
+  "pass_": true,
+  "units_after_merge": [
+   "sqlb-0121-7b4df1360d",
+   "sqlb-0127-7bdbdf0834",
+   "sqlb-0130-4e406cc64f",
+   "sqlb-0135-e98ffcc629",
+   "sqlb-0137-ffd1c34207",
+   "sqlb-0155-ba0c5943ee",
+   "sqlb-0158-96d889e356",
+   "sqlb-0170-711e95e19a",
+   "sqlb-0171-40d756c75c",
+   "sqlb-0173-ad31a2970d",
+   "sqlb-0180-eed2390e52",
+   "sqlb-0196-2a1cc18ea5",
+   "sqlb-0198-457edffc5a",
+   "sqlb-0199-561d007d13",
+   "sqlb-0201-7431c82230",
+   "sqlb-0257-3fad4d5efb",
+   "sqlb-0308-9a57403507",
+   "sqlb-0309-0963392c57",
+   "sqlb-0451-2885acec01"
+  ],
+  "verdict_counts": {
+   "UNDETERMINED": 341,
+   "REVERSED": 1
+  }
+ },
+ "admitted_after_merge": [
+  "sqlb-0121-7b4df1360d",
+  "sqlb-0127-7bdbdf0834",
+  "sqlb-0130-4e406cc64f",
+  "sqlb-0135-e98ffcc629",
+  "sqlb-0137-ffd1c34207",
+  "sqlb-0155-ba0c5943ee",
+  "sqlb-0158-96d889e356",
+  "sqlb-0170-711e95e19a",
+  "sqlb-0171-40d756c75c",
+  "sqlb-0173-ad31a2970d",
+  "sqlb-0180-eed2390e52",
+  "sqlb-0196-2a1cc18ea5",
+  "sqlb-0198-457edffc5a",
+  "sqlb-0199-561d007d13",
+  "sqlb-0201-7431c82230",
+  "sqlb-0257-3fad4d5efb",
+  "sqlb-0308-9a57403507",
+  "sqlb-0309-0963392c57",
+  "sqlb-0451-2885acec01"
+ ],
+ "pairs": {
+  "sqlb-0121-7b4df1360d": {
+   "pair": "sqlb-0121-7b4df1360d",
+   "parent_build": "B:069c2f4c61f06211_3.28.0",
+   "fix_build": "B:7f5168a76a400fc2_3.28.0"
+  },
+  "sqlb-0127-7bdbdf0834": {
+   "pair": "sqlb-0127-7bdbdf0834",
+   "parent_build": "B:f6d8956cf8b5993a_3.28.0",
+   "fix_build": "B:0658c16e311393c8_3.28.0"
+  },
+  "sqlb-0130-4e406cc64f": {
+   "pair": "sqlb-0130-4e406cc64f",
+   "parent_build": "B:6e7b4527d32cc1be_3.28.0",
+   "fix_build": "B:5351e920f489562f_3.28.0"
+  },
+  "sqlb-0135-e98ffcc629": {
+   "pair": "sqlb-0135-e98ffcc629",
+   "parent_build": "B:ee83d8e30d6f9ca8_3.28.0",
+   "fix_build": "B:3fb40f518086c1e8_3.28.0"
+  },
+  "sqlb-0137-ffd1c34207": {
+   "pair": "sqlb-0137-ffd1c34207",
+   "parent_build": "B:0b73a09270dfafb2_3.28.0",
+   "fix_build": "B:3cde82c86b963fa7_3.28.0"
+  },
+  "sqlb-0155-ba0c5943ee": {
+   "pair": "sqlb-0156-730fa09a91",
+   "parent_build": "B:9ff80a9bf8fee776_3.30.1",
+   "fix_build": "B:c7da1c01f1f239e6_3.30.1"
+  },
+  "sqlb-0158-96d889e356": {
+   "pair": "sqlb-0158-96d889e356",
+   "parent_build": "B:5c118617cf08e17a_3.30.1",
+   "fix_build": "B:978b2d20cf95d0b7_3.30.1"
+  },
+  "sqlb-0170-711e95e19a": {
+   "pair": "sqlb-0170-711e95e19a",
+   "parent_build": "B:28b8f1036d569bcc_3.30.1",
+   "fix_build": "B:17e9f65814264de9_3.30.1"
+  },
+  "sqlb-0171-40d756c75c": {
+   "pair": "sqlb-0171-40d756c75c",
+   "parent_build": "B:9c795c4d2b042d29_3.30.1",
+   "fix_build": "B:3be19e1151af1850_3.30.1"
+  },
+  "sqlb-0173-ad31a2970d": {
+   "pair": "sqlb-0173-ad31a2970d",
+   "parent_build": "B:3be19e1151af1850_3.30.1",
+   "fix_build": "B:ea20068e6d97c934_3.30.1"
+  },
+  "sqlb-0180-eed2390e52": {
+   "pair": "sqlb-0180-eed2390e52",
+   "parent_build": "B:34f64f11ca481996_3.30.1",
+   "fix_build": "B:b59f94e4da9b1653_3.30.1"
+  },
+  "sqlb-0196-2a1cc18ea5": {
+   "pair": "sqlb-0196-2a1cc18ea5",
+   "parent_build": "B:2c4f714892327a1a_3.30.1",
+   "fix_build": "B:4066a34da7bcdcec_3.30.1"
+  },
+  "sqlb-0198-457edffc5a": {
+   "pair": "sqlb-0198-457edffc5a",
+   "parent_build": "B:35f0b5a8c7921f74_3.30.1",
+   "fix_build": "B:f898d04cf272ef01_3.30.1"
+  },
+  "sqlb-0199-561d007d13": {
+   "pair": "sqlb-0199-561d007d13",
+   "parent_build": "B:f898d04cf272ef01_3.30.1",
+   "fix_build": "B:d43e0efb9642037d_3.30.1"
+  },
+  "sqlb-0201-7431c82230": {
+   "pair": "sqlb-0201-7431c82230",
+   "parent_build": "B:7d3e3f6e7e55da41_3.30.1",
+   "fix_build": "B:b7810062ec2489e1_3.30.1"
+  },
+  "sqlb-0257-3fad4d5efb": {
+   "pair": "sqlb-0257-3fad4d5efb",
+   "parent_build": "B:ee0bc7ede0fbf3e5_3.30.1",
+   "fix_build": "B:6db1c3498f6bfa01_3.30.1"
+  },
+  "sqlb-0308-9a57403507": {
+   "pair": "sqlb-0308-9a57403507",
+   "parent_build": "B:a2d6f108c5d07559_3.31.1",
+   "fix_build": "B:101f7dea75a203f1_3.31.1"
+  },
+  "sqlb-0309-0963392c57": {
+   "pair": "sqlb-0309-0963392c57",
+   "parent_build": "B:eb5c1b77d1c55fc2_3.31.1",
+   "fix_build": "B:4a5851893c3d71cc_3.31.1"
+  },
+  "sqlb-0451-2885acec01": {
+   "pair": "sqlb-0451-2885acec01",
+   "parent_build": "B:b4987a5ced0c0f2c_3.31.1",
+   "fix_build": "B:ac31edd3eeafcef4_3.31.1"
+  }
+ }
+}

@@ -1,0 +1,287 @@
+{
+ "derived.primary.events_total": {
+  "value": 31,
+  "formula": "sum of primary.cell.*.events",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.cells_with_events": {
+  "value": 6,
+  "formula": "count of primary.cell.*.events > 0",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.cells_without_events": {
+  "value": 21,
+  "formula": "count of primary.cell.*.events == 0",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.units": {
+  "value": 9,
+  "formula": "distinct units in primary.cell.*",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.units_with_events": {
+  "value": 4,
+  "formula": "units with >= 1 event in any oracle",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.units_without_events": {
+  "value": 5,
+  "formula": "units with 0 events in every oracle",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.applicable_cells": {
+  "value": 24,
+  "formula": "cells with applicability APPLICABLE",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.not_applicable_cells": {
+  "value": 3,
+  "formula": "cells with applicability NOT-APPLICABLE",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.applicable_cells_without_events": {
+  "value": 18,
+  "formula": "APPLICABLE cells with 0 events",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.not_applicable_cells_with_events": {
+  "value": 0,
+  "formula": "NOT-APPLICABLE cells with >= 1 event",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.events_in_two_top_units": {
+  "value": 29,
+  "formula": "events in the two units with the most events",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.max_events_in_a_cell": {
+  "value": 12,
+  "formula": "max of primary.cell.*.events",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.cells_with_one_event": {
+  "value": 3,
+  "formula": "count of primary.cell.*.events == 1",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.pair_units_applicable": {
+  "value": 21,
+  "formula": "pair-units with both cells APPLICABLE",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.pair_units_comparable": {
+  "value": 3,
+  "formula": "pair-units comparable (both applicable, >= 1 event each)",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.pair_units_significant_applicable": {
+  "value": 3,
+  "formula": "applicable pair-units whose 95% bootstrap CI of the RMST difference excludes 0",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.pair_units_significant_comparable": {
+  "value": 2,
+  "formula": "comparable pair-units with a significant order",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.logrank_units_computable": {
+  "value": 4,
+  "formula": "units with a computable log-rank test (applicable cells)",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.logrank_units_holm_below_005": {
+  "value": 1,
+  "formula": "units with Holm-adjusted log-rank p < 0.05 (applicable cells)",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.max_comparable_units_per_pair": {
+  "value": 1,
+  "formula": "max over the three oracle pairs of comparable_units",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.sens_orig.events_total": {
+  "value": 30,
+  "formula": "sum of sens_orig.cell.*.events",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.design.runs_total": {
+  "value": 736,
+  "formula": "design.runs_original + design.runs_rerun1",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.design.runs_per_cell": {
+  "value": 20,
+  "formula": "design.runs_original / design.cells",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.flags.rerun_not_flagged_again": {
+  "value": 8,
+  "formula": "design.runs_rerun1 - flags.rerun_flagged_again",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.flags.reruns_changing_event_status": {
+  "value": 1,
+  "formula": "flagged originals whose re-run has a different event status",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.matcher.verdicts_total": {
+  "value": 35413,
+  "formula": "sum of matcher.buglog_verdicts_all_runs",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.matcher.matched_share": {
+  "value": 0.0009318611809222602,
+  "formula": "MATCHED / all judged bug logs",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.matcher.not_fixed_share": {
+  "value": 0.7921949566543359,
+  "formula": "NOT_FIXED / all judged bug logs",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.matcher.non_matched": {
+  "value": 35380,
+  "formula": "judged bug logs that are not MATCHED",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.expl.runs_admitted_below_three_inflight": {
+  "value": 66,
+  "formula": "runs (originals and repeats) admitted with fewer than 3 other runs in flight",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.expl.runs_with_inflight_record": {
+  "value": 509,
+  "formula": "runs (originals and repeats) whose DONE record holds inflight_at_admission (driver after DV4-OPS-1)",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.gt.builds_loaded": {
+  "value": 41,
+  "formula": "check-in builds whose source id was read back from the loaded library",
+  "source_file": "02_experiments/builds/validation_gates.json"
+ },
+ "derived.gt.v0_releases": {
+  "value": 3,
+  "formula": "release check-ins rebuilt for the toolchain-fidelity gate",
+  "source_file": "02_experiments/builds/validation_gates.json"
+ },
+ "derived.gt.v0_tests": {
+  "value": 19,
+  "formula": "distinct known tests of the release-confirmed SQLite entries, replayed per release build",
+  "source_file": "02_experiments/builds/validation_gates.json"
+ },
+ "derived.gt.v0_mismatches": {
+  "value": 0,
+  "formula": "tests whose outcome differs from the release jar",
+  "source_file": "02_experiments/builds/validation_gates.json"
+ },
+ "derived.gt.v1_pairs_checked": {
+  "value": 20,
+  "formula": "parent/fix check-in pairs replayed",
+  "source_file": "02_experiments/builds/validation_gates.json"
+ },
+ "derived.gt.v1_units_admitted": {
+  "value": 19,
+  "formula": "identity units admitted (test CONFIRMED on its parent/fix pair)",
+  "source_file": "02_experiments/builds/validation_gates.json"
+ },
+ "derived.gt.v2_checks": {
+  "value": 342,
+  "formula": "off-diagonal test x pair checks",
+  "source_file": "02_experiments/builds/validation_gates.json"
+ },
+ "derived.gt.v2_false_matches": {
+  "value": 0,
+  "formula": "off-diagonal CONFIRMED verdicts",
+  "source_file": "02_experiments/builds/validation_gates.json"
+ },
+ "derived.gt.v2_wilson_upper": {
+  "value": 0.011107571757860812,
+  "formula": "upper bound of the Wilson 95% interval of the false-match rate",
+  "source_file": "02_experiments/builds/validation_gates.json"
+ },
+ "derived.gt.units_after_merge": {
+  "value": 19,
+  "formula": "identity units after the V2 merges",
+  "source_file": "02_experiments/builds/validation_gates.json"
+ },
+ "derived.gt.candidates_total": {
+  "value": 113,
+  "formula": "rows of candidates.csv (fixed logic-oracle bugs, SQLite and DuckDB)",
+  "source_file": "02_experiments/ground_truth/candidates.csv"
+ },
+ "derived.gt.candidates_sqlite": {
+  "value": 84,
+  "formula": "rows of candidates.csv with dbms == SQLite",
+  "source_file": "02_experiments/ground_truth/candidates.csv"
+ },
+ "derived.gt.candidates_duckdb": {
+  "value": 29,
+  "formula": "rows of candidates.csv with dbms == DuckDB",
+  "source_file": "02_experiments/ground_truth/candidates.csv"
+ },
+ "derived.gt.duckdb_replay_confirmed": {
+  "value": 0,
+  "formula": "DuckDB replay verdicts CONFIRMED",
+  "source_file": "02_experiments/ground_truth/replay/direction_check.csv"
+ },
+ "derived.gt.duckdb_replay_rows": {
+  "value": 7,
+  "formula": "DuckDB tests whose outcome differs between the two jars",
+  "source_file": "02_experiments/ground_truth/replay/direction_check.csv"
+ },
+ "derived.gt.sqlite_release_confirmed_non_pqs": {
+  "value": 20,
+  "formula": "SQLite non-PQS replay verdicts CONFIRMED on release jars",
+  "source_file": "02_experiments/ground_truth/replay/direction_check.csv"
+ },
+ "derived.gt.sqlite_release_confirmed_norec": {
+  "value": 17,
+  "formula": "of which reported by NoREC",
+  "source_file": "02_experiments/ground_truth/replay/direction_check.csv"
+ },
+ "derived.gt.sqlite_release_confirmed_tlp": {
+  "value": 3,
+  "formula": "of which reported by a TLP oracle",
+  "source_file": "02_experiments/ground_truth/replay/direction_check.csv"
+ },
+ "derived.primary.hr2.applicable_text.units_n": {
+  "value": 2,
+  "formula": "number of units behind primary.hr2.applicable_text.P_disagree_1",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.hr2.all_text.units_n": {
+  "value": 2,
+  "formula": "number of units behind primary.hr2.all_text.P_disagree_1",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.hr2.applicable.units_n": {
+  "value": 1,
+  "formula": "number of units behind primary.hr2.applicable.P_disagree_1",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.primary.hr2.all.units_n": {
+  "value": 1,
+  "formula": "number of units behind primary.hr2.all.P_disagree_1",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.sens_orig.hr2.applicable_text.units_n": {
+  "value": 2,
+  "formula": "number of units behind sens_orig.hr2.applicable_text.P_disagree_1",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.sens_orig.hr2.all_text.units_n": {
+  "value": 2,
+  "formula": "number of units behind sens_orig.hr2.all_text.P_disagree_1",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.sens_orig.hr2.applicable.units_n": {
+  "value": 1,
+  "formula": "number of units behind sens_orig.hr2.applicable.P_disagree_1",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ },
+ "derived.sens_orig.hr2.all.units_n": {
+  "value": 1,
+  "formula": "number of units behind sens_orig.hr2.all.P_disagree_1",
+  "source_file": "03_derived/full_dv4/metrics.json"
+ }
+}

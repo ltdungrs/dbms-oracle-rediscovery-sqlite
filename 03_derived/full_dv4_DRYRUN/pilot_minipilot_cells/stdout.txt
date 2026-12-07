@@ -1,0 +1,9 @@
+label DRY-RUN (mini-pilot data, not citable) cells 3
+H-R1 {'pair': 'NoREC-TLP-WHERE', 'comparable_units': 0, 'evaluable': False, 'both_directions': False}
+H-R1 {'pair': 'NoREC-TLP-AGGREGATE', 'comparable_units': 0, 'evaluable': False, 'both_directions': False}
+H-R1 {'pair': 'TLP-WHERE-TLP-AGGREGATE', 'comparable_units': 0, 'evaluable': False, 'both_directions': False}
+hr1_evaluable_pairs 0
+hr1_M5 not testable
+hr2_applicable not computable
+hr2_all not computable
+m6 NOT IMPLEMENTED

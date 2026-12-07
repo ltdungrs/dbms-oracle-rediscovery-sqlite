@@ -1,0 +1,272 @@
+{
+ "cells": {
+  "FULL_DV4_sqlb-0127_TLP-AGGREGATE": {
+   "listed": 2102,
+   "ok": 2102,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "fa3960a5857463f190f6516b8406a1b45f8764a4d63db190176932c967ceb72c",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0137_NoREC": {
+   "listed": 6242,
+   "ok": 6242,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "01d30bde1d0a9b75f08e268435e14f76f137bf13abf700fcdafecb687f16dcb4",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0135_NoREC": {
+   "listed": 6627,
+   "ok": 6627,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "e89be89ab2b12c3fd3b6b2ebf4833333d9ca44c63a29df4a9fb5b32a80b84712",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0308_TLP-AGGREGATE": {
+   "listed": 431,
+   "ok": 431,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "adb54c12979f9099f08932b51296728e6e9e57bb784b2d1afe15808e7e3b07ab",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0135_TLP-AGGREGATE": {
+   "listed": 2074,
+   "ok": 2074,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "cfe4d51f5e8009d3b6524f4ef62a460626653ae259a6964c9d0a7624b1a185d7",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0309_NoREC": {
+   "listed": 459,
+   "ok": 459,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "6b2e4510d4ea6abe690845f53cd761d4b3bc0f608760cda0029f7357e4349191",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0158_TLP-WHERE": {
+   "listed": 4867,
+   "ok": 4867,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "a13ce4892a338cfb38ff69ba5a775e7a463d825c4f16574791483063d7cb9978",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0308_TLP-WHERE": {
+   "listed": 398,
+   "ok": 398,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "77e146383d65f7dc75750446daa0720ebe387323cfb2c6d1c123ee86db58d74d",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0309_TLP-WHERE": {
+   "listed": 376,
+   "ok": 376,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "4f12183d3f9dc1fba921fdb45feab2c85a0ee7d06ee6ba71ce3d011d3d5034ba",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0170_TLP-WHERE": {
+   "listed": 5138,
+   "ok": 5138,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "44aa91236aa95125a37b7ceb27bb3b6159a63785f55f47b937a2bbbdc7275a43",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0127_TLP-WHERE": {
+   "listed": 6393,
+   "ok": 6393,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "ac11ced2d5de10ed87b2752211af22b1d997f4172f3dfb1a18232a6804d9d500",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0201_NoREC": {
+   "listed": 486,
+   "ok": 486,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "8b200f89e0487c9e0021d1470d18682e742cada23dea39cecc22731895d801b6",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0201_TLP-AGGREGATE": {
+   "listed": 522,
+   "ok": 522,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "03c16231b649e8f2c55db35ce6733b4e97ce55bb9813b4dfe995f1fd8ef8cae9",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0170_TLP-AGGREGATE": {
+   "listed": 2011,
+   "ok": 2011,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "65ffd5669b15cc37f8a939328b8b76f699d06d595519426aa352ebfbdcb83b05",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0451_TLP-AGGREGATE": {
+   "listed": 428,
+   "ok": 428,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "a81e4176a5be60eed33655855e09bf4cd52cb3b8ee3b12e1cdbf3f9911b0222e",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0451_NoREC": {
+   "listed": 465,
+   "ok": 465,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "fe19e65aa8076006aebe2c4e125a882d12c82b495ece7b2c8b15566183217f16",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0127_NoREC": {
+   "listed": 5976,
+   "ok": 5976,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "6f9cdd6068ccab21f034f06dc17a4ded12e98733c306d62834203166064e8c18",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0309_TLP-AGGREGATE": {
+   "listed": 341,
+   "ok": 341,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "0c8c44388a2fe10372515965135f17ab46e2fec45bd7a04fad298fc9e6681926",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0137_TLP-WHERE": {
+   "listed": 6578,
+   "ok": 6578,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "629ab6fd1fd3cfd8938510b2ed1269339c08716a4cb04eb50737986d1315b826",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0201_TLP-WHERE": {
+   "listed": 404,
+   "ok": 404,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "f8ee85a40edd7e8cb33570cb596b238a760a89a9aedd1d5c3faa09b72a6890ce",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0158_NoREC": {
+   "listed": 6263,
+   "ok": 6263,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "fe2e44d4257d85a779fecb8b1e9084d2d5ee759ae0917b78026e3abdade5dcf0",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0308_NoREC": {
+   "listed": 498,
+   "ok": 498,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "86b1a2cee8d4b79f34d0891af64aeb12f4b188dcd33e89d545c63868aa0e7269",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0451_TLP-WHERE": {
+   "listed": 410,
+   "ok": 410,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "037effdbf6994a3d7e0e65cd5f0640dc8b4a0df03126ac3f77c26f6138e37009",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0135_TLP-WHERE": {
+   "listed": 6435,
+   "ok": 6435,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "9b49922749cbf6d5a759bdff89a53bc3f66532b02387958941ef9ff7e36adda1",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0137_TLP-AGGREGATE": {
+   "listed": 2321,
+   "ok": 2321,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "85a80c36b7b49dde5f410a3b25630b7684bf5a94b156241b16ce661b8b6fbbe1",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0158_TLP-AGGREGATE": {
+   "listed": 2006,
+   "ok": 2006,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "95ffd8da0d45d1bc160035218a48155b6d4e5953b9e4aff8d0ff2fbd626ceefd",
+   "verdict": "PASS"
+  },
+  "FULL_DV4_sqlb-0170_NoREC": {
+   "listed": 5863,
+   "ok": 5863,
+   "mismatch": [],
+   "missing": [],
+   "cell_done": true,
+   "sha256sums_sha256": "1214ec99a16cda102cdd21b92850a432972fc552dca1dfb420775e98555be66e",
+   "verdict": "PASS"
+  }
+ },
+ "cells_pass": 27,
+ "cells_total": 27,
+ "bytes_hashed": 1453108211,
+ "excluded_not_data": {
+  "folders": {
+   "_aborted_20261202": 0,
+   "_aborted_20261202b": 0,
+   "_quarantine_20261202T135759Z": 4,
+   "_quarantine_20261202T155923Z": 4,
+   "_quarantine_20261203T133951Z": 4,
+   "_quarantine_20261203T195304Z": 4,
+   "_quarantine_20261203T222303Z": 4,
+   "_quarantine_20261203T233304Z": 4,
+   "_quarantine_20261204T101816Z": 4,
+   "_quarantine_20261205T065324Z": 4,
+   "_quarantine_20261205T104809Z": 3,
+   "_quarantine_20261206T043731Z": 4
+  },
+  "n_folders": 12,
+  "seed_folders_direct": 39,
+  "quarantine_log_lines": 39,
+  "note": "_quarantine*/ and _aborted*/ are never read by the analysis; seed_folders_direct counts <folder>/<cell>/seed_* directories only"
+ },
+ "wall_s": 2287.6,
+ "cpu_s": 84.8
+}

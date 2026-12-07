@@ -1,0 +1,21 @@
+producer pair counter total = 122
+non-logic oracle entries inside the 122: {('SQLite', 'hang'): 2} -> 2
+logic-oracle (TLP*/NoREC/PQS) under producer's status filter = 120
+status split visible in the logged top-30 (dbms, oracle, status) triples:
+  DuckDB  TLP (WHERE)      fixed                        21
+  DuckDB  TLP (aggregate)  fixed                        4
+  SQLite  NoREC            closed (not a bug)           4
+  SQLite  NoREC            fixed                        38
+  SQLite  PQS              fixed                        43
+  SQLite  PQS              fixed (in documentation)     5
+  DuckDB TLP (DISTINCT): producer 1, exact 'fixed' count not in logged top-30 (UNKNOWN)
+  DuckDB TLP (GROUP BY): producer 1, exact 'fixed' count not in logged top-30 (UNKNOWN)
+  DuckDB TLP (HAVING): producer 2, exact 'fixed' count not in logged top-30 (UNKNOWN)
+  DuckDB TLP (WHERE): producer 21, exact 'fixed' 21, other fixed-like 0
+  DuckDB TLP (aggregate): producer 4, exact 'fixed' 4, other fixed-like 0
+  SQLite NoREC: producer 39, exact 'fixed' 38, other fixed-like 1
+  SQLite PQS: producer 48, exact 'fixed' 43, other fixed-like 5
+  SQLite TLP (DISTINCT): producer 1, exact 'fixed' count not in logged top-30 (UNKNOWN)
+  SQLite TLP (aggregate): producer 3, exact 'fixed' count not in logged top-30 (UNKNOWN)
+upper bound with status == 'fixed' exactly = 114 (exact value needs bugs.json)
+PQS entries in the producer's 122 = 48; prereg draft section 1 EXCLUDES PQS -> non-PQS logic-oracle count under producer filter = 72

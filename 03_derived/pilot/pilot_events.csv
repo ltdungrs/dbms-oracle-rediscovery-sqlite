@@ -1,0 +1,31 @@
+cell,seed,time_s,event,stop_reason,exit_code,run_wall_s,suspend_suspected,n_bug_logs,verdicts,source
+c1_sqlb-0198-457edffc5a_NoREC,1426227163,10.3,1,matched_rediscovery,1,22.5,False,4,"{""MATCHED"": 2, ""NOT_FIXED"": 1, ""OTHER_NONLOGIC"": 1}",raw/PILOT_20261202_c1_sqlb-0198_NoREC/sqlite3-3.30.1/NoREC/seed_1426227163
+c1_sqlb-0198-457edffc5a_NoREC,1520472979,64.5,1,matched_rediscovery,1,73.4,False,2,"{""MATCHED"": 1, ""NOT_FIXED"": 1}",raw/PILOT_20261202_c1_sqlb-0198_NoREC/sqlite3-3.30.1/NoREC/seed_1520472979
+c1_sqlb-0198-457edffc5a_NoREC,1649121606,62.5,1,matched_rediscovery,1,70.7,False,1,"{""MATCHED"": 1}",raw/PILOT_20261202_c1_sqlb-0198_NoREC/sqlite3-3.30.1/NoREC/seed_1649121606
+c1_sqlb-0198-457edffc5a_NoREC,1775943390,8.2,1,matched_rediscovery,1,13.9,False,2,"{""MATCHED"": 2}",raw/PILOT_20261202_c1_sqlb-0198_NoREC/sqlite3-3.30.1/NoREC/seed_1775943390
+c1_sqlb-0198-457edffc5a_NoREC,1779849301,5.3,1,matched_rediscovery,1,13.6,False,2,"{""MATCHED"": 1, ""NOT_FIXED"": 1}",raw/PILOT_20261202_c1_sqlb-0198_NoREC/sqlite3-3.30.1/NoREC/seed_1779849301
+c1_sqlb-0198-457edffc5a_NoREC,1823368392,5.3,1,matched_rediscovery,1,17.4,False,1,"{""MATCHED"": 1}",raw/PILOT_20261202_c1_sqlb-0198_NoREC/sqlite3-3.30.1/NoREC/seed_1823368392
+c1_sqlb-0198-457edffc5a_NoREC,2049023890,14.5,1,matched_rediscovery,1,24.0,False,4,"{""MATCHED"": 3, ""NOT_FIXED"": 1}",raw/PILOT_20261202_c1_sqlb-0198_NoREC/sqlite3-3.30.1/NoREC/seed_2049023890
+c1_sqlb-0198-457edffc5a_NoREC,270520119,84.3,1,matched_rediscovery,1,90.6,False,2,"{""MATCHED"": 1, ""NOT_FIXED"": 1}",raw/PILOT_20261202_c1_sqlb-0198_NoREC/sqlite3-3.30.1/NoREC/seed_270520119
+c1_sqlb-0198-457edffc5a_NoREC,545861647,41.4,1,matched_rediscovery,1,49.8,False,1,"{""MATCHED"": 1}",raw/PILOT_20261202_c1_sqlb-0198_NoREC/sqlite3-3.30.1/NoREC/seed_545861647
+c1_sqlb-0198-457edffc5a_NoREC,717035210,10.3,1,matched_rediscovery,1,21.6,False,4,"{""MATCHED"": 4}",raw/PILOT_20261202_c1_sqlb-0198_NoREC/sqlite3-3.30.1/NoREC/seed_717035210
+c2_sqlb-0309-0963392c57_TLP-WHERE,1426227163,1800.0,0,timeout_or_exit,4294967295,1808.2,False,2,"{""OTHER_NONLOGIC"": 2}",raw/PILOT_20261202_c2_sqlb-0309_TLP-WHERE/sqlite3-3.31.1/TLP-WHERE/seed_1426227163
+c2_sqlb-0309-0963392c57_TLP-WHERE,1520472979,1800.0,0,timeout_or_exit,4294967295,1808.1,False,6,"{""NOT_FIXED"": 1, ""OTHER_NONLOGIC"": 5}",raw/PILOT_20261202_c2_sqlb-0309_TLP-WHERE/sqlite3-3.31.1/TLP-WHERE/seed_1520472979
+c2_sqlb-0309-0963392c57_TLP-WHERE,1649121606,1800.0,0,timeout_or_exit,4294967295,1806.6,False,5,"{""OTHER_NONLOGIC"": 5}",raw/PILOT_20261202_c2_sqlb-0309_TLP-WHERE/sqlite3-3.31.1/TLP-WHERE/seed_1649121606
+c2_sqlb-0309-0963392c57_TLP-WHERE,1775943390,1800.0,0,timeout_or_exit,4294967295,1808.1,False,7,"{""NOT_FIXED"": 1, ""OTHER_NONLOGIC"": 6}",raw/PILOT_20261202_c2_sqlb-0309_TLP-WHERE/sqlite3-3.31.1/TLP-WHERE/seed_1775943390
+c2_sqlb-0309-0963392c57_TLP-WHERE,1779849301,1800.0,0,timeout_or_exit,4294967295,1809.0,False,2,"{""NOT_FIXED"": 1, ""OTHER_NONLOGIC"": 1}",raw/PILOT_20261202_c2_sqlb-0309_TLP-WHERE/sqlite3-3.31.1/TLP-WHERE/seed_1779849301
+c2_sqlb-0309-0963392c57_TLP-WHERE,1823368392,1800.0,0,timeout_or_exit,4294967295,1808.1,False,1,"{""OTHER_NONLOGIC"": 1}",raw/PILOT_20261202_c2_sqlb-0309_TLP-WHERE/sqlite3-3.31.1/TLP-WHERE/seed_1823368392
+c2_sqlb-0309-0963392c57_TLP-WHERE,2049023890,1055.7,1,matched_rediscovery,1,1065.4,False,4,"{""MATCHED"": 1, ""OTHER_NONLOGIC"": 3}",raw/PILOT_20261202_c2_sqlb-0309_TLP-WHERE/sqlite3-3.31.1/TLP-WHERE/seed_2049023890
+c2_sqlb-0309-0963392c57_TLP-WHERE,270520119,1800.0,0,timeout_or_exit,0,1806.3,False,0,{},raw/PILOT_20261202_c2_sqlb-0309_TLP-WHERE/sqlite3-3.31.1/TLP-WHERE/seed_270520119
+c2_sqlb-0309-0963392c57_TLP-WHERE,545861647,1800.0,0,timeout_or_exit,4294967295,1806.6,False,5,"{""OTHER_NONLOGIC"": 5}",raw/PILOT_20261202_c2_sqlb-0309_TLP-WHERE/sqlite3-3.31.1/TLP-WHERE/seed_545861647
+c2_sqlb-0309-0963392c57_TLP-WHERE,717035210,1800.0,0,timeout_or_exit,4294967295,1809.5,False,4,"{""OTHER_NONLOGIC"": 4}",raw/PILOT_20261202_c2_sqlb-0309_TLP-WHERE/sqlite3-3.31.1/TLP-WHERE/seed_717035210
+c3_sqlb-0257-3fad4d5efb_TLP-WHERE,1426227163,9.6,1,matched_rediscovery,1,19.1,False,3,"{""MATCHED"": 2, ""OTHER_NONLOGIC"": 1}",raw/PILOT_20261202_c3_sqlb-0257_TLP-WHERE/sqlite3-3.30.1/TLP-WHERE/seed_1426227163
+c3_sqlb-0257-3fad4d5efb_TLP-WHERE,1520472979,3.8,1,matched_rediscovery,1,12.0,False,1,"{""MATCHED"": 1}",raw/PILOT_20261202_c3_sqlb-0257_TLP-WHERE/sqlite3-3.30.1/TLP-WHERE/seed_1520472979
+c3_sqlb-0257-3fad4d5efb_TLP-WHERE,1649121606,42.7,1,matched_rediscovery,1,52.6,False,1,"{""MATCHED"": 1}",raw/PILOT_20261202_c3_sqlb-0257_TLP-WHERE/sqlite3-3.30.1/TLP-WHERE/seed_1649121606
+c3_sqlb-0257-3fad4d5efb_TLP-WHERE,1775943390,3.1,1,matched_rediscovery,1,9.4,False,3,"{""MATCHED"": 3}",raw/PILOT_20261202_c3_sqlb-0257_TLP-WHERE/sqlite3-3.30.1/TLP-WHERE/seed_1775943390
+c3_sqlb-0257-3fad4d5efb_TLP-WHERE,1779849301,3.5,1,matched_rediscovery,1,7.4,False,2,"{""MATCHED"": 2}",raw/PILOT_20261202_c3_sqlb-0257_TLP-WHERE/sqlite3-3.30.1/TLP-WHERE/seed_1779849301
+c3_sqlb-0257-3fad4d5efb_TLP-WHERE,1823368392,4.6,1,matched_rediscovery,1,16.6,False,1,"{""MATCHED"": 1}",raw/PILOT_20261202_c3_sqlb-0257_TLP-WHERE/sqlite3-3.30.1/TLP-WHERE/seed_1823368392
+c3_sqlb-0257-3fad4d5efb_TLP-WHERE,2049023890,2.6,1,matched_rediscovery,1,11.7,False,1,"{""MATCHED"": 1}",raw/PILOT_20261202_c3_sqlb-0257_TLP-WHERE/sqlite3-3.30.1/TLP-WHERE/seed_2049023890
+c3_sqlb-0257-3fad4d5efb_TLP-WHERE,270520119,42.9,1,matched_rediscovery,1,54.8,False,3,"{""MATCHED"": 3}",raw/PILOT_20261202_c3_sqlb-0257_TLP-WHERE/sqlite3-3.30.1/TLP-WHERE/seed_270520119
+c3_sqlb-0257-3fad4d5efb_TLP-WHERE,545861647,1800.0,0,timeout_or_exit,4294967295,1805.9,False,1,"{""OTHER_NONLOGIC"": 1}",raw/PILOT_20261202_c3_sqlb-0257_TLP-WHERE/sqlite3-3.30.1/TLP-WHERE/seed_545861647
+c3_sqlb-0257-3fad4d5efb_TLP-WHERE,717035210,8.8,1,matched_rediscovery,1,14.0,False,3,"{""MATCHED"": 3}",raw/PILOT_20261202_c3_sqlb-0257_TLP-WHERE/sqlite3-3.30.1/TLP-WHERE/seed_717035210

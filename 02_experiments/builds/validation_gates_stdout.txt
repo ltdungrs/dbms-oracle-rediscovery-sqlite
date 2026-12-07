@@ -1,0 +1,30 @@
+source-id probe: builds 41 own check-in loaded 41 failed []
+V0 3.28.0 release check-in 884b4b7e502b4e99: 19/19 tests identical; mismatched []
+V0 3.30.1 release check-in 18db032d058f1436: 19/19 tests identical; mismatched []
+V0 3.31.1 release check-in 3bfa9cc97da10598: 19/19 tests identical; mismatched []
+V0 PASS
+V1 pair sqlb-0121-7b4df1360d (NoREC, 3.28.0) test sqlb-0121-7b4df1360d: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+V1 pair sqlb-0127-7bdbdf0834 (NoREC, 3.28.0) test sqlb-0127-7bdbdf0834: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+V1 pair sqlb-0130-4e406cc64f (NoREC, 3.28.0) test sqlb-0130-4e406cc64f: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+V1 pair sqlb-0135-e98ffcc629 (NoREC, 3.28.0) test sqlb-0135-e98ffcc629: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+V1 pair sqlb-0137-ffd1c34207 (NoREC, 3.28.0) test sqlb-0137-ffd1c34207: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+V1 pair sqlb-0155-ba0c5943ee (NoREC, 3.30.1) test sqlb-0155-ba0c5943ee: UNDETERMINED - no checkable result annotation on any differing statement
+V1 pair sqlb-0156-730fa09a91 (NoREC, 3.30.1) test sqlb-0155-ba0c5943ee: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+V1 pair sqlb-0158-96d889e356 (NoREC, 3.30.1) test sqlb-0158-96d889e356: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+V1 pair sqlb-0170-711e95e19a (NoREC, 3.30.1) test sqlb-0170-711e95e19a: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [7]
+V1 pair sqlb-0171-40d756c75c (NoREC, 3.30.1) test sqlb-0171-40d756c75c: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [6]
+V1 pair sqlb-0173-ad31a2970d (NoREC, 3.30.1) test sqlb-0173-ad31a2970d: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [5]
+V1 pair sqlb-0180-eed2390e52 (NoREC, 3.30.1) test sqlb-0180-eed2390e52: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [6]
+V1 pair sqlb-0196-2a1cc18ea5 (NoREC, 3.30.1) test sqlb-0196-2a1cc18ea5: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [6]
+V1 pair sqlb-0198-457edffc5a (NoREC, 3.30.1) test sqlb-0198-457edffc5a: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+V1 pair sqlb-0199-561d007d13 (NoREC, 3.30.1) test sqlb-0199-561d007d13: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+V1 pair sqlb-0201-7431c82230 (NoREC, 3.30.1) test sqlb-0201-7431c82230: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [5]
+V1 pair sqlb-0257-3fad4d5efb (NoREC, 3.30.1) test sqlb-0257-3fad4d5efb: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+V1 pair sqlb-0308-9a57403507 (TLP (aggregate), 3.31.1) test sqlb-0308-9a57403507: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [3]
+V1 pair sqlb-0309-0963392c57 (TLP (aggregate), 3.31.1) test sqlb-0309-0963392c57: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+V1 pair sqlb-0451-2885acec01 (TLP (DISTINCT), 3.31.1) test sqlb-0451-2885acec01: CONFIRMED - buggy jar shows the reported result and fixed jar the correct one on stmt(s) [4]
+V1 unit sqlb-0155-ba0c5943ee (one test, pairs sqlb-0155-ba0c5943ee/sqlb-0156-730fa09a91): CONFIRMED on ['sqlb-0156-730fa09a91'] -> admitted
+V1 admitted units 19 ['sqlb-0121-7b4df1360d', 'sqlb-0127-7bdbdf0834', 'sqlb-0130-4e406cc64f', 'sqlb-0135-e98ffcc629', 'sqlb-0137-ffd1c34207', 'sqlb-0155-ba0c5943ee', 'sqlb-0158-96d889e356', 'sqlb-0170-711e95e19a', 'sqlb-0171-40d756c75c', 'sqlb-0173-ad31a2970d', 'sqlb-0180-eed2390e52', 'sqlb-0196-2a1cc18ea5', 'sqlb-0198-457edffc5a', 'sqlb-0199-561d007d13', 'sqlb-0201-7431c82230', 'sqlb-0257-3fad4d5efb', 'sqlb-0308-9a57403507', 'sqlb-0309-0963392c57', 'sqlb-0451-2885acec01']
+V2 off-diagonal checks 342, false matches 0 [], rate 0.0000, Wilson95 [0.0000, 0.0111], threshold 0.05 -> PASS
+V2 verdict counts {'UNDETERMINED': 341, 'REVERSED': 1}
+units after V2 merges 19 ['sqlb-0121-7b4df1360d', 'sqlb-0127-7bdbdf0834', 'sqlb-0130-4e406cc64f', 'sqlb-0135-e98ffcc629', 'sqlb-0137-ffd1c34207', 'sqlb-0155-ba0c5943ee', 'sqlb-0158-96d889e356', 'sqlb-0170-711e95e19a', 'sqlb-0171-40d756c75c', 'sqlb-0173-ad31a2970d', 'sqlb-0180-eed2390e52', 'sqlb-0196-2a1cc18ea5', 'sqlb-0198-457edffc5a', 'sqlb-0199-561d007d13', 'sqlb-0201-7431c82230', 'sqlb-0257-3fad4d5efb', 'sqlb-0308-9a57403507', 'sqlb-0309-0963392c57', 'sqlb-0451-2885acec01']
