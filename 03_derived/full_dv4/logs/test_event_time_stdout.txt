@@ -1,0 +1,6 @@
+PASS T1 stamp of the study vs harness UTC epoch | recorded_epoch('2026/12/06 05:13:03') = 1796508783.0; minus cmd.json start_wall = 5.893192 s
+PASS T2 equals zone-aware datetime arithmetic | +7: 1796508783.0; +0: 1796533983.0; -5: 1796551983.0; +5.5: 1796514183.0; +14: 1796483583.0; -12: 1796577183.0
+PASS T3 v1.0 helper names delegate to recorded_epoch | pilot_analyze.local_epoch = 1796508783.0; throughput_proxy.local_epoch = 1796508783.0
+PASS T4 children under 5 TZ values | TZ=UTC0: offset seen 0.0 h, recorded_epoch 1796508783.0, v1.0 expression 1796533983.0; TZ=ICT-7: offset seen 7.0 h, recorded_epoch 1796508783.0, v1.0 expression 1796508783.0; TZ=EST5: offset seen -5.0 h, recorded_epoch 1796508783.0, v1.0 expression 1796551983.0; TZ=NZT-12: offset seen 12.0 h, recorded_epoch 1796508783.0, v1.0 expression 1796490783.0; TZ=HST10: offset seen -10.0 h, recorded_epoch 1796508783.0, v1.0 expression 1796569983.0
+PASS T5 static scan for local-zone calls | 15 scripts scanned; hits []
+TEST_EVENT_TIME PASS (5/5)

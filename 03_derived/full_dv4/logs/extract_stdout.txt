@@ -26,4 +26,4 @@ extract 25/27 FULL_DV4_sqlb-0137_TLP-AGGREGATE: seeds 20 folders 28 events(prima
 extract 26/27 FULL_DV4_sqlb-0158_TLP-AGGREGATE: seeds 20 folders 25 events(primary) 0
 extract 27/27 FULL_DV4_sqlb-0170_NoREC: seeds 20 folders 24 events(primary) 0
 runs.csv rows 736 (orig 540, rerun1 196); throughput_windows.csv rows 21504
-cpu_s_total 9.5
+cpu_s_total 8.5

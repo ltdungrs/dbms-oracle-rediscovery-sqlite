@@ -6,12 +6,14 @@ import sys
 import tempfile
 
 sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+import event_time  # noqa: E402
 import throughput_proxy as tp  # noqa: E402
 
 
 def synth(rates, start=None, period=5, noise_lines=True):
     """rates: queries/s per 60 s window; returns (path, run_start_epoch)."""
-    start = start or dt.datetime(2026, 12, 2, 10, 0, 0).astimezone()
+    start = start or dt.datetime(2026, 12, 2, 10, 0, 0, tzinfo=dt.timezone(dt.timedelta(
+        hours=event_time.RECORDING_UTC_OFFSET_HOURS)))   # wall clock at the recording offset
     lines = ["Picked up JAVA_TOOL_OPTIONS: x"] if noise_lines else []
     total, t = 0.0, period
     while t <= len(rates) * 60:

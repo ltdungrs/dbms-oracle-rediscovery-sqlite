@@ -1,6 +1,6 @@
 # Replication package: comparing DBMS logic-bug oracles by rediscovery of known SQLite bugs
 
-Release tag `v1.0-emse-submission` of `https://github.com/ltdungrs/dbms-oracle-rediscovery-sqlite`. It accompanies a manuscript submitted to
+Release tag `v1.1-emse-submission` of `https://github.com/ltdungrs/dbms-oracle-rediscovery-sqlite`. It accompanies a manuscript submitted to
 *Empirical Software Engineering*. Authors: Dung Le Trung, Dat Lam Quoc, Truong Nguyen Xuan, Quang Le Nhut Thanh, Trung Lam Van, Loi Truong Nguyen Thang (FPT School of Business and Technology, FPT University, Vietnam).
 
 The study ran three SQLancer test oracles (NoREC, TLP-WHERE, TLP-AGGREGATE) on nine known SQLite logic bugs: 27 bug-oracle
@@ -18,6 +18,7 @@ deviation log, the harness and analysis scripts, the raw run records and the der
 | `02_experiments/ground_truth/`, `builds/`, `dv4/`, `pilot/` | Bug candidates, exclusions, version map, build check-ins and validation gates, applicability matrix, seeds |
 | `02_experiments/raw/*.tar.xz` | One archive per raw run folder (34 archives including `02_experiments/smoke.tar.xz`, 77024 files, 1716.3 MB unpacked), each with `<folder>.files.sha256` |
 | `02_experiments/raw/FULL_DV4_driver.log`, `_full_dv4_stdout.txt`, `FULL_DV4_launches.txt` | Driver logs of the full study cited by `DEVIATIONS.md` |
+| `02_experiments/raw/FULL_DV4_quarantine.log` | One line per run folder that the driver set aside at start-up because it had no `DONE` marker (39 lines); the folders themselves are not included |
 | `03_derived/full_dv4/` | `runs.csv`, `metrics.json`, tables (`.csv`, `.tex`), figures, analysis logs |
 | `03_derived/pilot/`, `pilot_r6/`, `full_dv4_DRYRUN/` | Pilot, mini-pilot and dry-run outputs |
 | `04_manuscript/derived_metrics.json`, `design_constants.yaml`, `05_build/derive_ids.py` | Aggregates quoted in the manuscript text and the script that computes them from `metrics.json` |
@@ -36,7 +37,8 @@ python -I unpack_raw.py          # unpack the raw run folders and check each fil
 
 ## Recompute the reported numbers
 
-Python 3.11 with numpy, pandas, lifelines and matplotlib (versions in `02_experiments/INSTALL_LOG.txt`). After unpacking:
+Python 3.11 (the authors used CPython 3.11.9 on Windows 11) with numpy, pandas, lifelines and matplotlib (versions in
+`02_experiments/INSTALL_LOG.txt`). After unpacking:
 
 ```
 python -I 02_experiments/scripts/compute_metrics.py all 03_derived/full_dv4      # runs.csv, metrics.json, tables/*.csv
@@ -50,6 +52,38 @@ It requires `03_derived/full_dv4/checksum_verification.json`, which is shipped a
 Re-running the experiment itself needs the toolchain described in `02_experiments/INSTALL_LOG.txt` (Temurin JDK 21, Maven,
 SQLancer at commit `a513c877`, sqlite-jdbc, SQLite builds from the check-ins in `02_experiments/builds/checkins.csv`);
 those third-party binaries and sources are not redistributed here.
+
+## Time zone and reproducibility
+
+The run records hold two kinds of time stamps. The harness writes UTC: `cmd.json` has `start_wall` / `end_wall` in ISO 8601
+with the offset `+00:00` and `start_wall_epoch` / `end_wall_epoch` in POSIX seconds. SQLancer writes the wall clock of the
+measuring host without an offset: the `-- Time: yyyy/MM/dd HH:mm:ss` header of a bug log and the `[yyyy/MM/dd HH:mm:ss]`
+progress lines of `stdout.log`. All runs were measured on one laptop set to UTC+07:00 (Asia/Ho_Chi_Minh, no daylight-saving
+time). The time to an event is the bug-log stamp minus `start_wall_epoch`.
+
+- From release v1.1 on, `02_experiments/scripts/event_time.py` converts every SQLancer stamp with the fixed recording offset
+  UTC+07:00. No analysis script reads the time zone of the machine it runs on, and the results do not depend on it.
+- The first release (tag `v1.0-emse-submission`) converted these stamps with the local zone of the analysing machine
+  (`pilot_analyze.py`, `throughput_proxy.py`). It gave the numbers of the manuscript only on a machine set to UTC+07:00; in
+  another zone every event time was shifted by whole hours and the scripts counted no event or wrong event times. The raw
+  data were not affected. Use v1.1 or later to recompute.
+- v1.1 changes no event, no event time and no value stored in v1.0's `metrics.json`. It adds the unrounded values next to the
+  rounded ones (`*_raw` fields and columns), prints table cells rounded once from the unrounded values, and removes the CPU
+  time from `metrics.json` so that the file is identical from run to run. `02_experiments/CHANGES_v1.1.md` lists every difference.
+
+Checks that a reader can run after unpacking (no JVM; the second one runs the three commands above three times):
+
+```
+python -I 02_experiments/scripts/test_event_time.py                    # unit tests; scans the analysis scripts for local-time calls
+python -I 02_experiments/scripts/event_time_reference_check.py         # every run folder: stamps fit the run only at UTC+07:00
+python -I 02_experiments/scripts/tz_invariance_check.py <work_dir> --reference 03_derived/full_dv4
+```
+
+`tz_invariance_check.py` runs the analysis under `TZ=UTC0`, `TZ=ICT-7` (UTC+7) and `TZ=EST5` (UTC-5) into `<work_dir>` and compares
+the SHA256 of `runs.csv`, `throughput_windows.csv`, `metrics.json`, every table and every figure across the three zones and
+with the shipped files. On the authors' machine all files were identical. The unrounded `*_raw` values are printed with full
+floating-point precision; on another platform or numpy version they may differ in the last digits, in which case compare the
+rounded values.
 
 ## Checksums and redaction
 
@@ -82,7 +116,8 @@ Consequences:
 - `SHA256SUMS.txt` at the repository root holds the digests of the files as packaged.
 - The SQLite database files written by SQLancer during the runs (`databases/*.db`) were never committed; their digests are in
   each folder's `LOCAL_ONLY_SHA256.txt`. Run folders set aside by the watchdog (`_quarantine*`, `_aborted*`) and runtime state
-  files of the driver are not included; `DEVIATIONS.md` (DV4-OPS-1) describes them.
+  files of the driver are not included; `DEVIATIONS.md` (DV4-OPS-1) describes them, and `02_experiments/raw/FULL_DV4_quarantine.log`
+  lists the folders set aside at driver start-up.
 
 ## Third-party material
 

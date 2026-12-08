@@ -6,6 +6,8 @@ startProgressMonitor, lines 848-878): scheduleAtFixedRate(initial delay 5 s, per
   "[yyyy/MM/dd HH:mm:ss] Executed <cumulative nrQueries> queries (<int> queries/s; <x.xx>/s dbs, successful statements:
    <nn>%). Threads shut down: <n>."
 The timestamp is JVM local time (SimpleDateFormat default zone), 1 s resolution; the counter is cumulative.
+It is converted by event_time.recorded_epoch (fixed recording offset UTC+07:00 of the measuring host; a live run on a
+host in another zone must set event_time.RECORDING_UTC_OFFSET_HOURS first).
 
 throughput_windows(stdout_path, run_start_epoch) -> list of queries/s per complete 60 s window from run start.
   The cumulative counter is linearly interpolated at each window boundary from the (time, count) points, with (0, 0)
@@ -13,9 +15,13 @@ throughput_windows(stdout_path, run_start_epoch) -> list of queries/s per comple
 flag(windows) -> True / False / "too_short" (< 10 complete windows). Flagged iff >= 5 consecutive windows have
   throughput < 0.5 x median(windows 1-5).
 """
-import datetime as dt
+import os
 import re
 import statistics
+import sys
+
+sys.path.insert(0, os.path.dirname(os.path.abspath(__file__)))
+from event_time import recorded_epoch  # noqa: E402
 
 LINE = re.compile(r"^\[(\d{4}/\d\d/\d\d \d\d:\d\d:\d\d)\] Executed (\d+) queries")
 WINDOW_S = 60.0
@@ -25,7 +31,9 @@ FRACTION = 0.5
 
 
 def local_epoch(ts):
-    return dt.datetime.strptime(ts, "%Y/%m/%d %H:%M:%S").astimezone().timestamp()
+    """Name kept from v1.0. Since v1.1: event_time.recorded_epoch = the SQLancer wall-clock stamp read at the fixed
+    recording offset UTC+07:00, independent of the zone of the machine that runs the analysis."""
+    return recorded_epoch(ts)
 
 
 def progress_points(stdout_path, run_start_epoch):

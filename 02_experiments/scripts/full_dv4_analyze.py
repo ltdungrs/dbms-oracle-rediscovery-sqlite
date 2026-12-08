@@ -3,7 +3,8 @@
 
 Inputs: cell raw dirs (raw/FULL_DV4_<unit>_<oracle>/), or the mini-pilot cells for a DRY-RUN, or --synthetic.
 Per run (DV3 1.3 / DV1 4): event = earliest bug log with matcher verdict MATCHED; time = its "-- Time:" minus run start
-(local clock, 1 s, clamped at 0); censored at tau = 1,800 s. DV4 item 3: if seed_<s>_rerun1 exists it is the primary
+(SQLancer wall clock of the measuring host read at the fixed offset UTC+07:00, event_time.py; 1 s, clamped at 0);
+censored at tau = 1,800 s. DV4 item 3: if seed_<s>_rerun1 exists it is the primary
 run for that seed (the flagged / host-sleep original enters the sensitivity set only).
 Per cell: n, events, RMST (KM, tau) +- SE, applicability (dv4/applicability_matrix_dv4.csv).
 H-R1 (DV4 1(a),(d)): comparable unit for pair (o1,o2) = both cells APPLICABLE and >= 1 event each; evaluable pair =

@@ -1,0 +1,18 @@
+== meta
+META cpu_s_analyze: 108.4 -> '<absent>'
+META event_time_reference: '<absent>' -> 'SQLancer stamps read at the fixed recording offset UTC+07:00 (02_experiments/scripts/event_time.py); independent of the zone of the analysing machine'
+META rounding: '<absent>' -> '<f>_raw = unrounded companion of the rounded field <f>; tables are formatted from _raw'
+== ids
+ids old 383 new 383 only_old [] only_new []
+== fields
+fields added (field: number of ids): {'ci95_raw': 36, 'gamma_exhaustive_crosscheck_raw': 6, 'hi_raw': 81, 'lo_raw': 81, 'p_holm_raw': 54, 'se_raw': 81, 'value_raw': 258}
+fields removed (field: number of ids): {}
+fields present on both sides compared: 4227
+non-text fields changed: 0
+TEXT label on 4 ids (first primary.hr2.applicable_text.P_disagree_1): 'CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)' -> 'CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)'
+TEXT label on 4 ids (first expl_nohang.hr2.applicable_text.P_disagree_1): 'EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)' -> 'EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)'
+TEXT label on 4 ids (first sens_orig.hr2.applicable_text.P_disagree_1): 'SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)' -> 'SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)'
+text fields changed: 12 ids x field, 3 distinct old -> new pairs
+== unrounded companions (<f>_raw vs <f>)
+companion pairs checked 597; mismatches 0
+DIFF_R3 no id added/removed and no pre-existing non-text field changed | companions consistent

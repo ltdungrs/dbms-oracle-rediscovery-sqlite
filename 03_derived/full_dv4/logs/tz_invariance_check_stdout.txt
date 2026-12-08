@@ -1,0 +1,50 @@
+[UTC] TZ=UTC0 | child sees: TZ UTC0, time.timezone offset 0.0 h, naive astimezone offset 0.0 h
+[UTC] control over 27 cells: events with the v1.0 conversion 0 | with the v1.1 conversion 31
+[UTC] compute_metrics.py all rc 0
+[UTC] build_tables.py rc 0
+[UTC] generate_figures.py rc 0
+[UTC+7] TZ=ICT-7 | child sees: TZ ICT-7, time.timezone offset 7.0 h, naive astimezone offset 7.0 h
+[UTC+7] control over 27 cells: events with the v1.0 conversion 31 | with the v1.1 conversion 31
+[UTC+7] compute_metrics.py all rc 0
+[UTC+7] build_tables.py rc 0
+[UTC+7] generate_figures.py rc 0
+[UTC-5] TZ=EST5 | child sees: TZ EST5, time.timezone offset -5.0 h, naive astimezone offset -5.0 h
+[UTC-5] control over 27 cells: events with the v1.0 conversion 0 | with the v1.1 conversion 31
+[UTC-5] compute_metrics.py all rc 0
+[UTC-5] build_tables.py rc 0
+[UTC-5] generate_figures.py rc 0
+
+file | sha256 UTC | sha256 UTC+7 | sha256 UTC-5 | identical across zones | equals reference
+checksum_verification.json | 5432126593985211b5723768d5e9eabf5cc304091d64106fc72b9ae7f2d6c02f | 5432126593985211b5723768d5e9eabf5cc304091d64106fc72b9ae7f2d6c02f | 5432126593985211b5723768d5e9eabf5cc304091d64106fc72b9ae7f2d6c02f | yes | yes
+figures/fig_01_km_primary.pdf | 03bef16b04614261f8ae889a4948c354a24d89edab5530401f07a59bb9ef0bba | 03bef16b04614261f8ae889a4948c354a24d89edab5530401f07a59bb9ef0bba | 03bef16b04614261f8ae889a4948c354a24d89edab5530401f07a59bb9ef0bba | yes | yes
+figures/fig_01_km_primary.png | 934b82b9d824d0682746552eb20669cfd4a1e6925551dfaa9d36dd732f196528 | 934b82b9d824d0682746552eb20669cfd4a1e6925551dfaa9d36dd732f196528 | 934b82b9d824d0682746552eb20669cfd4a1e6925551dfaa9d36dd732f196528 | yes | yes
+figures/fig_02_rmst_diff_primary.pdf | 056012c7df7402109a8f1bd95e476aee4cea0a500f944f40388e162f8281a37b | 056012c7df7402109a8f1bd95e476aee4cea0a500f944f40388e162f8281a37b | 056012c7df7402109a8f1bd95e476aee4cea0a500f944f40388e162f8281a37b | yes | yes
+figures/fig_02_rmst_diff_primary.png | 68f613cab162ff38de85fad1ef1756ae514f2bbc7b615b5a667ea8e1db17ab8e | 68f613cab162ff38de85fad1ef1756ae514f2bbc7b615b5a667ea8e1db17ab8e | 68f613cab162ff38de85fad1ef1756ae514f2bbc7b615b5a667ea8e1db17ab8e | yes | yes
+figures/fig_03_p_disagree_k.pdf | 8695b96b793c37f88148404455c8b974262a6659c736e474322f3243afa840d0 | 8695b96b793c37f88148404455c8b974262a6659c736e474322f3243afa840d0 | 8695b96b793c37f88148404455c8b974262a6659c736e474322f3243afa840d0 | yes | yes
+figures/fig_03_p_disagree_k.png | 1339444c29e7808dd576082800391d1471837a7a17025df33f9b392fcd632928 | 1339444c29e7808dd576082800391d1471837a7a17025df33f9b392fcd632928 | 1339444c29e7808dd576082800391d1471837a7a17025df33f9b392fcd632928 | yes | yes
+figures/fig_E1_EXPLORATORY_flags.pdf | 4cb987e8a8efef736afbc33dde47b6ce97d34e58f00ccacb5d258913331de15b | 4cb987e8a8efef736afbc33dde47b6ce97d34e58f00ccacb5d258913331de15b | 4cb987e8a8efef736afbc33dde47b6ce97d34e58f00ccacb5d258913331de15b | yes | yes
+figures/fig_E1_EXPLORATORY_flags.png | fdf21a0664592fff13a2b746a49361c294aac4ab80697fe2d49320954e472d9d | fdf21a0664592fff13a2b746a49361c294aac4ab80697fe2d49320954e472d9d | fdf21a0664592fff13a2b746a49361c294aac4ab80697fe2d49320954e472d9d | yes | yes
+m6_paper_provenance.json | a5677ca6a5a941f1bf91075582c35f141e1827ed04327528d3d05c02a20a9ea3 | a5677ca6a5a941f1bf91075582c35f141e1827ed04327528d3d05c02a20a9ea3 | a5677ca6a5a941f1bf91075582c35f141e1827ed04327528d3d05c02a20a9ea3 | yes | yes
+metrics.json | 000f89f1d097c841157b280c15eccdb68a2f5787a0012da8f3981cce6141eee0 | 000f89f1d097c841157b280c15eccdb68a2f5787a0012da8f3981cce6141eee0 | 000f89f1d097c841157b280c15eccdb68a2f5787a0012da8f3981cce6141eee0 | yes | yes
+runs.csv | 575d17ff47a277a9cb39892c88b2fce9f9453d1bdaaa5fff431823f1c7f6570b | 575d17ff47a277a9cb39892c88b2fce9f9453d1bdaaa5fff431823f1c7f6570b | 575d17ff47a277a9cb39892c88b2fce9f9453d1bdaaa5fff431823f1c7f6570b | yes | yes
+tables/tab_01_cells_applicability.csv | cf56361f4b8d88ffbf56ccf09b3895b76e148af054819582674fbfdf9d42b163 | cf56361f4b8d88ffbf56ccf09b3895b76e148af054819582674fbfdf9d42b163 | cf56361f4b8d88ffbf56ccf09b3895b76e148af054819582674fbfdf9d42b163 | yes | yes
+tables/tab_01_cells_applicability.tex | 2b45fb6eacdd987541976c37304736ce27a56b4b3e38480bd06062de790682e4 | 2b45fb6eacdd987541976c37304736ce27a56b4b3e38480bd06062de790682e4 | 2b45fb6eacdd987541976c37304736ce27a56b4b3e38480bd06062de790682e4 | yes | yes
+tables/tab_01_cells_applicability_sens_orig.tex | 23aeb43a49d6ae266b3c6772d637b2f16c616035d46eef573eefef4c9f5f163c | 23aeb43a49d6ae266b3c6772d637b2f16c616035d46eef573eefef4c9f5f163c | 23aeb43a49d6ae266b3c6772d637b2f16c616035d46eef573eefef4c9f5f163c | yes | yes
+tables/tab_02_pair_unit_orders.csv | 278a0e62f59b3af744c8d891adfe2199eb0753f2de8c2d04137a941aebdf4f9a | 278a0e62f59b3af744c8d891adfe2199eb0753f2de8c2d04137a941aebdf4f9a | 278a0e62f59b3af744c8d891adfe2199eb0753f2de8c2d04137a941aebdf4f9a | yes | yes
+tables/tab_02_pair_unit_orders.tex | 6f89f4c153956a7f1f628eb2eeb1be1126c20083ae5dfb818361b0e7479880a8 | 6f89f4c153956a7f1f628eb2eeb1be1126c20083ae5dfb818361b0e7479880a8 | 6f89f4c153956a7f1f628eb2eeb1be1126c20083ae5dfb818361b0e7479880a8 | yes | yes
+tables/tab_03_p_disagree_k.csv | c56c6928c8d102bd47197c0793021bb40d3b41529576846e75ffd75321463d51 | c56c6928c8d102bd47197c0793021bb40d3b41529576846e75ffd75321463d51 | c56c6928c8d102bd47197c0793021bb40d3b41529576846e75ffd75321463d51 | yes | yes
+tables/tab_03_p_disagree_k.tex | 6237ab873c956f302a6f892aa3a674f1f19c38014995d04f0e79914080ce6659 | 6237ab873c956f302a6f892aa3a674f1f19c38014995d04f0e79914080ce6659 | 6237ab873c956f302a6f892aa3a674f1f19c38014995d04f0e79914080ce6659 | yes | yes
+tables/tab_04_flag_rule_sensitivity.csv | 325e08af2c5955df8611c3a61d344fb3ebde821e51725061c6645aae2734f3d9 | 325e08af2c5955df8611c3a61d344fb3ebde821e51725061c6645aae2734f3d9 | 325e08af2c5955df8611c3a61d344fb3ebde821e51725061c6645aae2734f3d9 | yes | yes
+tables/tab_04_flag_rule_sensitivity.tex | 891e19e6f9f21e5eed1a63b6376042c77cdf46e372982dfe6765b6218d0fd845 | 891e19e6f9f21e5eed1a63b6376042c77cdf46e372982dfe6765b6218d0fd845 | 891e19e6f9f21e5eed1a63b6376042c77cdf46e372982dfe6765b6218d0fd845 | yes | yes
+tables/tab_05_m6_split_half.csv | bc51ebb1c547c58c73624b9c03ce9b77a21f7b1ec4c7b97e791c7f635c92b5cb | bc51ebb1c547c58c73624b9c03ce9b77a21f7b1ec4c7b97e791c7f635c92b5cb | bc51ebb1c547c58c73624b9c03ce9b77a21f7b1ec4c7b97e791c7f635c92b5cb | yes | yes
+tables/tab_05_m6_split_half.tex | 10bc55dc976d255a806a18a4d38d5dc0f46a6368aba72dbdb37d9a9ce5fde178 | 10bc55dc976d255a806a18a4d38d5dc0f46a6368aba72dbdb37d9a9ce5fde178 | 10bc55dc976d255a806a18a4d38d5dc0f46a6368aba72dbdb37d9a9ce5fde178 | yes | yes
+tables/tab_06_logrank_omnibus.csv | 880d42097723427a2bcb0a95410b59089724e1aaa81bb776bd01442379d21b95 | 880d42097723427a2bcb0a95410b59089724e1aaa81bb776bd01442379d21b95 | 880d42097723427a2bcb0a95410b59089724e1aaa81bb776bd01442379d21b95 | yes | yes
+tables/tab_07_flags_per_cell.csv | 3cd5fb66b6e91c144900154dbf844157b390fba13ac2cf00c31ccac30c738ca9 | 3cd5fb66b6e91c144900154dbf844157b390fba13ac2cf00c31ccac30c738ca9 | 3cd5fb66b6e91c144900154dbf844157b390fba13ac2cf00c31ccac30c738ca9 | yes | yes
+tables/tab_08_km_curves_primary.csv | 784baf760b190272250d7b07c6ee48881752885b0204fd328abe9e46eb32554a | 784baf760b190272250d7b07c6ee48881752885b0204fd328abe9e46eb32554a | 784baf760b190272250d7b07c6ee48881752885b0204fd328abe9e46eb32554a | yes | yes
+throughput_windows.csv | 497b1d45417bd5ce4dcbc0d176345a3277c7a48d79f5d5fff2b7ce8c6c088e3c | 497b1d45417bd5ce4dcbc0d176345a3277c7a48d79f5d5fff2b7ce8c6c088e3c | 497b1d45417bd5ce4dcbc0d176345a3277c7a48d79f5d5fff2b7ce8c6c088e3c | yes | yes
+
+files written per zone: 27 | identical across the 3 zones: 27 | equal to the reference 03_derived/full_dv4: 27
+files of the reference not written by the path: []
+distinct offsets seen by the children: ['-5.0', '0.0', '7.0']
+control, events with the v1.0 conversion per zone: {'UTC': 0, 'UTC+7': 31, 'UTC-5': 0} | with the v1.1 conversion: {'UTC': 31, 'UTC+7': 31, 'UTC-5': 31}
+TZ_INVARIANCE PASS

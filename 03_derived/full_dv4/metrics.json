@@ -9,7 +9,8 @@
    "expl_nohang": "EXPLORATORY (not pre-registered)"
   },
   "numpy": "2.4.6",
-  "cpu_s_analyze": 108.4,
+  "event_time_reference": "SQLancer stamps read at the fixed recording offset UTC+07:00 (02_experiments/scripts/event_time.py); independent of the zone of the analysing machine",
+  "rounding": "<f>_raw = unrounded companion of the rounded field <f>; tables are formatted from _raw",
   "id_scheme": "<dataset>.<family>.<...>; dataset-independent families: design, flags, matcher, expl"
  },
  "metrics": {
@@ -263,7 +264,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0127.TLP-AGGREGATE.events": {
    "value": 0,
@@ -288,7 +291,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0127.TLP-WHERE.events": {
    "value": 1,
@@ -313,7 +318,9 @@
    "se": 18.5,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1781.0420548439026,
+   "se_raw": 18.477919263664873
   },
   "primary.cell.sqlb-0135.NoREC.events": {
    "value": 0,
@@ -338,7 +345,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 8
+   "reruns_used": 8,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0135.TLP-AGGREGATE.events": {
    "value": 0,
@@ -363,7 +372,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0135.TLP-WHERE.events": {
    "value": 0,
@@ -388,7 +399,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 6
+   "reruns_used": 6,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0137.NoREC.events": {
    "value": 0,
@@ -413,7 +426,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0137.TLP-AGGREGATE.events": {
    "value": 0,
@@ -438,7 +453,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 8
+   "reruns_used": 8,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0137.TLP-WHERE.events": {
    "value": 0,
@@ -463,7 +480,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0158.NoREC.events": {
    "value": 0,
@@ -488,7 +507,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 4
+   "reruns_used": 4,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0158.TLP-AGGREGATE.events": {
    "value": 0,
@@ -513,7 +534,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 5
+   "reruns_used": 5,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0158.TLP-WHERE.events": {
    "value": 0,
@@ -538,7 +561,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 6
+   "reruns_used": 6,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0170.NoREC.events": {
    "value": 0,
@@ -563,7 +588,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 4
+   "reruns_used": 4,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0170.TLP-AGGREGATE.events": {
    "value": 0,
@@ -588,7 +615,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 6
+   "reruns_used": 6,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0170.TLP-WHERE.events": {
    "value": 0,
@@ -613,7 +642,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0201.NoREC.events": {
    "value": 7,
@@ -638,7 +669,9 @@
    "se": 116.5,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1473.3255599975587,
+   "se_raw": 116.45328350704902
   },
   "primary.cell.sqlb-0201.TLP-AGGREGATE.events": {
    "value": 1,
@@ -663,7 +696,9 @@
    "se": 78.1,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1719.859526848793,
+   "se_raw": 78.11127105004987
   },
   "primary.cell.sqlb-0201.TLP-WHERE.events": {
    "value": 9,
@@ -688,7 +723,9 @@
    "se": 107.4,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 9
+   "reruns_used": 9,
+   "value_raw": 1442.3940524101258,
+   "se_raw": 107.38343429386022
   },
   "primary.cell.sqlb-0308.NoREC.events": {
    "value": 0,
@@ -713,7 +750,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "NOT-APPLICABLE (F1 s3.4)",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0308.TLP-AGGREGATE.events": {
    "value": 0,
@@ -738,7 +777,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 8
+   "reruns_used": 8,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0308.TLP-WHERE.events": {
    "value": 0,
@@ -763,7 +804,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 13
+   "reruns_used": 13,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0309.NoREC.events": {
    "value": 0,
@@ -788,7 +831,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "NOT-APPLICABLE (F1 s3.4)",
-   "reruns_used": 6
+   "reruns_used": 6,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0309.TLP-AGGREGATE.events": {
    "value": 12,
@@ -813,7 +858,9 @@
    "se": 153.5,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 6
+   "reruns_used": 6,
+   "value_raw": 1133.9593050122262,
+   "se_raw": 153.45318574108498
   },
   "primary.cell.sqlb-0309.TLP-WHERE.events": {
    "value": 0,
@@ -838,7 +885,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 11
+   "reruns_used": 11,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0451.NoREC.events": {
    "value": 0,
@@ -863,7 +912,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "NOT-APPLICABLE (F1 s3.4)",
-   "reruns_used": 6
+   "reruns_used": 6,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0451.TLP-AGGREGATE.events": {
    "value": 0,
@@ -888,7 +939,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 9
+   "reruns_used": 9,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "primary.cell.sqlb-0451.TLP-WHERE.events": {
    "value": 1,
@@ -913,7 +966,9 @@
    "se": 57.4,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 11
+   "reruns_used": 11,
+   "value_raw": 1741.118225634098,
+   "se_raw": 57.390854540189046
   },
   "primary.pair.NoREC_vs_TLP-WHERE.sqlb-0127.rmst_diff_s": {
    "value": 19.0,
@@ -927,7 +982,10 @@
    "lo": 0.0,
    "hi": 56.9,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 18.957945156097367,
+   "lo_raw": 0.0,
+   "hi_raw": 56.87383546829233
   },
   "primary.pair.NoREC_vs_TLP-WHERE.sqlb-0135.rmst_diff_s": {
    "value": 0.0,
@@ -941,7 +999,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.NoREC_vs_TLP-WHERE.sqlb-0137.rmst_diff_s": {
    "value": 0.0,
@@ -955,7 +1016,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.NoREC_vs_TLP-WHERE.sqlb-0158.rmst_diff_s": {
    "value": 0.0,
@@ -969,7 +1033,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.NoREC_vs_TLP-WHERE.sqlb-0170.rmst_diff_s": {
    "value": 0.0,
@@ -983,7 +1050,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.NoREC_vs_TLP-WHERE.sqlb-0201.rmst_diff_s": {
    "value": 30.9,
@@ -997,7 +1067,10 @@
    "lo": -303.6,
    "hi": 345.3,
    "significant_sign": 0,
-   "comparable_DV4_1a": true
+   "comparable_DV4_1a": true,
+   "value_raw": 30.93150758743286,
+   "lo_raw": -303.5986731061339,
+   "hi_raw": 345.3443864703177
   },
   "primary.pair.NoREC_vs_TLP-WHERE.sqlb-0308.rmst_diff_s": {
    "value": 0.0,
@@ -1011,7 +1084,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.NoREC_vs_TLP-WHERE.sqlb-0309.rmst_diff_s": {
    "value": 0.0,
@@ -1025,7 +1101,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.NoREC_vs_TLP-WHERE.sqlb-0451.rmst_diff_s": {
    "value": 58.9,
@@ -1039,7 +1118,10 @@
    "lo": 0.0,
    "hi": 176.6,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 58.88177436590195,
+   "lo_raw": 0.0,
+   "hi_raw": 176.64532309770584
   },
   "primary.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0127.rmst_diff_s": {
    "value": 0.0,
@@ -1053,7 +1135,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0135.rmst_diff_s": {
    "value": 0.0,
@@ -1067,7 +1152,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0137.rmst_diff_s": {
    "value": 0.0,
@@ -1081,7 +1169,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0158.rmst_diff_s": {
    "value": 0.0,
@@ -1095,7 +1186,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0170.rmst_diff_s": {
    "value": 0.0,
@@ -1109,7 +1203,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0201.rmst_diff_s": {
    "value": -246.5,
@@ -1123,7 +1220,10 @@
    "lo": -503.7,
    "hi": -21.5,
    "significant_sign": -1,
-   "comparable_DV4_1a": true
+   "comparable_DV4_1a": true,
+   "value_raw": -246.53396685123425,
+   "lo_raw": -503.72972706258287,
+   "hi_raw": -21.529323878586194
   },
   "primary.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0308.rmst_diff_s": {
    "value": 0.0,
@@ -1137,7 +1237,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0309.rmst_diff_s": {
    "value": 666.0,
@@ -1151,7 +1254,10 @@
    "lo": 369.3,
    "hi": 968.2,
    "significant_sign": 1,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 666.0406949877738,
+   "lo_raw": 369.3244151300193,
+   "hi_raw": 968.2208979076145
   },
   "primary.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0451.rmst_diff_s": {
    "value": 0.0,
@@ -1165,7 +1271,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0127.rmst_diff_s": {
    "value": -19.0,
@@ -1179,7 +1288,10 @@
    "lo": -56.9,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": -18.957945156097367,
+   "lo_raw": -56.87383546829233,
+   "hi_raw": 0.0
   },
   "primary.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0135.rmst_diff_s": {
    "value": 0.0,
@@ -1193,7 +1305,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0137.rmst_diff_s": {
    "value": 0.0,
@@ -1207,7 +1322,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0158.rmst_diff_s": {
    "value": 0.0,
@@ -1221,7 +1339,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0170.rmst_diff_s": {
    "value": 0.0,
@@ -1235,7 +1356,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0201.rmst_diff_s": {
    "value": -277.5,
@@ -1249,7 +1373,10 @@
    "lo": -536.7,
    "hi": -31.6,
    "significant_sign": -1,
-   "comparable_DV4_1a": true
+   "comparable_DV4_1a": true,
+   "value_raw": -277.4654744386671,
+   "lo_raw": -536.7312168848515,
+   "hi_raw": -31.610305216610698
   },
   "primary.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0308.rmst_diff_s": {
    "value": 0.0,
@@ -1263,7 +1390,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "primary.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0309.rmst_diff_s": {
    "value": 666.0,
@@ -1277,7 +1407,10 @@
    "lo": 369.3,
    "hi": 968.2,
    "significant_sign": 1,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 666.0406949877738,
+   "lo_raw": 369.3244151300193,
+   "hi_raw": 968.2208979076145
   },
   "primary.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0451.rmst_diff_s": {
    "value": -58.9,
@@ -1291,7 +1424,10 @@
    "lo": -176.6,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": -58.88177436590195,
+   "lo_raw": -176.64532309770584,
+   "hi_raw": 0.0
   },
   "primary.hr1.pair.NoREC_vs_TLP-WHERE": {
    "value": {
@@ -1372,7 +1508,7 @@
    "denominator": 2,
    "source_file": "03_derived/full_dv4/runs.csv",
    "ddof": null,
-   "label": "CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
+   "label": "CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
    "script": "02_experiments/scripts/compute_metrics.py",
    "n_pair_units": 3,
    "units": [
@@ -1386,7 +1522,12 @@
    "ci_formula": "percentile bootstrap over units, 10,000 resamples, default_rng(41)",
    "decision": "H-R2 NOT SUPPORTED",
    "threshold": 0.2,
-   "caveat": "statistic rests on 2 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)"
+   "caveat": "statistic rests on 2 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)",
+   "value_raw": 0.06397324699932369,
+   "ci95_raw": [
+    0.0,
+    0.12794649399864738
+   ]
   },
   "primary.hr2.applicable_text.P_disagree_1_ties_as_disagree": {
    "value": 0.514,
@@ -1395,14 +1536,19 @@
    "denominator": 2,
    "source_file": "03_derived/full_dv4/runs.csv",
    "ddof": null,
-   "label": "CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
+   "label": "CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
    "script": "02_experiments/scripts/compute_metrics.py",
    "ci95": [
     0.399,
     0.629
    ],
    "decision": "H-R2 SUPPORTED",
-   "threshold": 0.2
+   "threshold": 0.2,
+   "value_raw": 0.514,
+   "ci95_raw": [
+    0.399,
+    0.629
+   ]
   },
   "primary.hr2.applicable_text.P_disagree_k": {
    "value": {
@@ -1422,7 +1568,7 @@
    "denominator": 2,
    "source_file": "03_derived/full_dv4/runs.csv",
    "ddof": null,
-   "label": "CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
+   "label": "CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
    "script": "02_experiments/scripts/compute_metrics.py",
    "ci95": {
     "1": [
@@ -1465,6 +1611,60 @@
      0.0,
      0.0358
     ]
+   },
+   "value_raw": {
+    "1": 0.06397324699932369,
+    "2": 0.06847481198548848,
+    "3": 0.07485812619613422,
+    "4": 0.07473349240234607,
+    "5": 0.06582507572196981,
+    "6": 0.05747715506983845,
+    "7": 0.04913420764057479,
+    "8": 0.034723882471120036,
+    "9": 0.02722869532428356,
+    "10": 0.017904448621553885
+   },
+   "ci95_raw": {
+    "1": [
+     0.0,
+     0.12794649399864738
+    ],
+    "2": [
+     0.0,
+     0.13694962397097696
+    ],
+    "3": [
+     0.0,
+     0.14971625239226843
+    ],
+    "4": [
+     0.0,
+     0.14946698480469214
+    ],
+    "5": [
+     0.0,
+     0.13165015144393963
+    ],
+    "6": [
+     0.0,
+     0.1149543101396769
+    ],
+    "7": [
+     0.0,
+     0.09826841528114957
+    ],
+    "8": [
+     0.0,
+     0.06944776494224007
+    ],
+    "9": [
+     0.0,
+     0.05445739064856712
+    ],
+    "10": [
+     0.0,
+     0.03580889724310777
+    ]
    }
   },
   "primary.hr2.applicable_text.kstar_0.9": {
@@ -1474,7 +1674,7 @@
    "denominator": 2,
    "source_file": "03_derived/full_dv4/runs.csv",
    "ddof": null,
-   "label": "CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
+   "label": "CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
    "script": "02_experiments/scripts/compute_metrics.py",
    "kstar_ties_as_disagree": 5
   },
@@ -1499,7 +1699,12 @@
    "ci_formula": "percentile bootstrap over units, 10,000 resamples, default_rng(41)",
    "decision": "H-R2 NOT SUPPORTED",
    "threshold": 0.2,
-   "caveat": "statistic rests on 2 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)"
+   "caveat": "statistic rests on 2 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)",
+   "value_raw": 0.06397324699932369,
+   "ci95_raw": [
+    0.0,
+    0.12794649399864738
+   ]
   },
   "primary.hr2.all_text.P_disagree_1_ties_as_disagree": {
    "value": 0.514,
@@ -1515,7 +1720,12 @@
     0.629
    ],
    "decision": "H-R2 SUPPORTED",
-   "threshold": 0.2
+   "threshold": 0.2,
+   "value_raw": 0.514,
+   "ci95_raw": [
+    0.399,
+    0.629
+   ]
   },
   "primary.hr2.all_text.P_disagree_k": {
    "value": {
@@ -1578,6 +1788,60 @@
      0.0,
      0.0358
     ]
+   },
+   "value_raw": {
+    "1": 0.06397324699932369,
+    "2": 0.06847481198548848,
+    "3": 0.07485812619613422,
+    "4": 0.07473349240234607,
+    "5": 0.06582507572196981,
+    "6": 0.05747715506983845,
+    "7": 0.04913420764057479,
+    "8": 0.034723882471120036,
+    "9": 0.02722869532428356,
+    "10": 0.017904448621553885
+   },
+   "ci95_raw": {
+    "1": [
+     0.0,
+     0.12794649399864738
+    ],
+    "2": [
+     0.0,
+     0.13694962397097696
+    ],
+    "3": [
+     0.0,
+     0.14971625239226843
+    ],
+    "4": [
+     0.0,
+     0.14946698480469214
+    ],
+    "5": [
+     0.0,
+     0.13165015144393963
+    ],
+    "6": [
+     0.0,
+     0.1149543101396769
+    ],
+    "7": [
+     0.0,
+     0.09826841528114957
+    ],
+    "8": [
+     0.0,
+     0.06944776494224007
+    ],
+    "9": [
+     0.0,
+     0.05445739064856712
+    ],
+    "10": [
+     0.0,
+     0.03580889724310777
+    ]
    }
   },
   "primary.hr2.all_text.kstar_0.9": {
@@ -1611,7 +1875,12 @@
    "ci_formula": "percentile bootstrap over units, 10,000 resamples, default_rng(41)",
    "decision": "H-R2 NOT SUPPORTED",
    "threshold": 0.2,
-   "caveat": "statistic rests on 1 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)"
+   "caveat": "statistic rests on 1 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)",
+   "value_raw": 0.12794649399864738,
+   "ci95_raw": [
+    0.12794649399864738,
+    0.12794649399864738
+   ]
   },
   "primary.hr2.applicable.P_disagree_1_ties_as_disagree": {
    "value": 0.629,
@@ -1627,7 +1896,12 @@
     0.629
    ],
    "decision": "H-R2 SUPPORTED",
-   "threshold": 0.2
+   "threshold": 0.2,
+   "value_raw": 0.629,
+   "ci95_raw": [
+    0.629,
+    0.629
+   ]
   },
   "primary.hr2.applicable.P_disagree_k": {
    "value": {
@@ -1690,6 +1964,60 @@
      0.0358,
      0.0358
     ]
+   },
+   "value_raw": {
+    "1": 0.12794649399864738,
+    "2": 0.13694962397097696,
+    "3": 0.14971625239226843,
+    "4": 0.14946698480469214,
+    "5": 0.13165015144393963,
+    "6": 0.1149543101396769,
+    "7": 0.09826841528114957,
+    "8": 0.06944776494224007,
+    "9": 0.05445739064856712,
+    "10": 0.03580889724310777
+   },
+   "ci95_raw": {
+    "1": [
+     0.12794649399864738,
+     0.12794649399864738
+    ],
+    "2": [
+     0.13694962397097696,
+     0.13694962397097696
+    ],
+    "3": [
+     0.14971625239226843,
+     0.14971625239226843
+    ],
+    "4": [
+     0.14946698480469214,
+     0.14946698480469214
+    ],
+    "5": [
+     0.13165015144393963,
+     0.13165015144393963
+    ],
+    "6": [
+     0.1149543101396769,
+     0.1149543101396769
+    ],
+    "7": [
+     0.09826841528114957,
+     0.09826841528114957
+    ],
+    "8": [
+     0.06944776494224007,
+     0.06944776494224007
+    ],
+    "9": [
+     0.05445739064856712,
+     0.05445739064856712
+    ],
+    "10": [
+     0.03580889724310777,
+     0.03580889724310777
+    ]
    }
   },
   "primary.hr2.applicable.kstar_0.9": {
@@ -1723,7 +2051,12 @@
    "ci_formula": "percentile bootstrap over units, 10,000 resamples, default_rng(41)",
    "decision": "H-R2 NOT SUPPORTED",
    "threshold": 0.2,
-   "caveat": "statistic rests on 1 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)"
+   "caveat": "statistic rests on 1 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)",
+   "value_raw": 0.12794649399864738,
+   "ci95_raw": [
+    0.12794649399864738,
+    0.12794649399864738
+   ]
   },
   "primary.hr2.all.P_disagree_1_ties_as_disagree": {
    "value": 0.629,
@@ -1739,7 +2072,12 @@
     0.629
    ],
    "decision": "H-R2 SUPPORTED",
-   "threshold": 0.2
+   "threshold": 0.2,
+   "value_raw": 0.629,
+   "ci95_raw": [
+    0.629,
+    0.629
+   ]
   },
   "primary.hr2.all.P_disagree_k": {
    "value": {
@@ -1802,6 +2140,60 @@
      0.0358,
      0.0358
     ]
+   },
+   "value_raw": {
+    "1": 0.12794649399864738,
+    "2": 0.13694962397097696,
+    "3": 0.14971625239226843,
+    "4": 0.14946698480469214,
+    "5": 0.13165015144393963,
+    "6": 0.1149543101396769,
+    "7": 0.09826841528114957,
+    "8": 0.06944776494224007,
+    "9": 0.05445739064856712,
+    "10": 0.03580889724310777
+   },
+   "ci95_raw": {
+    "1": [
+     0.12794649399864738,
+     0.12794649399864738
+    ],
+    "2": [
+     0.13694962397097696,
+     0.13694962397097696
+    ],
+    "3": [
+     0.14971625239226843,
+     0.14971625239226843
+    ],
+    "4": [
+     0.14946698480469214,
+     0.14946698480469214
+    ],
+    "5": [
+     0.13165015144393963,
+     0.13165015144393963
+    ],
+    "6": [
+     0.1149543101396769,
+     0.1149543101396769
+    ],
+    "7": [
+     0.09826841528114957,
+     0.09826841528114957
+    ],
+    "8": [
+     0.06944776494224007,
+     0.06944776494224007
+    ],
+    "9": [
+     0.05445739064856712,
+     0.05445739064856712
+    ],
+    "10": [
+     0.03580889724310777,
+     0.03580889724310777
+    ]
    }
   },
   "primary.hr2.all.kstar_0.9": {
@@ -1827,7 +2219,9 @@
    "chi2": 2.0,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.6346
+   "p_holm": 0.6346,
+   "value_raw": 0.3678794411714422,
+   "p_holm_raw": 0.6346210157258223
   },
   "primary.logrank.applicable.sqlb-0135": {
    "value": "not computable (0 events)",
@@ -1841,7 +2235,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "primary.logrank.applicable.sqlb-0137": {
    "value": "not computable (0 events)",
@@ -1855,7 +2251,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "primary.logrank.applicable.sqlb-0158": {
    "value": "not computable (0 events)",
@@ -1869,7 +2267,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "primary.logrank.applicable.sqlb-0170": {
    "value": "not computable (0 events)",
@@ -1883,7 +2283,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "primary.logrank.applicable.sqlb-0201": {
    "value": 0.02253,
@@ -1897,7 +2299,9 @@
    "chi2": 7.586,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.06759
+   "p_holm": 0.06759,
+   "value_raw": 0.022528799820700943,
+   "p_holm_raw": 0.06758639946210283
   },
   "primary.logrank.applicable.sqlb-0308": {
    "value": "not computable (0 events)",
@@ -1911,7 +2315,9 @@
    "chi2": null,
    "df": null,
    "groups": 2,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "primary.logrank.applicable.sqlb-0309": {
    "value": 3.35e-05,
@@ -1925,7 +2331,9 @@
    "chi2": 17.208,
    "df": 1,
    "groups": 2,
-   "p_holm": 0.000134
+   "p_holm": 0.000134,
+   "value_raw": 3.3497191331823636e-05,
+   "p_holm_raw": 0.00013398876532729455
   },
   "primary.logrank.applicable.sqlb-0451": {
    "value": 0.3173,
@@ -1939,7 +2347,9 @@
    "chi2": 1.0,
    "df": 1,
    "groups": 2,
-   "p_holm": 0.6346
+   "p_holm": 0.6346,
+   "value_raw": 0.31731050786291115,
+   "p_holm_raw": 0.6346210157258223
   },
   "primary.logrank.all.sqlb-0127": {
    "value": 0.3679,
@@ -1953,7 +2363,9 @@
    "chi2": 2.0,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.7358
+   "p_holm": 0.7358,
+   "value_raw": 0.3678794411714422,
+   "p_holm_raw": 0.7357588823428844
   },
   "primary.logrank.all.sqlb-0135": {
    "value": "not computable (0 events)",
@@ -1967,7 +2379,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "primary.logrank.all.sqlb-0137": {
    "value": "not computable (0 events)",
@@ -1981,7 +2395,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "primary.logrank.all.sqlb-0158": {
    "value": "not computable (0 events)",
@@ -1995,7 +2411,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "primary.logrank.all.sqlb-0170": {
    "value": "not computable (0 events)",
@@ -2009,7 +2427,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "primary.logrank.all.sqlb-0201": {
    "value": 0.02253,
@@ -2023,7 +2443,9 @@
    "chi2": 7.586,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.06759
+   "p_holm": 0.06759,
+   "value_raw": 0.022528799820700943,
+   "p_holm_raw": 0.06758639946210283
   },
   "primary.logrank.all.sqlb-0308": {
    "value": "not computable (0 events)",
@@ -2037,7 +2459,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "primary.logrank.all.sqlb-0309": {
    "value": 4.145e-08,
@@ -2051,7 +2475,9 @@
    "chi2": 33.998,
    "df": 2,
    "groups": 3,
-   "p_holm": 1.658e-07
+   "p_holm": 1.658e-07,
+   "value_raw": 4.144918811322358e-08,
+   "p_holm_raw": 1.6579675245289432e-07
   },
   "primary.logrank.all.sqlb-0451": {
    "value": 0.3679,
@@ -2065,7 +2491,9 @@
    "chi2": 2.0,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.7358
+   "p_holm": 0.7358,
+   "value_raw": 0.3678794411714422,
+   "p_holm_raw": 0.7357588823428844
   },
   "primary.m6.applicable.gamma": {
    "value": 0.1108,
@@ -2091,7 +2519,9 @@
    "n_unique_splits": 10,
    "interpretation_paper_table1": "weak agreement",
    "paper_pdf_sha256": "38aff3ca675226ee62ae8a5080b1d08ea1d6a03ae8bfe9a583ebf05b8ddbe4e2",
-   "paper": "Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7"
+   "paper": "Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7",
+   "value_raw": 0.11075,
+   "gamma_exhaustive_crosscheck_raw": 0.11800000000000002
   },
   "primary.m6.all.gamma": {
    "value": 0.0452,
@@ -2117,7 +2547,9 @@
    "n_unique_splits": 315,
    "interpretation_paper_table1": "negligible agreement",
    "paper_pdf_sha256": "38aff3ca675226ee62ae8a5080b1d08ea1d6a03ae8bfe9a583ebf05b8ddbe4e2",
-   "paper": "Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7"
+   "paper": "Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7",
+   "value_raw": 0.04525,
+   "gamma_exhaustive_crosscheck_raw": 0.07772222222222223
   },
   "sens_orig.cell.sqlb-0127.NoREC.events": {
    "value": 0,
@@ -2142,7 +2574,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0127.TLP-AGGREGATE.events": {
    "value": 0,
@@ -2167,7 +2601,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0127.TLP-WHERE.events": {
    "value": 1,
@@ -2192,7 +2628,9 @@
    "se": 18.5,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1781.0420548439026,
+   "se_raw": 18.477919263664873
   },
   "sens_orig.cell.sqlb-0135.NoREC.events": {
    "value": 0,
@@ -2217,7 +2655,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0135.TLP-AGGREGATE.events": {
    "value": 0,
@@ -2242,7 +2682,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0135.TLP-WHERE.events": {
    "value": 0,
@@ -2267,7 +2709,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0137.NoREC.events": {
    "value": 0,
@@ -2292,7 +2736,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0137.TLP-AGGREGATE.events": {
    "value": 0,
@@ -2317,7 +2763,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0137.TLP-WHERE.events": {
    "value": 0,
@@ -2342,7 +2790,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0158.NoREC.events": {
    "value": 0,
@@ -2367,7 +2817,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0158.TLP-AGGREGATE.events": {
    "value": 0,
@@ -2392,7 +2844,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0158.TLP-WHERE.events": {
    "value": 0,
@@ -2417,7 +2871,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0170.NoREC.events": {
    "value": 0,
@@ -2442,7 +2898,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0170.TLP-AGGREGATE.events": {
    "value": 0,
@@ -2467,7 +2925,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0170.TLP-WHERE.events": {
    "value": 0,
@@ -2492,7 +2952,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0201.NoREC.events": {
    "value": 7,
@@ -2517,7 +2979,9 @@
    "se": 116.5,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1473.3255599975587,
+   "se_raw": 116.45328350704902
   },
   "sens_orig.cell.sqlb-0201.TLP-AGGREGATE.events": {
    "value": 1,
@@ -2542,7 +3006,9 @@
    "se": 78.1,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1719.859526848793,
+   "se_raw": 78.11127105004987
   },
   "sens_orig.cell.sqlb-0201.TLP-WHERE.events": {
    "value": 8,
@@ -2567,7 +3033,9 @@
    "se": 108.1,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1451.9780601859093,
+   "se_raw": 108.08641770222432
   },
   "sens_orig.cell.sqlb-0308.NoREC.events": {
    "value": 0,
@@ -2592,7 +3060,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "NOT-APPLICABLE (F1 s3.4)",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0308.TLP-AGGREGATE.events": {
    "value": 0,
@@ -2617,7 +3087,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0308.TLP-WHERE.events": {
    "value": 0,
@@ -2642,7 +3114,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0309.NoREC.events": {
    "value": 0,
@@ -2667,7 +3141,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "NOT-APPLICABLE (F1 s3.4)",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0309.TLP-AGGREGATE.events": {
    "value": 12,
@@ -2692,7 +3168,9 @@
    "se": 153.5,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1133.9593050122262,
+   "se_raw": 153.45318574108498
   },
   "sens_orig.cell.sqlb-0309.TLP-WHERE.events": {
    "value": 0,
@@ -2717,7 +3195,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0451.NoREC.events": {
    "value": 0,
@@ -2742,7 +3222,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "NOT-APPLICABLE (F1 s3.4)",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0451.TLP-AGGREGATE.events": {
    "value": 0,
@@ -2767,7 +3249,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "sens_orig.cell.sqlb-0451.TLP-WHERE.events": {
    "value": 1,
@@ -2792,7 +3276,9 @@
    "se": 57.4,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1741.118225634098,
+   "se_raw": 57.390854540189046
   },
   "sens_orig.pair.NoREC_vs_TLP-WHERE.sqlb-0127.rmst_diff_s": {
    "value": 19.0,
@@ -2806,7 +3292,10 @@
    "lo": 0.0,
    "hi": 56.9,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 18.957945156097367,
+   "lo_raw": 0.0,
+   "hi_raw": 56.87383546829233
   },
   "sens_orig.pair.NoREC_vs_TLP-WHERE.sqlb-0135.rmst_diff_s": {
    "value": 0.0,
@@ -2820,7 +3309,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.NoREC_vs_TLP-WHERE.sqlb-0137.rmst_diff_s": {
    "value": 0.0,
@@ -2834,7 +3326,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.NoREC_vs_TLP-WHERE.sqlb-0158.rmst_diff_s": {
    "value": 0.0,
@@ -2848,7 +3343,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.NoREC_vs_TLP-WHERE.sqlb-0170.rmst_diff_s": {
    "value": 0.0,
@@ -2862,7 +3360,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.NoREC_vs_TLP-WHERE.sqlb-0201.rmst_diff_s": {
    "value": 21.3,
@@ -2876,7 +3377,10 @@
    "lo": -312.5,
    "hi": 336.6,
    "significant_sign": 0,
-   "comparable_DV4_1a": true
+   "comparable_DV4_1a": true,
+   "value_raw": 21.347499811649413,
+   "lo_raw": -312.48739105701435,
+   "hi_raw": 336.59484379321316
   },
   "sens_orig.pair.NoREC_vs_TLP-WHERE.sqlb-0308.rmst_diff_s": {
    "value": 0.0,
@@ -2890,7 +3394,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.NoREC_vs_TLP-WHERE.sqlb-0309.rmst_diff_s": {
    "value": 0.0,
@@ -2904,7 +3411,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.NoREC_vs_TLP-WHERE.sqlb-0451.rmst_diff_s": {
    "value": 58.9,
@@ -2918,7 +3428,10 @@
    "lo": 0.0,
    "hi": 176.6,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 58.88177436590195,
+   "lo_raw": 0.0,
+   "hi_raw": 176.64532309770584
   },
   "sens_orig.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0127.rmst_diff_s": {
    "value": 0.0,
@@ -2932,7 +3445,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0135.rmst_diff_s": {
    "value": 0.0,
@@ -2946,7 +3462,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0137.rmst_diff_s": {
    "value": 0.0,
@@ -2960,7 +3479,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0158.rmst_diff_s": {
    "value": 0.0,
@@ -2974,7 +3496,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0170.rmst_diff_s": {
    "value": 0.0,
@@ -2988,7 +3513,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0201.rmst_diff_s": {
    "value": -246.5,
@@ -3002,7 +3530,10 @@
    "lo": -503.7,
    "hi": -21.5,
    "significant_sign": -1,
-   "comparable_DV4_1a": true
+   "comparable_DV4_1a": true,
+   "value_raw": -246.53396685123425,
+   "lo_raw": -503.72972706258287,
+   "hi_raw": -21.529323878586194
   },
   "sens_orig.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0308.rmst_diff_s": {
    "value": 0.0,
@@ -3016,7 +3547,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0309.rmst_diff_s": {
    "value": 666.0,
@@ -3030,7 +3564,10 @@
    "lo": 369.3,
    "hi": 968.2,
    "significant_sign": 1,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 666.0406949877738,
+   "lo_raw": 369.3244151300193,
+   "hi_raw": 968.2208979076145
   },
   "sens_orig.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0451.rmst_diff_s": {
    "value": 0.0,
@@ -3044,7 +3581,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0127.rmst_diff_s": {
    "value": -19.0,
@@ -3058,7 +3598,10 @@
    "lo": -56.9,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": -18.957945156097367,
+   "lo_raw": -56.87383546829233,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0135.rmst_diff_s": {
    "value": 0.0,
@@ -3072,7 +3615,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0137.rmst_diff_s": {
    "value": 0.0,
@@ -3086,7 +3632,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0158.rmst_diff_s": {
    "value": 0.0,
@@ -3100,7 +3649,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0170.rmst_diff_s": {
    "value": 0.0,
@@ -3114,7 +3666,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0201.rmst_diff_s": {
    "value": -267.9,
@@ -3128,7 +3683,10 @@
    "lo": -528.6,
    "hi": -19.9,
    "significant_sign": -1,
-   "comparable_DV4_1a": true
+   "comparable_DV4_1a": true,
+   "value_raw": -267.88146666288367,
+   "lo_raw": -528.566281645298,
+   "hi_raw": -19.861004185676393
   },
   "sens_orig.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0308.rmst_diff_s": {
    "value": 0.0,
@@ -3142,7 +3700,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "sens_orig.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0309.rmst_diff_s": {
    "value": 666.0,
@@ -3156,7 +3717,10 @@
    "lo": 369.3,
    "hi": 968.2,
    "significant_sign": 1,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 666.0406949877738,
+   "lo_raw": 369.3244151300193,
+   "hi_raw": 968.2208979076145
   },
   "sens_orig.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0451.rmst_diff_s": {
    "value": -58.9,
@@ -3170,7 +3734,10 @@
    "lo": -176.6,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": -58.88177436590195,
+   "lo_raw": -176.64532309770584,
+   "hi_raw": 0.0
   },
   "sens_orig.hr1.pair.NoREC_vs_TLP-WHERE": {
    "value": {
@@ -3251,7 +3818,7 @@
    "denominator": 2,
    "source_file": "03_derived/full_dv4/runs.csv",
    "ddof": null,
-   "label": "SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
+   "label": "SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
    "script": "02_experiments/scripts/compute_metrics.py",
    "n_pair_units": 3,
    "units": [
@@ -3265,7 +3832,12 @@
    "ci_formula": "percentile bootstrap over units, 10,000 resamples, default_rng(41)",
    "decision": "H-R2 NOT SUPPORTED",
    "threshold": 0.2,
-   "caveat": "statistic rests on 2 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)"
+   "caveat": "statistic rests on 2 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)",
+   "value_raw": 0.06704758685340206,
+   "ci95_raw": [
+    0.0,
+    0.13409517370680413
+   ]
   },
   "sens_orig.hr2.applicable_text.P_disagree_1_ties_as_disagree": {
    "value": 0.5258,
@@ -3274,14 +3846,19 @@
    "denominator": 2,
    "source_file": "03_derived/full_dv4/runs.csv",
    "ddof": null,
-   "label": "SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
+   "label": "SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
    "script": "02_experiments/scripts/compute_metrics.py",
    "ci95": [
     0.399,
     0.6525
    ],
    "decision": "H-R2 SUPPORTED",
-   "threshold": 0.2
+   "threshold": 0.2,
+   "value_raw": 0.52575,
+   "ci95_raw": [
+    0.399,
+    0.6525000000000001
+   ]
   },
   "sens_orig.hr2.applicable_text.P_disagree_k": {
    "value": {
@@ -3301,7 +3878,7 @@
    "denominator": 2,
    "source_file": "03_derived/full_dv4/runs.csv",
    "ddof": null,
-   "label": "SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
+   "label": "SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
    "script": "02_experiments/scripts/compute_metrics.py",
    "ci95": {
     "1": [
@@ -3344,6 +3921,60 @@
      0.0,
      0.0371
     ]
+   },
+   "value_raw": {
+    "1": 0.06704758685340206,
+    "2": 0.070337819022351,
+    "3": 0.07689122406864342,
+    "4": 0.07701198413728037,
+    "5": 0.06692320115285232,
+    "6": 0.05913726372589943,
+    "7": 0.05134342599071306,
+    "8": 0.03763019509637054,
+    "9": 0.028603695324283557,
+    "10": 0.018529448621553885
+   },
+   "ci95_raw": {
+    "1": [
+     0.0,
+     0.13409517370680413
+    ],
+    "2": [
+     0.0,
+     0.140675638044702
+    ],
+    "3": [
+     0.0,
+     0.15378244813728684
+    ],
+    "4": [
+     0.0,
+     0.15402396827456075
+    ],
+    "5": [
+     0.0,
+     0.13384640230570463
+    ],
+    "6": [
+     0.0,
+     0.11827452745179887
+    ],
+    "7": [
+     0.0,
+     0.10268685198142612
+    ],
+    "8": [
+     0.0,
+     0.07526039019274108
+    ],
+    "9": [
+     0.0,
+     0.057207390648567114
+    ],
+    "10": [
+     0.0,
+     0.03705889724310777
+    ]
    }
   },
   "sens_orig.hr2.applicable_text.kstar_0.9": {
@@ -3353,7 +3984,7 @@
    "denominator": 2,
    "source_file": "03_derived/full_dv4/runs.csv",
    "ddof": null,
-   "label": "SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
+   "label": "SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
    "script": "02_experiments/scripts/compute_metrics.py",
    "kstar_ties_as_disagree": 5
   },
@@ -3378,7 +4009,12 @@
    "ci_formula": "percentile bootstrap over units, 10,000 resamples, default_rng(41)",
    "decision": "H-R2 NOT SUPPORTED",
    "threshold": 0.2,
-   "caveat": "statistic rests on 2 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)"
+   "caveat": "statistic rests on 2 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)",
+   "value_raw": 0.06704758685340206,
+   "ci95_raw": [
+    0.0,
+    0.13409517370680413
+   ]
   },
   "sens_orig.hr2.all_text.P_disagree_1_ties_as_disagree": {
    "value": 0.5258,
@@ -3394,7 +4030,12 @@
     0.6525
    ],
    "decision": "H-R2 SUPPORTED",
-   "threshold": 0.2
+   "threshold": 0.2,
+   "value_raw": 0.52575,
+   "ci95_raw": [
+    0.399,
+    0.6525000000000001
+   ]
   },
   "sens_orig.hr2.all_text.P_disagree_k": {
    "value": {
@@ -3457,6 +4098,60 @@
      0.0,
      0.0371
     ]
+   },
+   "value_raw": {
+    "1": 0.06704758685340206,
+    "2": 0.070337819022351,
+    "3": 0.07689122406864342,
+    "4": 0.07701198413728037,
+    "5": 0.06692320115285232,
+    "6": 0.05913726372589943,
+    "7": 0.05134342599071306,
+    "8": 0.03763019509637054,
+    "9": 0.028603695324283557,
+    "10": 0.018529448621553885
+   },
+   "ci95_raw": {
+    "1": [
+     0.0,
+     0.13409517370680413
+    ],
+    "2": [
+     0.0,
+     0.140675638044702
+    ],
+    "3": [
+     0.0,
+     0.15378244813728684
+    ],
+    "4": [
+     0.0,
+     0.15402396827456075
+    ],
+    "5": [
+     0.0,
+     0.13384640230570463
+    ],
+    "6": [
+     0.0,
+     0.11827452745179887
+    ],
+    "7": [
+     0.0,
+     0.10268685198142612
+    ],
+    "8": [
+     0.0,
+     0.07526039019274108
+    ],
+    "9": [
+     0.0,
+     0.057207390648567114
+    ],
+    "10": [
+     0.0,
+     0.03705889724310777
+    ]
    }
   },
   "sens_orig.hr2.all_text.kstar_0.9": {
@@ -3490,7 +4185,12 @@
    "ci_formula": "percentile bootstrap over units, 10,000 resamples, default_rng(41)",
    "decision": "H-R2 NOT SUPPORTED",
    "threshold": 0.2,
-   "caveat": "statistic rests on 1 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)"
+   "caveat": "statistic rests on 1 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)",
+   "value_raw": 0.13409517370680413,
+   "ci95_raw": [
+    0.13409517370680413,
+    0.13409517370680413
+   ]
   },
   "sens_orig.hr2.applicable.P_disagree_1_ties_as_disagree": {
    "value": 0.6525,
@@ -3506,7 +4206,12 @@
     0.6525
    ],
    "decision": "H-R2 SUPPORTED",
-   "threshold": 0.2
+   "threshold": 0.2,
+   "value_raw": 0.6525000000000001,
+   "ci95_raw": [
+    0.6525000000000001,
+    0.6525000000000001
+   ]
   },
   "sens_orig.hr2.applicable.P_disagree_k": {
    "value": {
@@ -3569,6 +4274,60 @@
      0.0371,
      0.0371
     ]
+   },
+   "value_raw": {
+    "1": 0.13409517370680413,
+    "2": 0.140675638044702,
+    "3": 0.15378244813728684,
+    "4": 0.15402396827456075,
+    "5": 0.13384640230570463,
+    "6": 0.11827452745179887,
+    "7": 0.10268685198142612,
+    "8": 0.07526039019274108,
+    "9": 0.057207390648567114,
+    "10": 0.03705889724310777
+   },
+   "ci95_raw": {
+    "1": [
+     0.13409517370680413,
+     0.13409517370680413
+    ],
+    "2": [
+     0.140675638044702,
+     0.140675638044702
+    ],
+    "3": [
+     0.15378244813728684,
+     0.15378244813728684
+    ],
+    "4": [
+     0.15402396827456075,
+     0.15402396827456075
+    ],
+    "5": [
+     0.13384640230570463,
+     0.13384640230570463
+    ],
+    "6": [
+     0.11827452745179887,
+     0.11827452745179887
+    ],
+    "7": [
+     0.10268685198142612,
+     0.10268685198142612
+    ],
+    "8": [
+     0.07526039019274108,
+     0.07526039019274108
+    ],
+    "9": [
+     0.057207390648567114,
+     0.057207390648567114
+    ],
+    "10": [
+     0.03705889724310777,
+     0.03705889724310777
+    ]
    }
   },
   "sens_orig.hr2.applicable.kstar_0.9": {
@@ -3602,7 +4361,12 @@
    "ci_formula": "percentile bootstrap over units, 10,000 resamples, default_rng(41)",
    "decision": "H-R2 NOT SUPPORTED",
    "threshold": 0.2,
-   "caveat": "statistic rests on 1 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)"
+   "caveat": "statistic rests on 1 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)",
+   "value_raw": 0.13409517370680413,
+   "ci95_raw": [
+    0.13409517370680413,
+    0.13409517370680413
+   ]
   },
   "sens_orig.hr2.all.P_disagree_1_ties_as_disagree": {
    "value": 0.6525,
@@ -3618,7 +4382,12 @@
     0.6525
    ],
    "decision": "H-R2 SUPPORTED",
-   "threshold": 0.2
+   "threshold": 0.2,
+   "value_raw": 0.6525000000000001,
+   "ci95_raw": [
+    0.6525000000000001,
+    0.6525000000000001
+   ]
   },
   "sens_orig.hr2.all.P_disagree_k": {
    "value": {
@@ -3681,6 +4450,60 @@
      0.0371,
      0.0371
     ]
+   },
+   "value_raw": {
+    "1": 0.13409517370680413,
+    "2": 0.140675638044702,
+    "3": 0.15378244813728684,
+    "4": 0.15402396827456075,
+    "5": 0.13384640230570463,
+    "6": 0.11827452745179887,
+    "7": 0.10268685198142612,
+    "8": 0.07526039019274108,
+    "9": 0.057207390648567114,
+    "10": 0.03705889724310777
+   },
+   "ci95_raw": {
+    "1": [
+     0.13409517370680413,
+     0.13409517370680413
+    ],
+    "2": [
+     0.140675638044702,
+     0.140675638044702
+    ],
+    "3": [
+     0.15378244813728684,
+     0.15378244813728684
+    ],
+    "4": [
+     0.15402396827456075,
+     0.15402396827456075
+    ],
+    "5": [
+     0.13384640230570463,
+     0.13384640230570463
+    ],
+    "6": [
+     0.11827452745179887,
+     0.11827452745179887
+    ],
+    "7": [
+     0.10268685198142612,
+     0.10268685198142612
+    ],
+    "8": [
+     0.07526039019274108,
+     0.07526039019274108
+    ],
+    "9": [
+     0.057207390648567114,
+     0.057207390648567114
+    ],
+    "10": [
+     0.03705889724310777,
+     0.03705889724310777
+    ]
    }
   },
   "sens_orig.hr2.all.kstar_0.9": {
@@ -3706,7 +4529,9 @@
    "chi2": 2.0,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.6346
+   "p_holm": 0.6346,
+   "value_raw": 0.3678794411714422,
+   "p_holm_raw": 0.6346210157258223
   },
   "sens_orig.logrank.applicable.sqlb-0135": {
    "value": "not computable (0 events)",
@@ -3720,7 +4545,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "sens_orig.logrank.applicable.sqlb-0137": {
    "value": "not computable (0 events)",
@@ -3734,7 +4561,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "sens_orig.logrank.applicable.sqlb-0158": {
    "value": "not computable (0 events)",
@@ -3748,7 +4577,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "sens_orig.logrank.applicable.sqlb-0170": {
    "value": "not computable (0 events)",
@@ -3762,7 +4593,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "sens_orig.logrank.applicable.sqlb-0201": {
    "value": 0.03814,
@@ -3776,7 +4609,9 @@
    "chi2": 6.533,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.1144
+   "p_holm": 0.1144,
+   "value_raw": 0.03814251874799945,
+   "p_holm_raw": 0.11442755624399834
   },
   "sens_orig.logrank.applicable.sqlb-0308": {
    "value": "not computable (0 events)",
@@ -3790,7 +4625,9 @@
    "chi2": null,
    "df": null,
    "groups": 2,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "sens_orig.logrank.applicable.sqlb-0309": {
    "value": 3.35e-05,
@@ -3804,7 +4641,9 @@
    "chi2": 17.208,
    "df": 1,
    "groups": 2,
-   "p_holm": 0.000134
+   "p_holm": 0.000134,
+   "value_raw": 3.3497191331823636e-05,
+   "p_holm_raw": 0.00013398876532729455
   },
   "sens_orig.logrank.applicable.sqlb-0451": {
    "value": 0.3173,
@@ -3818,7 +4657,9 @@
    "chi2": 1.0,
    "df": 1,
    "groups": 2,
-   "p_holm": 0.6346
+   "p_holm": 0.6346,
+   "value_raw": 0.31731050786291115,
+   "p_holm_raw": 0.6346210157258223
   },
   "sens_orig.logrank.all.sqlb-0127": {
    "value": 0.3679,
@@ -3832,7 +4673,9 @@
    "chi2": 2.0,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.7358
+   "p_holm": 0.7358,
+   "value_raw": 0.3678794411714422,
+   "p_holm_raw": 0.7357588823428844
   },
   "sens_orig.logrank.all.sqlb-0135": {
    "value": "not computable (0 events)",
@@ -3846,7 +4689,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "sens_orig.logrank.all.sqlb-0137": {
    "value": "not computable (0 events)",
@@ -3860,7 +4705,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "sens_orig.logrank.all.sqlb-0158": {
    "value": "not computable (0 events)",
@@ -3874,7 +4721,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "sens_orig.logrank.all.sqlb-0170": {
    "value": "not computable (0 events)",
@@ -3888,7 +4737,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "sens_orig.logrank.all.sqlb-0201": {
    "value": 0.03814,
@@ -3902,7 +4753,9 @@
    "chi2": 6.533,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.1144
+   "p_holm": 0.1144,
+   "value_raw": 0.03814251874799945,
+   "p_holm_raw": 0.11442755624399834
   },
   "sens_orig.logrank.all.sqlb-0308": {
    "value": "not computable (0 events)",
@@ -3916,7 +4769,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "sens_orig.logrank.all.sqlb-0309": {
    "value": 4.145e-08,
@@ -3930,7 +4785,9 @@
    "chi2": 33.998,
    "df": 2,
    "groups": 3,
-   "p_holm": 1.658e-07
+   "p_holm": 1.658e-07,
+   "value_raw": 4.144918811322358e-08,
+   "p_holm_raw": 1.6579675245289432e-07
   },
   "sens_orig.logrank.all.sqlb-0451": {
    "value": 0.3679,
@@ -3944,7 +4801,9 @@
    "chi2": 2.0,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.7358
+   "p_holm": 0.7358,
+   "value_raw": 0.3678794411714422,
+   "p_holm_raw": 0.7357588823428844
   },
   "sens_orig.m6.applicable.gamma": {
    "value": 0.1108,
@@ -3970,7 +4829,9 @@
    "n_unique_splits": 10,
    "interpretation_paper_table1": "weak agreement",
    "paper_pdf_sha256": "38aff3ca675226ee62ae8a5080b1d08ea1d6a03ae8bfe9a583ebf05b8ddbe4e2",
-   "paper": "Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7"
+   "paper": "Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7",
+   "value_raw": 0.11075,
+   "gamma_exhaustive_crosscheck_raw": 0.11800000000000002
   },
   "sens_orig.m6.all.gamma": {
    "value": 0.0452,
@@ -3996,7 +4857,9 @@
    "n_unique_splits": 315,
    "interpretation_paper_table1": "negligible agreement",
    "paper_pdf_sha256": "38aff3ca675226ee62ae8a5080b1d08ea1d6a03ae8bfe9a583ebf05b8ddbe4e2",
-   "paper": "Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7"
+   "paper": "Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7",
+   "value_raw": 0.04525,
+   "gamma_exhaustive_crosscheck_raw": 0.07772222222222223
   },
   "expl_nohang.cell.sqlb-0127.NoREC.events": {
    "value": 0,
@@ -4021,7 +4884,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0127.TLP-AGGREGATE.events": {
    "value": 0,
@@ -4046,7 +4911,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 5
+   "reruns_used": 5,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0127.TLP-WHERE.events": {
    "value": 1,
@@ -4071,7 +4938,9 @@
    "se": 18.5,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 3
+   "reruns_used": 3,
+   "value_raw": 1781.0420548439026,
+   "se_raw": 18.477919263664873
   },
   "expl_nohang.cell.sqlb-0135.NoREC.events": {
    "value": 0,
@@ -4096,7 +4965,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 1
+   "reruns_used": 1,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0135.TLP-AGGREGATE.events": {
    "value": 0,
@@ -4121,7 +4992,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 6
+   "reruns_used": 6,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0135.TLP-WHERE.events": {
    "value": 0,
@@ -4146,7 +5019,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 2
+   "reruns_used": 2,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0137.NoREC.events": {
    "value": 0,
@@ -4171,7 +5046,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 0
+   "reruns_used": 0,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0137.TLP-AGGREGATE.events": {
    "value": 0,
@@ -4196,7 +5073,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 6
+   "reruns_used": 6,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0137.TLP-WHERE.events": {
    "value": 0,
@@ -4221,7 +5100,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 3
+   "reruns_used": 3,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0158.NoREC.events": {
    "value": 0,
@@ -4246,7 +5127,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 4
+   "reruns_used": 4,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0158.TLP-AGGREGATE.events": {
    "value": 0,
@@ -4271,7 +5154,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 5
+   "reruns_used": 5,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0158.TLP-WHERE.events": {
    "value": 0,
@@ -4296,7 +5181,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 6
+   "reruns_used": 6,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0170.NoREC.events": {
    "value": 0,
@@ -4321,7 +5208,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 4
+   "reruns_used": 4,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0170.TLP-AGGREGATE.events": {
    "value": 0,
@@ -4346,7 +5235,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 6
+   "reruns_used": 6,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0170.TLP-WHERE.events": {
    "value": 0,
@@ -4371,7 +5262,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0201.NoREC.events": {
    "value": 7,
@@ -4396,7 +5289,9 @@
    "se": 116.5,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1473.3255599975587,
+   "se_raw": 116.45328350704902
   },
   "expl_nohang.cell.sqlb-0201.TLP-AGGREGATE.events": {
    "value": 1,
@@ -4421,7 +5316,9 @@
    "se": 78.1,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1719.859526848793,
+   "se_raw": 78.11127105004987
   },
   "expl_nohang.cell.sqlb-0201.TLP-WHERE.events": {
    "value": 9,
@@ -4446,7 +5343,9 @@
    "se": 107.4,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 9
+   "reruns_used": 9,
+   "value_raw": 1442.3940524101258,
+   "se_raw": 107.38343429386022
   },
   "expl_nohang.cell.sqlb-0308.NoREC.events": {
    "value": 0,
@@ -4471,7 +5370,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "NOT-APPLICABLE (F1 s3.4)",
-   "reruns_used": 7
+   "reruns_used": 7,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0308.TLP-AGGREGATE.events": {
    "value": 0,
@@ -4496,7 +5397,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 8
+   "reruns_used": 8,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0308.TLP-WHERE.events": {
    "value": 0,
@@ -4521,7 +5424,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 13
+   "reruns_used": 13,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0309.NoREC.events": {
    "value": 0,
@@ -4546,7 +5451,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "NOT-APPLICABLE (F1 s3.4)",
-   "reruns_used": 6
+   "reruns_used": 6,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0309.TLP-AGGREGATE.events": {
    "value": 12,
@@ -4571,7 +5478,9 @@
    "se": 153.5,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 6
+   "reruns_used": 6,
+   "value_raw": 1133.9593050122262,
+   "se_raw": 153.45318574108498
   },
   "expl_nohang.cell.sqlb-0309.TLP-WHERE.events": {
    "value": 0,
@@ -4596,7 +5505,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 11
+   "reruns_used": 11,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0451.NoREC.events": {
    "value": 0,
@@ -4621,7 +5532,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "NOT-APPLICABLE (F1 s3.4)",
-   "reruns_used": 6
+   "reruns_used": 6,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0451.TLP-AGGREGATE.events": {
    "value": 0,
@@ -4646,7 +5559,9 @@
    "se": 0.0,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 9
+   "reruns_used": 9,
+   "value_raw": 1800.0,
+   "se_raw": 0.0
   },
   "expl_nohang.cell.sqlb-0451.TLP-WHERE.events": {
    "value": 1,
@@ -4671,7 +5586,9 @@
    "se": 57.4,
    "se_formula": "Klein-Moeschberger (survival.rmst)",
    "applicability": "APPLICABLE",
-   "reruns_used": 11
+   "reruns_used": 11,
+   "value_raw": 1741.118225634098,
+   "se_raw": 57.390854540189046
   },
   "expl_nohang.pair.NoREC_vs_TLP-WHERE.sqlb-0127.rmst_diff_s": {
    "value": 19.0,
@@ -4685,7 +5602,10 @@
    "lo": 0.0,
    "hi": 56.9,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 18.957945156097367,
+   "lo_raw": 0.0,
+   "hi_raw": 56.87383546829233
   },
   "expl_nohang.pair.NoREC_vs_TLP-WHERE.sqlb-0135.rmst_diff_s": {
    "value": 0.0,
@@ -4699,7 +5619,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.NoREC_vs_TLP-WHERE.sqlb-0137.rmst_diff_s": {
    "value": 0.0,
@@ -4713,7 +5636,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.NoREC_vs_TLP-WHERE.sqlb-0158.rmst_diff_s": {
    "value": 0.0,
@@ -4727,7 +5653,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.NoREC_vs_TLP-WHERE.sqlb-0170.rmst_diff_s": {
    "value": 0.0,
@@ -4741,7 +5670,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.NoREC_vs_TLP-WHERE.sqlb-0201.rmst_diff_s": {
    "value": 30.9,
@@ -4755,7 +5687,10 @@
    "lo": -303.6,
    "hi": 345.3,
    "significant_sign": 0,
-   "comparable_DV4_1a": true
+   "comparable_DV4_1a": true,
+   "value_raw": 30.93150758743286,
+   "lo_raw": -303.5986731061339,
+   "hi_raw": 345.3443864703177
   },
   "expl_nohang.pair.NoREC_vs_TLP-WHERE.sqlb-0308.rmst_diff_s": {
    "value": 0.0,
@@ -4769,7 +5704,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.NoREC_vs_TLP-WHERE.sqlb-0309.rmst_diff_s": {
    "value": 0.0,
@@ -4783,7 +5721,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.NoREC_vs_TLP-WHERE.sqlb-0451.rmst_diff_s": {
    "value": 58.9,
@@ -4797,7 +5738,10 @@
    "lo": 0.0,
    "hi": 176.6,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 58.88177436590195,
+   "lo_raw": 0.0,
+   "hi_raw": 176.64532309770584
   },
   "expl_nohang.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0127.rmst_diff_s": {
    "value": 0.0,
@@ -4811,7 +5755,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0135.rmst_diff_s": {
    "value": 0.0,
@@ -4825,7 +5772,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0137.rmst_diff_s": {
    "value": 0.0,
@@ -4839,7 +5789,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0158.rmst_diff_s": {
    "value": 0.0,
@@ -4853,7 +5806,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0170.rmst_diff_s": {
    "value": 0.0,
@@ -4867,7 +5823,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0201.rmst_diff_s": {
    "value": -246.5,
@@ -4881,7 +5840,10 @@
    "lo": -503.7,
    "hi": -21.5,
    "significant_sign": -1,
-   "comparable_DV4_1a": true
+   "comparable_DV4_1a": true,
+   "value_raw": -246.53396685123425,
+   "lo_raw": -503.72972706258287,
+   "hi_raw": -21.529323878586194
   },
   "expl_nohang.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0308.rmst_diff_s": {
    "value": 0.0,
@@ -4895,7 +5857,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0309.rmst_diff_s": {
    "value": 666.0,
@@ -4909,7 +5874,10 @@
    "lo": 369.3,
    "hi": 968.2,
    "significant_sign": 1,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 666.0406949877738,
+   "lo_raw": 369.3244151300193,
+   "hi_raw": 968.2208979076145
   },
   "expl_nohang.pair.NoREC_vs_TLP-AGGREGATE.sqlb-0451.rmst_diff_s": {
    "value": 0.0,
@@ -4923,7 +5891,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0127.rmst_diff_s": {
    "value": -19.0,
@@ -4937,7 +5908,10 @@
    "lo": -56.9,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": -18.957945156097367,
+   "lo_raw": -56.87383546829233,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0135.rmst_diff_s": {
    "value": 0.0,
@@ -4951,7 +5925,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0137.rmst_diff_s": {
    "value": 0.0,
@@ -4965,7 +5942,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0158.rmst_diff_s": {
    "value": 0.0,
@@ -4979,7 +5959,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0170.rmst_diff_s": {
    "value": 0.0,
@@ -4993,7 +5976,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0201.rmst_diff_s": {
    "value": -277.5,
@@ -5007,7 +5993,10 @@
    "lo": -536.7,
    "hi": -31.6,
    "significant_sign": -1,
-   "comparable_DV4_1a": true
+   "comparable_DV4_1a": true,
+   "value_raw": -277.4654744386671,
+   "lo_raw": -536.7312168848515,
+   "hi_raw": -31.610305216610698
   },
   "expl_nohang.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0308.rmst_diff_s": {
    "value": 0.0,
@@ -5021,7 +6010,10 @@
    "lo": 0.0,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 0.0,
+   "lo_raw": 0.0,
+   "hi_raw": 0.0
   },
   "expl_nohang.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0309.rmst_diff_s": {
    "value": 666.0,
@@ -5035,7 +6027,10 @@
    "lo": 369.3,
    "hi": 968.2,
    "significant_sign": 1,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": 666.0406949877738,
+   "lo_raw": 369.3244151300193,
+   "hi_raw": 968.2208979076145
   },
   "expl_nohang.pair.TLP-WHERE_vs_TLP-AGGREGATE.sqlb-0451.rmst_diff_s": {
    "value": -58.9,
@@ -5049,7 +6044,10 @@
    "lo": -176.6,
    "hi": 0.0,
    "significant_sign": 0,
-   "comparable_DV4_1a": false
+   "comparable_DV4_1a": false,
+   "value_raw": -58.88177436590195,
+   "lo_raw": -176.64532309770584,
+   "hi_raw": 0.0
   },
   "expl_nohang.hr1.pair.NoREC_vs_TLP-WHERE": {
    "value": {
@@ -5130,7 +6128,7 @@
    "denominator": 2,
    "source_file": "03_derived/full_dv4/runs.csv",
    "ddof": null,
-   "label": "EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
+   "label": "EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
    "script": "02_experiments/scripts/compute_metrics.py",
    "n_pair_units": 3,
    "units": [
@@ -5144,7 +6142,12 @@
    "ci_formula": "percentile bootstrap over units, 10,000 resamples, default_rng(41)",
    "decision": "H-R2 NOT SUPPORTED",
    "threshold": 0.2,
-   "caveat": "statistic rests on 2 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)"
+   "caveat": "statistic rests on 2 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)",
+   "value_raw": 0.06397324699932369,
+   "ci95_raw": [
+    0.0,
+    0.12794649399864738
+   ]
   },
   "expl_nohang.hr2.applicable_text.P_disagree_1_ties_as_disagree": {
    "value": 0.514,
@@ -5153,14 +6156,19 @@
    "denominator": 2,
    "source_file": "03_derived/full_dv4/runs.csv",
    "ddof": null,
-   "label": "EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
+   "label": "EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
    "script": "02_experiments/scripts/compute_metrics.py",
    "ci95": [
     0.399,
     0.629
    ],
    "decision": "H-R2 SUPPORTED",
-   "threshold": 0.2
+   "threshold": 0.2,
+   "value_raw": 0.514,
+   "ci95_raw": [
+    0.399,
+    0.629
+   ]
   },
   "expl_nohang.hr2.applicable_text.P_disagree_k": {
    "value": {
@@ -5180,7 +6188,7 @@
    "denominator": 2,
    "source_file": "03_derived/full_dv4/runs.csv",
    "ddof": null,
-   "label": "EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
+   "label": "EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
    "script": "02_experiments/scripts/compute_metrics.py",
    "ci95": {
     "1": [
@@ -5223,6 +6231,60 @@
      0.0,
      0.0358
     ]
+   },
+   "value_raw": {
+    "1": 0.06397324699932369,
+    "2": 0.06847481198548848,
+    "3": 0.07485812619613422,
+    "4": 0.07473349240234607,
+    "5": 0.06582507572196981,
+    "6": 0.05747715506983845,
+    "7": 0.04913420764057479,
+    "8": 0.034723882471120036,
+    "9": 0.02722869532428356,
+    "10": 0.017904448621553885
+   },
+   "ci95_raw": {
+    "1": [
+     0.0,
+     0.12794649399864738
+    ],
+    "2": [
+     0.0,
+     0.13694962397097696
+    ],
+    "3": [
+     0.0,
+     0.14971625239226843
+    ],
+    "4": [
+     0.0,
+     0.14946698480469214
+    ],
+    "5": [
+     0.0,
+     0.13165015144393963
+    ],
+    "6": [
+     0.0,
+     0.1149543101396769
+    ],
+    "7": [
+     0.0,
+     0.09826841528114957
+    ],
+    "8": [
+     0.0,
+     0.06944776494224007
+    ],
+    "9": [
+     0.0,
+     0.05445739064856712
+    ],
+    "10": [
+     0.0,
+     0.03580889724310777
+    ]
    }
   },
   "expl_nohang.hr2.applicable_text.kstar_0.9": {
@@ -5232,7 +6294,7 @@
    "denominator": 2,
    "source_file": "03_derived/full_dv4/runs.csv",
    "ddof": null,
-   "label": "EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
+   "label": "EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)",
    "script": "02_experiments/scripts/compute_metrics.py",
    "kstar_ties_as_disagree": 5
   },
@@ -5257,7 +6319,12 @@
    "ci_formula": "percentile bootstrap over units, 10,000 resamples, default_rng(41)",
    "decision": "H-R2 NOT SUPPORTED",
    "threshold": 0.2,
-   "caveat": "statistic rests on 2 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)"
+   "caveat": "statistic rests on 2 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)",
+   "value_raw": 0.06397324699932369,
+   "ci95_raw": [
+    0.0,
+    0.12794649399864738
+   ]
   },
   "expl_nohang.hr2.all_text.P_disagree_1_ties_as_disagree": {
    "value": 0.514,
@@ -5273,7 +6340,12 @@
     0.629
    ],
    "decision": "H-R2 SUPPORTED",
-   "threshold": 0.2
+   "threshold": 0.2,
+   "value_raw": 0.514,
+   "ci95_raw": [
+    0.399,
+    0.629
+   ]
   },
   "expl_nohang.hr2.all_text.P_disagree_k": {
    "value": {
@@ -5336,6 +6408,60 @@
      0.0,
      0.0358
     ]
+   },
+   "value_raw": {
+    "1": 0.06397324699932369,
+    "2": 0.06847481198548848,
+    "3": 0.07485812619613422,
+    "4": 0.07473349240234607,
+    "5": 0.06582507572196981,
+    "6": 0.05747715506983845,
+    "7": 0.04913420764057479,
+    "8": 0.034723882471120036,
+    "9": 0.02722869532428356,
+    "10": 0.017904448621553885
+   },
+   "ci95_raw": {
+    "1": [
+     0.0,
+     0.12794649399864738
+    ],
+    "2": [
+     0.0,
+     0.13694962397097696
+    ],
+    "3": [
+     0.0,
+     0.14971625239226843
+    ],
+    "4": [
+     0.0,
+     0.14946698480469214
+    ],
+    "5": [
+     0.0,
+     0.13165015144393963
+    ],
+    "6": [
+     0.0,
+     0.1149543101396769
+    ],
+    "7": [
+     0.0,
+     0.09826841528114957
+    ],
+    "8": [
+     0.0,
+     0.06944776494224007
+    ],
+    "9": [
+     0.0,
+     0.05445739064856712
+    ],
+    "10": [
+     0.0,
+     0.03580889724310777
+    ]
    }
   },
   "expl_nohang.hr2.all_text.kstar_0.9": {
@@ -5369,7 +6495,12 @@
    "ci_formula": "percentile bootstrap over units, 10,000 resamples, default_rng(41)",
    "decision": "H-R2 NOT SUPPORTED",
    "threshold": 0.2,
-   "caveat": "statistic rests on 1 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)"
+   "caveat": "statistic rests on 1 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)",
+   "value_raw": 0.12794649399864738,
+   "ci95_raw": [
+    0.12794649399864738,
+    0.12794649399864738
+   ]
   },
   "expl_nohang.hr2.applicable.P_disagree_1_ties_as_disagree": {
    "value": 0.629,
@@ -5385,7 +6516,12 @@
     0.629
    ],
    "decision": "H-R2 SUPPORTED",
-   "threshold": 0.2
+   "threshold": 0.2,
+   "value_raw": 0.629,
+   "ci95_raw": [
+    0.629,
+    0.629
+   ]
   },
   "expl_nohang.hr2.applicable.P_disagree_k": {
    "value": {
@@ -5448,6 +6584,60 @@
      0.0358,
      0.0358
     ]
+   },
+   "value_raw": {
+    "1": 0.12794649399864738,
+    "2": 0.13694962397097696,
+    "3": 0.14971625239226843,
+    "4": 0.14946698480469214,
+    "5": 0.13165015144393963,
+    "6": 0.1149543101396769,
+    "7": 0.09826841528114957,
+    "8": 0.06944776494224007,
+    "9": 0.05445739064856712,
+    "10": 0.03580889724310777
+   },
+   "ci95_raw": {
+    "1": [
+     0.12794649399864738,
+     0.12794649399864738
+    ],
+    "2": [
+     0.13694962397097696,
+     0.13694962397097696
+    ],
+    "3": [
+     0.14971625239226843,
+     0.14971625239226843
+    ],
+    "4": [
+     0.14946698480469214,
+     0.14946698480469214
+    ],
+    "5": [
+     0.13165015144393963,
+     0.13165015144393963
+    ],
+    "6": [
+     0.1149543101396769,
+     0.1149543101396769
+    ],
+    "7": [
+     0.09826841528114957,
+     0.09826841528114957
+    ],
+    "8": [
+     0.06944776494224007,
+     0.06944776494224007
+    ],
+    "9": [
+     0.05445739064856712,
+     0.05445739064856712
+    ],
+    "10": [
+     0.03580889724310777,
+     0.03580889724310777
+    ]
    }
   },
   "expl_nohang.hr2.applicable.kstar_0.9": {
@@ -5481,7 +6671,12 @@
    "ci_formula": "percentile bootstrap over units, 10,000 resamples, default_rng(41)",
    "decision": "H-R2 NOT SUPPORTED",
    "threshold": 0.2,
-   "caveat": "statistic rests on 1 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)"
+   "caveat": "statistic rests on 1 unit(s): the bootstrap over units is degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)",
+   "value_raw": 0.12794649399864738,
+   "ci95_raw": [
+    0.12794649399864738,
+    0.12794649399864738
+   ]
   },
   "expl_nohang.hr2.all.P_disagree_1_ties_as_disagree": {
    "value": 0.629,
@@ -5497,7 +6692,12 @@
     0.629
    ],
    "decision": "H-R2 SUPPORTED",
-   "threshold": 0.2
+   "threshold": 0.2,
+   "value_raw": 0.629,
+   "ci95_raw": [
+    0.629,
+    0.629
+   ]
   },
   "expl_nohang.hr2.all.P_disagree_k": {
    "value": {
@@ -5560,6 +6760,60 @@
      0.0358,
      0.0358
     ]
+   },
+   "value_raw": {
+    "1": 0.12794649399864738,
+    "2": 0.13694962397097696,
+    "3": 0.14971625239226843,
+    "4": 0.14946698480469214,
+    "5": 0.13165015144393963,
+    "6": 0.1149543101396769,
+    "7": 0.09826841528114957,
+    "8": 0.06944776494224007,
+    "9": 0.05445739064856712,
+    "10": 0.03580889724310777
+   },
+   "ci95_raw": {
+    "1": [
+     0.12794649399864738,
+     0.12794649399864738
+    ],
+    "2": [
+     0.13694962397097696,
+     0.13694962397097696
+    ],
+    "3": [
+     0.14971625239226843,
+     0.14971625239226843
+    ],
+    "4": [
+     0.14946698480469214,
+     0.14946698480469214
+    ],
+    "5": [
+     0.13165015144393963,
+     0.13165015144393963
+    ],
+    "6": [
+     0.1149543101396769,
+     0.1149543101396769
+    ],
+    "7": [
+     0.09826841528114957,
+     0.09826841528114957
+    ],
+    "8": [
+     0.06944776494224007,
+     0.06944776494224007
+    ],
+    "9": [
+     0.05445739064856712,
+     0.05445739064856712
+    ],
+    "10": [
+     0.03580889724310777,
+     0.03580889724310777
+    ]
    }
   },
   "expl_nohang.hr2.all.kstar_0.9": {
@@ -5585,7 +6839,9 @@
    "chi2": 2.0,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.6346
+   "p_holm": 0.6346,
+   "value_raw": 0.3678794411714422,
+   "p_holm_raw": 0.6346210157258223
   },
   "expl_nohang.logrank.applicable.sqlb-0135": {
    "value": "not computable (0 events)",
@@ -5599,7 +6855,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "expl_nohang.logrank.applicable.sqlb-0137": {
    "value": "not computable (0 events)",
@@ -5613,7 +6871,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "expl_nohang.logrank.applicable.sqlb-0158": {
    "value": "not computable (0 events)",
@@ -5627,7 +6887,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "expl_nohang.logrank.applicable.sqlb-0170": {
    "value": "not computable (0 events)",
@@ -5641,7 +6903,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "expl_nohang.logrank.applicable.sqlb-0201": {
    "value": 0.02253,
@@ -5655,7 +6919,9 @@
    "chi2": 7.586,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.06759
+   "p_holm": 0.06759,
+   "value_raw": 0.022528799820700943,
+   "p_holm_raw": 0.06758639946210283
   },
   "expl_nohang.logrank.applicable.sqlb-0308": {
    "value": "not computable (0 events)",
@@ -5669,7 +6935,9 @@
    "chi2": null,
    "df": null,
    "groups": 2,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "expl_nohang.logrank.applicable.sqlb-0309": {
    "value": 3.35e-05,
@@ -5683,7 +6951,9 @@
    "chi2": 17.208,
    "df": 1,
    "groups": 2,
-   "p_holm": 0.000134
+   "p_holm": 0.000134,
+   "value_raw": 3.3497191331823636e-05,
+   "p_holm_raw": 0.00013398876532729455
   },
   "expl_nohang.logrank.applicable.sqlb-0451": {
    "value": 0.3173,
@@ -5697,7 +6967,9 @@
    "chi2": 1.0,
    "df": 1,
    "groups": 2,
-   "p_holm": 0.6346
+   "p_holm": 0.6346,
+   "value_raw": 0.31731050786291115,
+   "p_holm_raw": 0.6346210157258223
   },
   "expl_nohang.logrank.all.sqlb-0127": {
    "value": 0.3679,
@@ -5711,7 +6983,9 @@
    "chi2": 2.0,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.7358
+   "p_holm": 0.7358,
+   "value_raw": 0.3678794411714422,
+   "p_holm_raw": 0.7357588823428844
   },
   "expl_nohang.logrank.all.sqlb-0135": {
    "value": "not computable (0 events)",
@@ -5725,7 +6999,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "expl_nohang.logrank.all.sqlb-0137": {
    "value": "not computable (0 events)",
@@ -5739,7 +7015,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "expl_nohang.logrank.all.sqlb-0158": {
    "value": "not computable (0 events)",
@@ -5753,7 +7031,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "expl_nohang.logrank.all.sqlb-0170": {
    "value": "not computable (0 events)",
@@ -5767,7 +7047,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "expl_nohang.logrank.all.sqlb-0201": {
    "value": 0.02253,
@@ -5781,7 +7063,9 @@
    "chi2": 7.586,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.06759
+   "p_holm": 0.06759,
+   "value_raw": 0.022528799820700943,
+   "p_holm_raw": 0.06758639946210283
   },
   "expl_nohang.logrank.all.sqlb-0308": {
    "value": "not computable (0 events)",
@@ -5795,7 +7079,9 @@
    "chi2": null,
    "df": null,
    "groups": 3,
-   "p_holm": null
+   "p_holm": null,
+   "value_raw": "not computable (0 events)",
+   "p_holm_raw": null
   },
   "expl_nohang.logrank.all.sqlb-0309": {
    "value": 4.145e-08,
@@ -5809,7 +7095,9 @@
    "chi2": 33.998,
    "df": 2,
    "groups": 3,
-   "p_holm": 1.658e-07
+   "p_holm": 1.658e-07,
+   "value_raw": 4.144918811322358e-08,
+   "p_holm_raw": 1.6579675245289432e-07
   },
   "expl_nohang.logrank.all.sqlb-0451": {
    "value": 0.3679,
@@ -5823,7 +7111,9 @@
    "chi2": 2.0,
    "df": 2,
    "groups": 3,
-   "p_holm": 0.7358
+   "p_holm": 0.7358,
+   "value_raw": 0.3678794411714422,
+   "p_holm_raw": 0.7357588823428844
   },
   "expl_nohang.m6.applicable.gamma": {
    "value": 0.1108,
@@ -5849,7 +7139,9 @@
    "n_unique_splits": 10,
    "interpretation_paper_table1": "weak agreement",
    "paper_pdf_sha256": "38aff3ca675226ee62ae8a5080b1d08ea1d6a03ae8bfe9a583ebf05b8ddbe4e2",
-   "paper": "Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7"
+   "paper": "Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7",
+   "value_raw": 0.11075,
+   "gamma_exhaustive_crosscheck_raw": 0.11800000000000002
   },
   "expl_nohang.m6.all.gamma": {
    "value": 0.0452,
@@ -5875,7 +7167,9 @@
    "n_unique_splits": 315,
    "interpretation_paper_table1": "negligible agreement",
    "paper_pdf_sha256": "38aff3ca675226ee62ae8a5080b1d08ea1d6a03ae8bfe9a583ebf05b8ddbe4e2",
-   "paper": "Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7"
+   "paper": "Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7",
+   "value_raw": 0.04525,
+   "gamma_exhaustive_crosscheck_raw": 0.07772222222222223
   }
  }
 }

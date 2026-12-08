@@ -8,6 +8,9 @@ then build_tables.py <out_dir> and generate_figures.py <out_dir>.   One process,
 
 extract refuses to run unless <out_dir>/checksum_verification.json (full_dv4_verify_checksums.py) is PASS for 27/27.
 Event/time per run = full_dv4_analyze.read_cell (the pre-data, dry-run-validated reader), called with do_judge=False.
+Time reference (v1.1): SQLancer stamps are read at the fixed recording offset UTC+07:00 (event_time.py); the zone of the
+analysing machine is never read. Rounding (v1.1): every rounded field/column <f> has an unrounded companion <f>_raw;
+build_tables.py and generate_figures.py format from the _raw values (one rounding). metrics.json holds no timing.
 raw/_quarantine*/ and raw/_aborted*/ are never opened.
 
 Datasets (DEVIATIONS DV4 item 3, "Action")
@@ -19,7 +22,7 @@ Datasets (DEVIATIONS DV4 item 3, "Action")
                windows with 0 queries/s, i.e. the SUT/JVM stopped executing queries until the run end).
 Scopes for H-R2 / k*
 Scopes ruled by DEVIATIONS DV5 item 2 (the frozen TEXT governs)
-  applicable_text  REGISTERED PRIMARY: pair-units with a significant reference order, both cells APPLICABLE.
+  applicable_text  PRE-SPECIFIED PRIMARY: pair-units with a significant reference order, both cells APPLICABLE.
   all_text         LOCKED all-cells sensitivity: every pair-unit with a significant reference order.
   applicable / all SENSITIVITY: the same with the ">= 1 event each" filter that exists only in the pre-data script
                    full_dv4_analyze.py (not in the text of prereg s3 / DV4 1(e)).
@@ -61,6 +64,11 @@ PAPER_SHA256 = None
 
 def rel(p):
     return os.path.relpath(p, EXP).replace(os.sep, "/")
+
+
+def raw(x):
+    """csv form of an unrounded value: shortest repr that round-trips; '' for a missing / NaN value."""
+    return "" if x is None or (isinstance(x, float) and np.isnan(x)) else repr(float(x))
 
 
 # ----------------------------------------------------------------------------------------------------------- extract
@@ -434,14 +442,15 @@ def analyze(out):
                 src=c["src"], applicability=c["status"])
             put(cid + ".rmst_s", round(c["rmst"], 1), "RMST(KM, tau = 1800 s) of the 20 runs", dlabel, src=c["src"],
                 se=round(c["se"], 1), se_formula="Klein-Moeschberger (survival.rmst)", applicability=c["status"],
-                reruns_used=c["n_rerun_used"])
+                reruns_used=c["n_rerun_used"], value_raw=float(c["rmst"]), se_raw=float(c["se"]))
             tabs["cells"].append(dict(dataset=ds, unit=c["unit"], oracle=c["oracle"], status=c["status"], n=20,
                                       events=c["events"], rmst_s=round(c["rmst"], 1), se_s=round(c["se"], 1),
                                       km_median_s="" if np.isnan(c["median"]) else c["median"],
                                       reruns_used=c["n_rerun_used"],
                                       note="applicable, not rediscovered at tau" if c["status"] == "APPLICABLE" and
                                       c["events"] == 0 else ("NOT-APPLICABLE: never an order/flip/reference (DV4 1c)"
-                                                             if c["status"] != "APPLICABLE" else ""), label=dlabel))
+                                                             if c["status"] != "APPLICABLE" else ""), label=dlabel,
+                                      rmst_s_raw=raw(c["rmst"]), se_s_raw=raw(c["se"])))
             if ds == "primary":
                 for row in km.itertuples():
                     tabs["km"].append(dict(unit=c["unit"], oracle=c["oracle"], time_s=row.time, n_risk=row.n_risk,
@@ -486,7 +495,8 @@ def analyze(out):
             lbl = dlabel if p["both_applicable"] else dlabel + " - NOT-APPLICABLE pair: descriptive only (DV4 1c)"
             put(pid + ".rmst_diff_s", round(p["diff"], 1), "RMST(o1) - RMST(o2); 95 % paired percentile bootstrap, "
                 "10,000 resamples of seed index, default_rng(41)", lbl, lo=round(p["lo"], 1), hi=round(p["hi"], 1),
-                significant_sign=p["sig"], comparable_DV4_1a=p["comparable"])
+                significant_sign=p["sig"], comparable_DV4_1a=p["comparable"], value_raw=p["diff"], lo_raw=p["lo"],
+                hi_raw=p["hi"])
             tabs["pairs"].append(dict(
                 dataset=ds, pair=f"{p['o1']} vs {p['o2']}", unit=p["unit"], both_applicable=p["both_applicable"],
                 both_events=p["both_events"], comparable=p["comparable"], rmst_diff_s=round(p["diff"], 1),
@@ -497,7 +507,11 @@ def analyze(out):
                 logrank_p_holm="" if p.get("holm") is None else f"{p['holm']:.4g}",
                 p_disagree_1="" if "pk" not in p or np.isnan(p["pk"][0][0]) else round(p["pk"][0][0], 4),
                 p_disagree_1_ties_as_disagree="" if "pk" not in p else round(p["pk"][0][1], 4),
-                tie_share_k1="" if "pk" not in p else round(p["pk"][0][2], 4), label=dlabel))
+                tie_share_k1="" if "pk" not in p else round(p["pk"][0][2], 4), label=dlabel,
+                rmst_diff_s_raw=raw(p["diff"]), lo95_raw=raw(p["lo"]), hi95_raw=raw(p["hi"]),
+                logrank_p_raw="" if not p["lr"] else raw(p["lr"][2]), logrank_p_holm_raw=raw(p.get("holm")),
+                p_disagree_1_raw="" if "pk" not in p else raw(p["pk"][0][0]),
+                p_disagree_1_ties_as_disagree_raw="" if "pk" not in p else raw(p["pk"][0][1])))
         # ---- H-R1 (DV4 1(a), 1(d))
         n_eval = n_flip = 0
         for o1, o2 in PAIRS:
@@ -517,13 +531,13 @@ def analyze(out):
             m5 = n_flip / n_eval
             put(f"{ds}.hr1.M5", round(m5, 4), "evaluable pairs with a significant order in both directions / "
                 "evaluable pairs; H-R1 supported iff M5 >= 0.30", dlabel, n_flip, n_eval,
-                decision="H-R1 SUPPORTED" if m5 >= 0.30 else "H-R1 NOT SUPPORTED", threshold=0.30)
+                decision="H-R1 SUPPORTED" if m5 >= 0.30 else "H-R1 NOT SUPPORTED", threshold=0.30, value_raw=m5)
         else:
             put(f"{ds}.hr1.M5", "not testable", "DV4 1(d): fewer than 2 of 3 pairs evaluable", dlabel, n_flip, n_eval,
                 decision="H-R1 NOT TESTABLE")
         # ---- H-R2 / P_disagree(k) / k*
         scopes = {
-            "applicable_text": (lambda p: p["both_applicable"], "REGISTERED PRIMARY scope (text of prereg s3 + DV4 "
+            "applicable_text": (lambda p: p["both_applicable"], "PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 "
                                 "1(e); DV5 item 2)"),
             "all_text": (lambda p: True, "LOCKED all-cells sensitivity (text; DV5 item 2)"),
             "applicable": (lambda p: p["comparable"], "SENSITIVITY: pre-data script filter >= 1 event each (not in "
@@ -574,14 +588,18 @@ def analyze(out):
                 ci_formula="percentile bootstrap over units, 10,000 resamples, default_rng(41)",
                 decision="H-R2 SUPPORTED" if pk[0] >= 0.20 else "H-R2 NOT SUPPORTED", threshold=0.20,
                 caveat=None if len(us) > 2 else f"statistic rests on {len(us)} unit(s): the bootstrap over units is "
-                "degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)")
+                "degenerate or near so; k*_0.9 must not be read as evaluation guidance (review_round1 B.3)",
+                value_raw=float(pk[0]), ci95_raw=[float(lo[0]), float(hi[0])])
             put(base + ".P_disagree_1_ties_as_disagree", round(float(pks[0]), 4), "same, ties counted as disagreement "
                 "(pre-registered sensitivity)", lab, den=len(us),
                 ci95=[round(float(los[0]), 4), round(float(his[0]), 4)],
-                decision="H-R2 SUPPORTED" if pks[0] >= 0.20 else "H-R2 NOT SUPPORTED", threshold=0.20)
+                decision="H-R2 SUPPORTED" if pks[0] >= 0.20 else "H-R2 NOT SUPPORTED", threshold=0.20,
+                value_raw=float(pks[0]), ci95_raw=[float(los[0]), float(his[0])])
             put(base + ".P_disagree_k", {str(k + 1): round(float(pk[k]), 4) for k in range(10)},
                 "P_disagree(k), k = 1..10, ties excluded", lab, den=len(us),
-                ci95={str(k + 1): [round(float(lo[k]), 4), round(float(hi[k]), 4)] for k in range(10)})
+                ci95={str(k + 1): [round(float(lo[k]), 4), round(float(hi[k]), 4)] for k in range(10)},
+                value_raw={str(k + 1): float(pk[k]) for k in range(10)},
+                ci95_raw={str(k + 1): [float(lo[k]), float(hi[k])] for k in range(10)})
             put(base + ".kstar_0.9", kstar, "smallest k in 1..10 with 1 - P_disagree(k) >= 0.90 ('> 10' if none)", lab,
                 den=len(us), kstar_ties_as_disagree=kstar_s)
             for k in range(10):
@@ -589,7 +607,10 @@ def analyze(out):
                                         p_disagree=round(float(pk[k]), 4), lo95=round(float(lo[k]), 4),
                                         hi95=round(float(hi[k]), 4), p_disagree_ties_as_disagree=round(float(pks[k]), 4),
                                         lo95_ties=round(float(los[k]), 4), hi95_ties=round(float(his[k]), 4),
-                                        kstar=kstar, kstar_ties=kstar_s, label=lab))
+                                        kstar=kstar, kstar_ties=kstar_s, label=lab, p_disagree_raw=raw(pk[k]),
+                                        lo95_raw=raw(lo[k]), hi95_raw=raw(hi[k]),
+                                        p_disagree_ties_as_disagree_raw=raw(pks[k]), lo95_ties_raw=raw(los[k]),
+                                        hi95_ties_raw=raw(his[k])))
         # ---- log-rank omnibus within unit, Holm across units (prereg s6, descriptive)
         for sc in ("applicable", "all"):
             res = []
@@ -603,11 +624,14 @@ def analyze(out):
                 put(f"{ds}.logrank.{sc}.{u[:9]}", "not computable (0 events)" if not lr else float(f"{lr[2]:.4g}"),
                     "k-sample log-rank p across the oracles of the unit; Holm across units", lab,
                     chi2=None if not lr else round(lr[0], 3), df=None if not lr else lr[1], groups=ng,
-                    p_holm=None if a_ is None else float(f"{a_:.4g}"))
+                    p_holm=None if a_ is None else float(f"{a_:.4g}"),
+                    value_raw="not computable (0 events)" if not lr else float(lr[2]),
+                    p_holm_raw=None if a_ is None else float(a_))
                 tabs["logrank"].append(dict(dataset=ds, scope=sc, unit=u, groups=ng,
                                             chi2="" if not lr else round(lr[0], 3), df="" if not lr else lr[1],
                                             p="" if not lr else f"{lr[2]:.4g}",
-                                            p_holm="" if a_ is None else f"{a_:.4g}", label=lab))
+                                            p_holm="" if a_ is None else f"{a_:.4g}", label=lab,
+                                            p_raw="" if not lr else raw(lr[2]), p_holm_raw=raw(a_)))
         # ---- M6
         full_units = [u for u in units if all(cells[(u, o)]["status"] == "APPLICABLE" for o in ORACLES)]
         for sc, us, slabel in (("applicable", full_units, "scope: units where all 3 oracles are APPLICABLE (reading "
@@ -623,14 +647,16 @@ def analyze(out):
                 splits_with_tied_mean_rank=r["splits_with_tied_mean_rank"],
                 gamma_exhaustive_crosscheck=round(r["gamma_exhaustive"], 4), n_unique_splits=r["n_unique_splits"],
                 interpretation_paper_table1=r["interpretation"], paper_pdf_sha256=PAPER_SHA256,
-                paper="Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7")
+                paper="Madadi et al., Proc. ACM Softw. Eng. 3 (FSE), FSE084, 2026, 10.1145/3797112, Eq. 2-4, 6-7",
+                value_raw=float(r["gamma"]), gamma_exhaustive_crosscheck_raw=float(r["gamma_exhaustive"]))
             tabs["m6"].append(dict(dataset=ds, scope=sc, n_units=r["n_units"], half_size=r["half_size"],
                                    n_tools=r["n_tools"], gamma=round(r["gamma"], 4),
                                    gamma_exhaustive=round(r["gamma_exhaustive"], 4),
                                    n_unique_splits=r["n_unique_splits"], rho_distribution=json.dumps(r["distribution"]),
                                    units_with_tied_rmst=r["units_with_tied_rmst"],
                                    splits_with_tied_mean_rank=r["splits_with_tied_mean_rank"],
-                                   interpretation=r["interpretation"], label=lab))
+                                   interpretation=r["interpretation"], label=lab, gamma_raw=raw(r["gamma"]),
+                                   gamma_exhaustive_raw=raw(r["gamma_exhaustive"])))
         # ---- summary row for the flag-rule sensitivity table
         g = lambda k, f="value": M.get(f"{ds}.{k}", {}).get(f, "")  # noqa: E731
         tabs["summary"].append(dict(
@@ -647,7 +673,15 @@ def analyze(out):
             hr2_decision_script_filter=g("hr2.applicable.P_disagree_1", "decision"),
             hr2_P1_ties_script_filter=g("hr2.applicable.P_disagree_1_ties_as_disagree"),
             kstar_script_filter=g("hr2.applicable.kstar_0.9"), hr2_P1_all_script_filter=g("hr2.all.P_disagree_1"),
-            m6_applicable_postdata=g("m6.applicable.gamma"), m6_all_postdata=g("m6.all.gamma")))
+            m6_applicable_postdata=g("m6.applicable.gamma"), m6_all_postdata=g("m6.all.gamma"),
+            **{c + "_raw": (lambda v: raw(v) if isinstance(v, float) else "")(g(k, "value_raw")) for c, k in (
+                ("hr1_M5", "hr1.M5"), ("hr2_P1_primary_text", "hr2.applicable_text.P_disagree_1"),
+                ("hr2_P1_ties_primary_text", "hr2.applicable_text.P_disagree_1_ties_as_disagree"),
+                ("hr2_P1_all_text", "hr2.all_text.P_disagree_1"),
+                ("hr2_P1_script_filter", "hr2.applicable.P_disagree_1"),
+                ("hr2_P1_ties_script_filter", "hr2.applicable.P_disagree_1_ties_as_disagree"),
+                ("hr2_P1_all_script_filter", "hr2.all.P_disagree_1"),
+                ("m6_applicable_postdata", "m6.applicable.gamma"), ("m6_all_postdata", "m6.all.gamma"))}))
         print(f"[{ds}] events {tabs['summary'][-1]['total_events']} H-R1 {g('hr1.M5')} ({g('hr1.M5', 'decision')}) "
               f"evaluable {g('hr1.evaluable_pairs')}/3 | H-R2 primary (text) P1 "
               f"{g('hr2.applicable_text.P_disagree_1')} ({g('hr2.applicable_text.P_disagree_1', 'decision')}) k* "
@@ -667,11 +701,14 @@ def analyze(out):
     meta = dict(study="F41 DV4 full study (SQLite only): 9 units x 3 oracles x 20 runs, tau 1800 s",
                 governing="02_experiments/preregistration_LOCKED.md + DEVIATIONS.md DV1/DV3/DV4/DV4-OPS-1/DV5",
                 entry_point="python -I 02_experiments/scripts/compute_metrics.py all 03_derived/full_dv4",
-                datasets=DATASETS, numpy=np.__version__, cpu_s_analyze=round(time.process_time() - t0, 1),
+                datasets=DATASETS, numpy=np.__version__,
+                event_time_reference="SQLancer stamps read at the fixed recording offset UTC+07:00 "
+                "(02_experiments/scripts/event_time.py); independent of the zone of the analysing machine",
+                rounding="<f>_raw = unrounded companion of the rounded field <f>; tables are formatted from _raw",
                 id_scheme="<dataset>.<family>.<...>; dataset-independent families: design, flags, matcher, expl")
     json.dump(dict(meta=meta, metrics=M), open(os.path.join(out, "metrics.json"), "w", encoding="utf-8", newline="\n"),
               indent=1)
-    print(f"metrics {len(M)} -> metrics.json; tables {len(names)}; cpu_s {meta['cpu_s_analyze']}")
+    print(f"metrics {len(M)} -> metrics.json; tables {len(names)}; cpu_s {round(time.process_time() - t0, 1)}")
     for k in ("design.runs_original", "design.runs_rerun1", "design.excluded_not_data_folders",
               "flags.original_flagged", "flags.rerun_flagged_again", "flags.host_sleep_originals",
               "flags.rerun_reasons", "flags.original_flag_patterns", "flags.orig_vs_rerun_event_crosstab",

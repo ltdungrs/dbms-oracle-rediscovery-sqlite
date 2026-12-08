@@ -5,12 +5,12 @@ Sub-commands
   judge <raw_run_dir>   run the matcher on every bug log of the cell that the harness did not judge (no .match.json);
                         writes <log>.match_posthoc.json + verdict (same matcher, same jars, from plan.json).
   analyze <out_dir> <raw_run_dir>...
-                        per run: event time = earliest MATCHED bug log "-- Time:" minus cmd.json start (local clock,
+                        per run: event time = earliest MATCHED bug log "-- Time:" minus cmd.json start (SQLancer wall
+                        clock of the measuring host, read at the fixed offset UTC+07:00 by event_time.py;
                         1 s resolution, clamped at 0); censored at tau if none or > tau. Writes pilot_events.csv,
                         metrics.json (value/formula/numerator/denominator/source_file/ddof), stdout to the caller.
 """
 import csv
-import datetime as dt
 import glob
 import json
 import os
@@ -20,6 +20,7 @@ import sys
 HERE = os.path.dirname(os.path.abspath(__file__))
 sys.path.insert(0, HERE)
 import survival  # noqa: E402
+from event_time import recorded_epoch  # noqa: E402
 from run_campaign import bug_files  # noqa: E402
 from sqlancer_matcher import parse_log  # noqa: E402
 
@@ -55,7 +56,9 @@ def judge(raw_run):
 
 
 def local_epoch(ts):
-    return dt.datetime.strptime(ts, "%Y/%m/%d %H:%M:%S").astimezone().timestamp()
+    """Name kept from v1.0. Since v1.1: event_time.recorded_epoch = the SQLancer wall-clock stamp read at the fixed
+    recording offset UTC+07:00, independent of the zone of the machine that runs the analysis."""
+    return recorded_epoch(ts)
 
 
 def analyze(out_dir, raws):

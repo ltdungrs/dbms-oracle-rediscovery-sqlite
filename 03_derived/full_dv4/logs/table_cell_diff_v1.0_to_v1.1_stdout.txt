@@ -1,0 +1,110 @@
+## 03_derived/full_dv4/tables/tab_01_cells_applicability.tex: rows old 9 new 9; cells old 63 new 63; file changed
+CELL tab_01_cells_applicability.tex | row 8 [\texttt{sqlb-0309} / 0/20$^{\dagger}$] | column 7 | 1134 (154) -> 1134 (153)
+## 03_derived/full_dv4/tables/tab_01_cells_applicability_sens_orig.tex: rows old 9 new 9; cells old 63 new 63; file changed
+CELL tab_01_cells_applicability_sens_orig.tex | row 8 [\texttt{sqlb-0309} / 0/20$^{\dagger}$] | column 7 | 1134 (154) -> 1134 (153)
+## 03_derived/full_dv4/tables/tab_02_pair_unit_orders.tex: rows old 21 new 21; cells old 189 new 189; file changed
+CELL tab_02_pair_unit_orders.tex | row 6 [NoREC vs TLP-A / \texttt{sqlb-0201}] | column 4 | -246 -> -247
+CELL tab_02_pair_unit_orders.tex | row 6 [NoREC vs TLP-A / \texttt{sqlb-0201}] | column 7 | 0.0219 -> 0.022
+CELL tab_02_pair_unit_orders.tex | row 6 [NoREC vs TLP-A / \texttt{sqlb-0201}] | column 8 | 0.0219 -> 0.022
+CELL tab_02_pair_unit_orders.tex | row 6 [NoREC vs TLP-A / \texttt{sqlb-0201}] | column 9 | 0.1425 -> 0.142
+CELL tab_02_pair_unit_orders.tex | row 7 [NoREC vs TLP-W / \texttt{sqlb-0127}] | column 7 | 0.3173 -> 0.317
+CELL tab_02_pair_unit_orders.tex | row 7 [NoREC vs TLP-W / \texttt{sqlb-0127}] | column 8 | 0.6346 -> 0.635
+CELL tab_02_pair_unit_orders.tex | row 12 [NoREC vs TLP-W / \texttt{sqlb-0201}] | column 7 | 0.5685 -> 0.568
+CELL tab_02_pair_unit_orders.tex | row 12 [NoREC vs TLP-W / \texttt{sqlb-0201}] | column 8 | 0.6346 -> 0.635
+CELL tab_02_pair_unit_orders.tex | row 13 [TLP-W vs TLP-A / \texttt{sqlb-0127}] | column 7 | 0.3173 -> 0.317
+CELL tab_02_pair_unit_orders.tex | row 13 [TLP-W vs TLP-A / \texttt{sqlb-0127}] | column 8 | 0.6346 -> 0.635
+CELL tab_02_pair_unit_orders.tex | row 18 [TLP-W vs TLP-A / \texttt{sqlb-0201}] | column 4 | -278 -> -277
+CELL tab_02_pair_unit_orders.tex | row 18 [TLP-W vs TLP-A / \texttt{sqlb-0201}] | column 7 | 0.004958 -> 0.005
+CELL tab_02_pair_unit_orders.tex | row 18 [TLP-W vs TLP-A / \texttt{sqlb-0201}] | column 8 | 0.01487 -> 0.015
+CELL tab_02_pair_unit_orders.tex | row 18 [TLP-W vs TLP-A / \texttt{sqlb-0201}] | column 9 | 0.1134 -> 0.113
+CELL tab_02_pair_unit_orders.tex | row 20 [TLP-W vs TLP-A / \texttt{sqlb-0309}] | column 7 | 3.35e-05 -> $<$0.001
+CELL tab_02_pair_unit_orders.tex | row 20 [TLP-W vs TLP-A / \texttt{sqlb-0309}] | column 8 | 0.000134 -> $<$0.001
+CELL tab_02_pair_unit_orders.tex | row 20 [TLP-W vs TLP-A / \texttt{sqlb-0309}] | column 9 | 0.0 -> 0.000
+CELL tab_02_pair_unit_orders.tex | row 21 [TLP-W vs TLP-A / \texttt{sqlb-0451}] | column 7 | 0.3173 -> 0.317
+CELL tab_02_pair_unit_orders.tex | row 21 [TLP-W vs TLP-A / \texttt{sqlb-0451}] | column 8 | 0.6346 -> 0.635
+TEXT+ tab_02_pair_unit_orders.tex | $p$-values to three decimals;
+TEXT+ tab_02_pair_unit_orders.tex | values below 0.001 are given as $<$0.001.
+## 03_derived/full_dv4/tables/tab_03_p_disagree_k.tex: rows old 12 new 12; cells old 144 new 144; file changed
+CELL tab_03_p_disagree_k.tex | row 1 [applicable\_text (2/3) / 0.064] | column 3 | 0.069 -> 0.068
+CELL tab_03_p_disagree_k.tex | row 1 [applicable\_text (2/3) / 0.064] | column 7 | 0.058 -> 0.057
+CELL tab_03_p_disagree_k.tex | row 2 [\quad 95\,\% CI / \scriptsize[0.00,\allowbreak0.13]] | column 7 | \scriptsize[0.00,\allowbreak0.12] -> \scriptsize[0.00,\allowbreak0.11]
+CELL tab_03_p_disagree_k.tex | row 3 [\quad ties as disagreement / 0.514] | column 5 | 0.118 -> 0.119
+CELL tab_03_p_disagree_k.tex | row 3 [\quad ties as disagreement / 0.514] | column 11 | 0.018 -> 0.019
+CELL tab_03_p_disagree_k.tex | row 4 [all\_text (2/4) / 0.064] | column 3 | 0.069 -> 0.068
+CELL tab_03_p_disagree_k.tex | row 4 [all\_text (2/4) / 0.064] | column 7 | 0.058 -> 0.057
+CELL tab_03_p_disagree_k.tex | row 5 [\quad 95\,\% CI / \scriptsize[0.00,\allowbreak0.13]] | column 7 | \scriptsize[0.00,\allowbreak0.12] -> \scriptsize[0.00,\allowbreak0.11]
+CELL tab_03_p_disagree_k.tex | row 6 [\quad ties as disagreement / 0.514] | column 5 | 0.118 -> 0.119
+CELL tab_03_p_disagree_k.tex | row 6 [\quad ties as disagreement / 0.514] | column 11 | 0.018 -> 0.019
+CELL tab_03_p_disagree_k.tex | row 8 [\quad 95\,\% CI / \scriptsize[0.13,\allowbreak0.13]] | column 7 | \scriptsize[0.12,\allowbreak0.12] -> \scriptsize[0.11,\allowbreak0.11]
+CELL tab_03_p_disagree_k.tex | row 9 [\quad ties as disagreement / 0.629] | column 3 | 0.411 -> 0.412
+CELL tab_03_p_disagree_k.tex | row 9 [\quad ties as disagreement / 0.629] | column 8 | 0.104 -> 0.105
+CELL tab_03_p_disagree_k.tex | row 9 [\quad ties as disagreement / 0.629] | column 9 | 0.071 -> 0.072
+CELL tab_03_p_disagree_k.tex | row 11 [\quad 95\,\% CI / \scriptsize[0.13,\allowbreak0.13]] | column 7 | \scriptsize[0.12,\allowbreak0.12] -> \scriptsize[0.11,\allowbreak0.11]
+CELL tab_03_p_disagree_k.tex | row 12 [\quad ties as disagreement / 0.629] | column 3 | 0.411 -> 0.412
+CELL tab_03_p_disagree_k.tex | row 12 [\quad ties as disagreement / 0.629] | column 8 | 0.104 -> 0.105
+CELL tab_03_p_disagree_k.tex | row 12 [\quad ties as disagreement / 0.629] | column 9 | 0.071 -> 0.072
+TEXT- tab_03_p_disagree_k.tex | \par\smallskip\footnotesize applicable\_text = registered primary scope (frozen text);
+TEXT+ tab_03_p_disagree_k.tex | \par\smallskip\footnotesize applicable\_text = pre-specified primary scope (frozen text);
+## 03_derived/full_dv4/tables/tab_04_flag_rule_sensitivity.tex: rows old 3 new 3; cells old 39 new 39; file changed
+CELL tab_04_flag_rule_sensitivity.tex | row 1 [Primary (re-run replaces flagged original) / 31] | column 10 | 0.1279 -> 0.128
+CELL tab_04_flag_rule_sensitivity.tex | row 1 [Primary (re-run replaces flagged original) / 31] | column 12 | 0.1108 -> 0.111
+CELL tab_04_flag_rule_sensitivity.tex | row 1 [Primary (re-run replaces flagged original) / 31] | column 13 | 0.0452 -> 0.045
+CELL tab_04_flag_rule_sensitivity.tex | row 2 [Sensitivity (flagged originals) / 30] | column 7 | 0.5258 -> 0.526
+CELL tab_04_flag_rule_sensitivity.tex | row 2 [Sensitivity (flagged originals) / 30] | column 10 | 0.1341 -> 0.134
+CELL tab_04_flag_rule_sensitivity.tex | row 2 [Sensitivity (flagged originals) / 30] | column 12 | 0.1108 -> 0.111
+CELL tab_04_flag_rule_sensitivity.tex | row 2 [Sensitivity (flagged originals) / 30] | column 13 | 0.0452 -> 0.045
+CELL tab_04_flag_rule_sensitivity.tex | row 3 [EXPLORATORY (re-run only for non-hang flags) / 31] | column 10 | 0.1279 -> 0.128
+CELL tab_04_flag_rule_sensitivity.tex | row 3 [EXPLORATORY (re-run only for non-hang flags) / 31] | column 12 | 0.1108 -> 0.111
+CELL tab_04_flag_rule_sensitivity.tex | row 3 [EXPLORATORY (re-run only for non-hang flags) / 31] | column 13 | 0.0452 -> 0.045
+TEXT- tab_04_flag_rule_sensitivity.tex | registered primary scope (frozen text, DV5 item 2);
+TEXT+ tab_04_flag_rule_sensitivity.tex | pre-specified primary scope (frozen text, DV5 item 2);
+## 03_derived/full_dv4/tables/tab_05_m6_split_half.tex: rows old 6 new 6; cells old 54 new 54; file changed
+CELL tab_05_m6_split_half.tex | row 1 [primary / applicable] | column 5 | 0.1108 -> 0.111
+CELL tab_05_m6_split_half.tex | row 2 [primary / all] | column 5 | 0.0452 -> 0.045
+CELL tab_05_m6_split_half.tex | row 2 [primary / all] | column 6 | 0.0777 (315) -> 0.078 (315)
+CELL tab_05_m6_split_half.tex | row 3 [sens\_orig / applicable] | column 5 | 0.1108 -> 0.111
+CELL tab_05_m6_split_half.tex | row 4 [sens\_orig / all] | column 5 | 0.0452 -> 0.045
+CELL tab_05_m6_split_half.tex | row 4 [sens\_orig / all] | column 6 | 0.0777 (315) -> 0.078 (315)
+CELL tab_05_m6_split_half.tex | row 5 [expl\_nohang / applicable] | column 5 | 0.1108 -> 0.111
+CELL tab_05_m6_split_half.tex | row 6 [expl\_nohang / all] | column 5 | 0.0452 -> 0.045
+CELL tab_05_m6_split_half.tex | row 6 [expl\_nohang / all] | column 6 | 0.0777 (315) -> 0.078 (315)
+changed table cells (.tex): 58; removed/replaced text fragments outside the bodies: 2
+## 03_derived/full_dv4/tables/tab_01_cells_applicability.csv: rows old 81 new 81; columns added ['rmst_s_raw', 'se_s_raw']; columns removed []; changed values in the columns present on both sides 0
+## 03_derived/full_dv4/tables/tab_02_pair_unit_orders.csv: rows old 81 new 81; columns added ['rmst_diff_s_raw', 'lo95_raw', 'hi95_raw', 'logrank_p_raw', 'logrank_p_holm_raw', 'p_disagree_1_raw', 'p_disagree_1_ties_as_disagree_raw']; columns removed []; changed values in the columns present on both sides 0
+CSV tab_03_p_disagree_k.csv | column label | CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | CONFIRMATORY (frozen primary, DV4 item 3) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> CONFIRMATORY (frozen primary, DV4 item 3) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> SENSITIVITY (pre-registered, DV4 item 3: flagged originals) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+CSV tab_03_p_disagree_k.csv | column label | EXPLORATORY (not pre-registered) / REGISTERED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2) -> EXPLORATORY (not pre-registered) / PRE-SPECIFIED PRIMARY scope (text of prereg s3 + DV4 1(e); DV5 item 2)
+## 03_derived/full_dv4/tables/tab_03_p_disagree_k.csv: rows old 120 new 120; columns added ['p_disagree_raw', 'lo95_raw', 'hi95_raw', 'p_disagree_ties_as_disagree_raw', 'lo95_ties_raw', 'hi95_ties_raw']; columns removed []; changed values in the columns present on both sides 30
+## 03_derived/full_dv4/tables/tab_04_flag_rule_sensitivity.csv: rows old 3 new 3; columns added ['hr1_M5_raw', 'hr2_P1_primary_text_raw', 'hr2_P1_ties_primary_text_raw', 'hr2_P1_all_text_raw', 'hr2_P1_script_filter_raw', 'hr2_P1_ties_script_filter_raw', 'hr2_P1_all_script_filter_raw', 'm6_applicable_postdata_raw', 'm6_all_postdata_raw']; columns removed []; changed values in the columns present on both sides 0
+## 03_derived/full_dv4/tables/tab_05_m6_split_half.csv: rows old 6 new 6; columns added ['gamma_raw', 'gamma_exhaustive_raw']; columns removed []; changed values in the columns present on both sides 0
+## 03_derived/full_dv4/tables/tab_06_logrank_omnibus.csv: rows old 54 new 54; columns added ['p_raw', 'p_holm_raw']; columns removed []; changed values in the columns present on both sides 0
+## 03_derived/full_dv4/tables/tab_07_flags_per_cell.csv: rows old 27 new 27; columns added []; columns removed []; changed values in the columns present on both sides 0
+## 03_derived/full_dv4/tables/tab_08_km_curves_primary.csv: rows old 58 new 58; columns added []; columns removed []; changed values in the columns present on both sides 0
+changed values in pre-existing csv columns: 30

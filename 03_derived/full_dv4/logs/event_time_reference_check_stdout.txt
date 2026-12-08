@@ -1,0 +1,12 @@
+run folders read: 796 | per campaign prefix (folders, with >= 1 stamp): {'FULL': (736, 736), 'MINIPILOT': (30, 30), 'PILOT': (30, 29)}
+A. cmd.json start_wall / end_wall stamps: 1592 | without the offset +00:00 or more than 0.1 s from the epoch field: 0 | largest difference ISO stamp vs epoch field (s): 0.006449
+SQLancer stamps read: progress lines 258667 | bug-log Time headers 35624 | run folders without any stamp: 1
+B. run folders (of 795 with >= 1 stamp) whose stamps all fall inside the run when read at UTC+h:
+     h = +7 : 795
+   offsets h with 0 consistent run folders: [-12, -11, -10, -9, -8, -7, -6, -5, -4, -3, -2, -1, 0, 1, 2, 3, 4, 5, 6, 8, 9, 10, 11, 12, 13, 14]
+C. first progress line minus run start at UTC+7 (s): n 736 min 4.8 median 5.6 max 97.2
+   example FULL_DV4_sqlb-0127_NoREC/sqlite3-3.28.0/NoREC/seed_1025870353 | cmd.json start_wall 2026-12-05T19:42:05.133648+00:00 | first progress stamp [2026/12/06 02:42:11]
+   example FULL_DV4_sqlb-0127_NoREC/sqlite3-3.28.0/NoREC/seed_1094673918 | cmd.json start_wall 2026-12-05T17:51:09.339223+00:00 | first progress stamp [2026/12/06 00:51:15]
+   example FULL_DV4_sqlb-0127_NoREC/sqlite3-3.28.0/NoREC/seed_1148200433 | cmd.json start_wall 2026-12-05T19:21:31.249312+00:00 | first progress stamp [2026/12/06 02:21:37]
+offsets consistent with every run folder: [7] | RECORDING_UTC_OFFSET_HOURS = 7
+EVENT_TIME_REFERENCE PASS

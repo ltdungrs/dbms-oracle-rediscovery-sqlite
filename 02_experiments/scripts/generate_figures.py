@@ -4,9 +4,11 @@
 usage: python -I generate_figures.py <out_dir>      -> <out_dir>/figures/*.pdf + *.png (150 dpi)
 fig_01_km_primary            KM curves (primary dataset), 3 x 3 units, one line per oracle (2-column width)
 fig_02_rmst_diff_primary     RMST difference per pair and unit with 95 % bootstrap CI (2-column width)
-fig_03_p_disagree_k          P_disagree(k), k = 1..10: registered primary (text scope, DV5 item 2) vs the script-filter
+fig_03_p_disagree_k          P_disagree(k), k = 1..10: pre-specified primary (text scope, DV5 item 2) vs the script-filter
                              and flagged-original sensitivities (1-column width)
 fig_E1_EXPLORATORY_flags     throughput-flag patterns of the original runs per cell (2-column width)
+Positions are drawn from the unrounded <column>_raw values of the csv files (v1.1). The PDF files carry no creation
+date, so that a re-run gives byte-identical files.
 """
 import csv
 import os
@@ -32,7 +34,7 @@ def read(p):
 
 def save(fig, out, name):
     os.makedirs(os.path.join(out, "figures"), exist_ok=True)
-    fig.savefig(os.path.join(out, "figures", name + ".pdf"), bbox_inches="tight")
+    fig.savefig(os.path.join(out, "figures", name + ".pdf"), bbox_inches="tight", metadata={"CreationDate": None})
     fig.savefig(os.path.join(out, "figures", name + ".png"), dpi=150, bbox_inches="tight")
     plt.close(fig)
     print("figure", name)
@@ -78,7 +80,7 @@ def fig_diff(out):
     for ax, p in zip(axes, pairs):
         rs = sorted((r for r in rows if r["pair"] == p), key=lambda r: r["unit"], reverse=True)
         for i, r in enumerate(rs):
-            d, lo, hi = float(r["rmst_diff_s"]), float(r["lo95"]), float(r["hi95"])
+            d, lo, hi = float(r["rmst_diff_s_raw"]), float(r["lo95_raw"]), float(r["hi95_raw"])
             comp, app = r["comparable"] == "True", r["both_applicable"] == "True"
             col = "0.65" if not app else ("#000000" if r["significant_sign"] != "0" else "#666666")
             ax.plot([lo, hi], [i, i], color=col, lw=1.2)
@@ -102,7 +104,7 @@ def fig_diff(out):
 def fig_pk(out):
     rows = read(os.path.join(out, "tables", "tab_03_p_disagree_k.csv"))
     fig, ax = plt.subplots(figsize=(3.4, 3.3))
-    styles = [("primary", "applicable_text", "#0072B2", "-", "o", "registered primary (text scope)"),
+    styles = [("primary", "applicable_text", "#0072B2", "-", "o", "pre-specified primary (text scope)"),
               ("primary", "applicable", "#D55E00", "--", "s", "sensitivity: pre-data script filter"),
               ("sens_orig", "applicable_text", "#009E73", "-.", "^", "sensitivity: flagged originals")]
     for ds, sc, col, ls, mk, lab in styles:
@@ -110,18 +112,20 @@ def fig_pk(out):
         if not rs:
             continue
         k = [int(r["k"]) for r in rs]
-        y = [float(r["p_disagree"]) for r in rs]
-        ax.plot(k, y, color=col, ls=ls, marker=mk, ms=3, lw=1.2, label=f"{lab} (n={rs[0]['n_units']} units)")
+        y = [float(r["p_disagree_raw"] or "nan") for r in rs]
+        n = int(rs[0]["n_units"])
+        ax.plot(k, y, color=col, ls=ls, marker=mk, ms=3, lw=1.2, label=f"{lab} ({n} unit{'' if n == 1 else 's'})")
         if (ds, sc) == ("primary", "applicable_text"):
-            ax.fill_between(k, [float(r["lo95"]) for r in rs], [float(r["hi95"]) for r in rs], color=col, alpha=0.15,
+            ax.fill_between(k, [float(r["lo95_raw"] or "nan") for r in rs],
+                            [float(r["hi95_raw"] or "nan") for r in rs], color=col, alpha=0.15,
                             lw=0)
     ax.axhline(0.10, color="0.3", lw=0.6, ls=":")
-    ax.text(10, 0.105, "k* threshold 0.10", ha="right", va="bottom", fontsize=6.5)
+    ax.text(10, 0.105, r"$k^{*}_{0.9}$ threshold 0.10", ha="right", va="bottom", fontsize=6.5)
     ax.axhline(0.20, color="0.3", lw=0.6, ls=":")
     ax.text(10, 0.205, "H-R2 threshold 0.20 (k = 1)", ha="right", va="bottom", fontsize=6.5)
     ax.set_xticks(range(1, 11))
     ax.set_xlabel("runs per oracle, k")
-    ax.set_ylabel("P_disagree(k), ties excluded")
+    ax.set_ylabel(r"$P_{\mathrm{disagree}}(k)$, ties excluded")
     ax.set_ylim(0, 0.23)
     ax.legend(frameon=False, loc="upper center", bbox_to_anchor=(0.45, -0.22), ncol=1)
     fig.tight_layout()

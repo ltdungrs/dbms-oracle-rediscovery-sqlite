@@ -4,7 +4,7 @@ fast_p_disagree == full_dv4_analyze.p_disagree on sqlb-0201-7431c82230 NoREC vs 
 [primary] events 31 H-R1 not testable (H-R1 NOT TESTABLE) evaluable 0/3 | H-R2 primary (text) P1 0.064 (H-R2 NOT SUPPORTED) k* 1 | script-filter P1 0.1279 k* 7 | M6 0.1108 / all 0.0452
 [sens_orig] events 30 H-R1 not testable (H-R1 NOT TESTABLE) evaluable 0/3 | H-R2 primary (text) P1 0.067 (H-R2 NOT SUPPORTED) k* 1 | script-filter P1 0.1341 k* 8 | M6 0.1108 / all 0.0452
 [expl_nohang] events 31 H-R1 not testable (H-R1 NOT TESTABLE) evaluable 0/3 | H-R2 primary (text) P1 0.064 (H-R2 NOT SUPPORTED) k* 1 | script-filter P1 0.1279 k* 7 | M6 0.1108 / all 0.0452
-metrics 383 -> metrics.json; tables 8; cpu_s 108.4
+metrics 383 -> metrics.json; tables 8; cpu_s 91.7
 design.runs_original 540 540 540
 design.runs_rerun1 196 None None
 design.excluded_not_data_folders 12 None None
@@ -17,4 +17,4 @@ flags.orig_vs_rerun_event_crosstab {'orig event=0 / rerun event=0': 193, 'orig e
 flags.orig_and_rerun_same_onset_window 101 101 188
 matcher.buglog_verdicts_all_runs {'NOT_FIXED': 28054, 'OTHER_NONLOGIC': 6842, 'NOT_REPRODUCED': 484, 'MATCHED': 33} None None
 expl.events_by_inflight_at_admission {'0': {'events': 0, 'runs': 6}, '1': {'events': 0, 'runs': 13}, '2': {'events': 7, 'runs': 47}, '3': {'events': 26, 'runs': 443}} None None
-cpu_s_total 109.6
+cpu_s_total 93.0

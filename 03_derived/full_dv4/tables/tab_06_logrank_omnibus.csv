@@ -1,55 +1,55 @@
-dataset,scope,unit,groups,chi2,df,p,p_holm,label
-primary,applicable,sqlb-0127-7bdbdf0834,3,2.0,2,0.3679,0.6346,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)"
-primary,applicable,sqlb-0135-e98ffcc629,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)"
-primary,applicable,sqlb-0137-ffd1c34207,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)"
-primary,applicable,sqlb-0158-96d889e356,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)"
-primary,applicable,sqlb-0170-711e95e19a,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)"
-primary,applicable,sqlb-0201-7431c82230,3,7.586,2,0.02253,0.06759,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)"
-primary,applicable,sqlb-0308-9a57403507,2,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)"
-primary,applicable,sqlb-0309-0963392c57,2,17.208,1,3.35e-05,0.000134,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)"
-primary,applicable,sqlb-0451-2885acec01,2,1.0,1,0.3173,0.6346,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)"
-primary,all,sqlb-0127-7bdbdf0834,3,2.0,2,0.3679,0.7358,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells"
-primary,all,sqlb-0135-e98ffcc629,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells"
-primary,all,sqlb-0137-ffd1c34207,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells"
-primary,all,sqlb-0158-96d889e356,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells"
-primary,all,sqlb-0170-711e95e19a,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells"
-primary,all,sqlb-0201-7431c82230,3,7.586,2,0.02253,0.06759,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells"
-primary,all,sqlb-0308-9a57403507,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells"
-primary,all,sqlb-0309-0963392c57,3,33.998,2,4.145e-08,1.658e-07,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells"
-primary,all,sqlb-0451-2885acec01,3,2.0,2,0.3679,0.7358,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells"
-sens_orig,applicable,sqlb-0127-7bdbdf0834,3,2.0,2,0.3679,0.6346,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)"
-sens_orig,applicable,sqlb-0135-e98ffcc629,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)"
-sens_orig,applicable,sqlb-0137-ffd1c34207,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)"
-sens_orig,applicable,sqlb-0158-96d889e356,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)"
-sens_orig,applicable,sqlb-0170-711e95e19a,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)"
-sens_orig,applicable,sqlb-0201-7431c82230,3,6.533,2,0.03814,0.1144,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)"
-sens_orig,applicable,sqlb-0308-9a57403507,2,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)"
-sens_orig,applicable,sqlb-0309-0963392c57,2,17.208,1,3.35e-05,0.000134,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)"
-sens_orig,applicable,sqlb-0451-2885acec01,2,1.0,1,0.3173,0.6346,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)"
-sens_orig,all,sqlb-0127-7bdbdf0834,3,2.0,2,0.3679,0.7358,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells"
-sens_orig,all,sqlb-0135-e98ffcc629,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells"
-sens_orig,all,sqlb-0137-ffd1c34207,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells"
-sens_orig,all,sqlb-0158-96d889e356,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells"
-sens_orig,all,sqlb-0170-711e95e19a,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells"
-sens_orig,all,sqlb-0201-7431c82230,3,6.533,2,0.03814,0.1144,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells"
-sens_orig,all,sqlb-0308-9a57403507,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells"
-sens_orig,all,sqlb-0309-0963392c57,3,33.998,2,4.145e-08,1.658e-07,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells"
-sens_orig,all,sqlb-0451-2885acec01,3,2.0,2,0.3679,0.7358,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells"
-expl_nohang,applicable,sqlb-0127-7bdbdf0834,3,2.0,2,0.3679,0.6346,EXPLORATORY (not pre-registered) - descriptive (prereg s6)
-expl_nohang,applicable,sqlb-0135-e98ffcc629,3,,,,,EXPLORATORY (not pre-registered) - descriptive (prereg s6)
-expl_nohang,applicable,sqlb-0137-ffd1c34207,3,,,,,EXPLORATORY (not pre-registered) - descriptive (prereg s6)
-expl_nohang,applicable,sqlb-0158-96d889e356,3,,,,,EXPLORATORY (not pre-registered) - descriptive (prereg s6)
-expl_nohang,applicable,sqlb-0170-711e95e19a,3,,,,,EXPLORATORY (not pre-registered) - descriptive (prereg s6)
-expl_nohang,applicable,sqlb-0201-7431c82230,3,7.586,2,0.02253,0.06759,EXPLORATORY (not pre-registered) - descriptive (prereg s6)
-expl_nohang,applicable,sqlb-0308-9a57403507,2,,,,,EXPLORATORY (not pre-registered) - descriptive (prereg s6)
-expl_nohang,applicable,sqlb-0309-0963392c57,2,17.208,1,3.35e-05,0.000134,EXPLORATORY (not pre-registered) - descriptive (prereg s6)
-expl_nohang,applicable,sqlb-0451-2885acec01,2,1.0,1,0.3173,0.6346,EXPLORATORY (not pre-registered) - descriptive (prereg s6)
-expl_nohang,all,sqlb-0127-7bdbdf0834,3,2.0,2,0.3679,0.7358,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells"
-expl_nohang,all,sqlb-0135-e98ffcc629,3,,,,,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells"
-expl_nohang,all,sqlb-0137-ffd1c34207,3,,,,,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells"
-expl_nohang,all,sqlb-0158-96d889e356,3,,,,,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells"
-expl_nohang,all,sqlb-0170-711e95e19a,3,,,,,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells"
-expl_nohang,all,sqlb-0201-7431c82230,3,7.586,2,0.02253,0.06759,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells"
-expl_nohang,all,sqlb-0308-9a57403507,3,,,,,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells"
-expl_nohang,all,sqlb-0309-0963392c57,3,33.998,2,4.145e-08,1.658e-07,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells"
-expl_nohang,all,sqlb-0451-2885acec01,3,2.0,2,0.3679,0.7358,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells"
+dataset,scope,unit,groups,chi2,df,p,p_holm,label,p_raw,p_holm_raw
+primary,applicable,sqlb-0127-7bdbdf0834,3,2.0,2,0.3679,0.6346,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)",0.3678794411714422,0.6346210157258223
+primary,applicable,sqlb-0135-e98ffcc629,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)",,
+primary,applicable,sqlb-0137-ffd1c34207,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)",,
+primary,applicable,sqlb-0158-96d889e356,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)",,
+primary,applicable,sqlb-0170-711e95e19a,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)",,
+primary,applicable,sqlb-0201-7431c82230,3,7.586,2,0.02253,0.06759,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)",0.022528799820700943,0.06758639946210283
+primary,applicable,sqlb-0308-9a57403507,2,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)",,
+primary,applicable,sqlb-0309-0963392c57,2,17.208,1,3.35e-05,0.000134,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)",3.3497191331823636e-05,0.00013398876532729455
+primary,applicable,sqlb-0451-2885acec01,2,1.0,1,0.3173,0.6346,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive (prereg s6)",0.31731050786291115,0.6346210157258223
+primary,all,sqlb-0127-7bdbdf0834,3,2.0,2,0.3679,0.7358,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells",0.3678794411714422,0.7357588823428844
+primary,all,sqlb-0135-e98ffcc629,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells",,
+primary,all,sqlb-0137-ffd1c34207,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells",,
+primary,all,sqlb-0158-96d889e356,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells",,
+primary,all,sqlb-0170-711e95e19a,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells",,
+primary,all,sqlb-0201-7431c82230,3,7.586,2,0.02253,0.06759,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells",0.022528799820700943,0.06758639946210283
+primary,all,sqlb-0308-9a57403507,3,,,,,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells",,
+primary,all,sqlb-0309-0963392c57,3,33.998,2,4.145e-08,1.658e-07,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells",4.144918811322358e-08,1.6579675245289432e-07
+primary,all,sqlb-0451-2885acec01,3,2.0,2,0.3679,0.7358,"CONFIRMATORY (frozen primary, DV4 item 3) - descriptive, includes NOT-APPLICABLE cells",0.3678794411714422,0.7357588823428844
+sens_orig,applicable,sqlb-0127-7bdbdf0834,3,2.0,2,0.3679,0.6346,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)",0.3678794411714422,0.6346210157258223
+sens_orig,applicable,sqlb-0135-e98ffcc629,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)",,
+sens_orig,applicable,sqlb-0137-ffd1c34207,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)",,
+sens_orig,applicable,sqlb-0158-96d889e356,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)",,
+sens_orig,applicable,sqlb-0170-711e95e19a,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)",,
+sens_orig,applicable,sqlb-0201-7431c82230,3,6.533,2,0.03814,0.1144,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)",0.03814251874799945,0.11442755624399834
+sens_orig,applicable,sqlb-0308-9a57403507,2,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)",,
+sens_orig,applicable,sqlb-0309-0963392c57,2,17.208,1,3.35e-05,0.000134,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)",3.3497191331823636e-05,0.00013398876532729455
+sens_orig,applicable,sqlb-0451-2885acec01,2,1.0,1,0.3173,0.6346,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive (prereg s6)",0.31731050786291115,0.6346210157258223
+sens_orig,all,sqlb-0127-7bdbdf0834,3,2.0,2,0.3679,0.7358,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells",0.3678794411714422,0.7357588823428844
+sens_orig,all,sqlb-0135-e98ffcc629,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells",,
+sens_orig,all,sqlb-0137-ffd1c34207,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells",,
+sens_orig,all,sqlb-0158-96d889e356,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells",,
+sens_orig,all,sqlb-0170-711e95e19a,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells",,
+sens_orig,all,sqlb-0201-7431c82230,3,6.533,2,0.03814,0.1144,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells",0.03814251874799945,0.11442755624399834
+sens_orig,all,sqlb-0308-9a57403507,3,,,,,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells",,
+sens_orig,all,sqlb-0309-0963392c57,3,33.998,2,4.145e-08,1.658e-07,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells",4.144918811322358e-08,1.6579675245289432e-07
+sens_orig,all,sqlb-0451-2885acec01,3,2.0,2,0.3679,0.7358,"SENSITIVITY (pre-registered, DV4 item 3: flagged originals) - descriptive, includes NOT-APPLICABLE cells",0.3678794411714422,0.7357588823428844
+expl_nohang,applicable,sqlb-0127-7bdbdf0834,3,2.0,2,0.3679,0.6346,EXPLORATORY (not pre-registered) - descriptive (prereg s6),0.3678794411714422,0.6346210157258223
+expl_nohang,applicable,sqlb-0135-e98ffcc629,3,,,,,EXPLORATORY (not pre-registered) - descriptive (prereg s6),,
+expl_nohang,applicable,sqlb-0137-ffd1c34207,3,,,,,EXPLORATORY (not pre-registered) - descriptive (prereg s6),,
+expl_nohang,applicable,sqlb-0158-96d889e356,3,,,,,EXPLORATORY (not pre-registered) - descriptive (prereg s6),,
+expl_nohang,applicable,sqlb-0170-711e95e19a,3,,,,,EXPLORATORY (not pre-registered) - descriptive (prereg s6),,
+expl_nohang,applicable,sqlb-0201-7431c82230,3,7.586,2,0.02253,0.06759,EXPLORATORY (not pre-registered) - descriptive (prereg s6),0.022528799820700943,0.06758639946210283
+expl_nohang,applicable,sqlb-0308-9a57403507,2,,,,,EXPLORATORY (not pre-registered) - descriptive (prereg s6),,
+expl_nohang,applicable,sqlb-0309-0963392c57,2,17.208,1,3.35e-05,0.000134,EXPLORATORY (not pre-registered) - descriptive (prereg s6),3.3497191331823636e-05,0.00013398876532729455
+expl_nohang,applicable,sqlb-0451-2885acec01,2,1.0,1,0.3173,0.6346,EXPLORATORY (not pre-registered) - descriptive (prereg s6),0.31731050786291115,0.6346210157258223
+expl_nohang,all,sqlb-0127-7bdbdf0834,3,2.0,2,0.3679,0.7358,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells",0.3678794411714422,0.7357588823428844
+expl_nohang,all,sqlb-0135-e98ffcc629,3,,,,,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells",,
+expl_nohang,all,sqlb-0137-ffd1c34207,3,,,,,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells",,
+expl_nohang,all,sqlb-0158-96d889e356,3,,,,,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells",,
+expl_nohang,all,sqlb-0170-711e95e19a,3,,,,,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells",,
+expl_nohang,all,sqlb-0201-7431c82230,3,7.586,2,0.02253,0.06759,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells",0.022528799820700943,0.06758639946210283
+expl_nohang,all,sqlb-0308-9a57403507,3,,,,,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells",,
+expl_nohang,all,sqlb-0309-0963392c57,3,33.998,2,4.145e-08,1.658e-07,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells",4.144918811322358e-08,1.6579675245289432e-07
+expl_nohang,all,sqlb-0451-2885acec01,3,2.0,2,0.3679,0.7358,"EXPLORATORY (not pre-registered) - descriptive, includes NOT-APPLICABLE cells",0.3678794411714422,0.7357588823428844
